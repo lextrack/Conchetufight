@@ -1,0 +1,77 @@
+name: Upstream sync
+
+on:
+  schedule:
+    - cron: "17 12 1 * *"   # día 1 de cada mes, 12:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Comprobar y sincronizar con upstream
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Comprobar upstream (sin descargar el espejo)
+        id: check
+        shell: bash
+        run: |
+          set +e
+          python scrape.py check > check.log 2>&1
+          code=$?
+          set -e
+          cat check.log
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" -eq 0 ]; then
+            echo "### Upstream al día" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            cat check.log >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ "$code" -ne 1 ]; then
+            echo "::error::scrape.py check falló (código $code)"
+            exit 1
+          fi
+
+      - name: Sincronizar espejo y catálogo
+        if: steps.check.outputs.code == '1'
+        shell: bash
+        run: |
+          set -o pipefail
+          {
+            echo "### Upstream sync"
+            echo '```'
+            python scrape.py sync | tee sync.log
+            python scrape.py verify | tee -a sync.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit y push (código + catálogo)
+        if: steps.check.outputs.code == '1'
+        shell: bash
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios versionables; nada que commitear"
+            exit 0
+          fi
+          version=$(python -c "import json; print(json.load(open('catalog/upstream.json'))['sw_lista_version'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync upstream ${version}"
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "Sincronizado a ${version} (código + catálogo)" >> "$GITHUB_STEP_SUMMARY"

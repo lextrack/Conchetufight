@@ -1,0 +1,6381 @@
+{
+ "schema": 1,
+ "base": "https://conchetufight.cl/jugar/",
+ "sw_lista_version": "v245-2cb93962",
+ "synced_at": "2026-12-24T17:06:35+00:00",
+ "totals": {
+  "files": 1579,
+  "bytes": 370477450,
+  "code": 117,
+  "assets": 1460,
+  "extras": 2
+ },
+ "by_extension": {
+  "webp": {
+   "files": 1025,
+   "bytes": 345630378
+  },
+  "mp3": {
+   "files": 411,
+   "bytes": 13688476
+  },
+  "js": {
+   "files": 113,
+   "bytes": 5721819
+  },
+  "jpg": {
+   "files": 18,
+   "bytes": 3608827
+  },
+  "mp4": {
+   "files": 1,
+   "bytes": 704069
+  },
+  "webm": {
+   "files": 1,
+   "bytes": 432300
+  },
+  "png": {
+   "files": 4,
+   "bytes": 342162
+  },
+  "html": {
+   "files": 1,
+   "bytes": 200587
+  },
+  "ttf": {
+   "files": 2,
+   "bytes": 146296
+  },
+  "json": {
+   "files": 2,
+   "bytes": 1860
+  },
+  "webmanifest": {
+   "files": 1,
+   "bytes": 676
+  }
+ },
+ "code": {
+  "assets/fx/fx-data.js": {
+   "bytes": 23088,
+   "sha256": "2a8e4157f3af049b30614d1f0ecf1b315ba5bb0ee99aa275b6551833db514325"
+  },
+  "assets/img/atlas3-paginas.js": {
+   "bytes": 5070,
+   "sha256": "471fa201290c8f25d2db062c8e4c06ad9390189f73e06ea265bced4ffa9aa622"
+  },
+  "assets/img/atlas3x-caballo-can.json": {
+   "bytes": 1839,
+   "sha256": "daab9755fbbca039fc6ffef94ad3151ae402daaefc3ca355209f2b33367bc9cb"
+  },
+  "assets/pixelfx/catalogo.js": {
+   "bytes": 71648,
+   "sha256": "dacad14cfdf826e19327dbd0ffaa164b74183461a9c965e96b87ace45cd7ff02"
+  },
+  "assets/pixelfx/package.json": {
+   "bytes": 21,
+   "sha256": "5a065fe7d8eab2a582f428e11c2ea63aaf70607a54f69cfd5c711b5c53d91b32"
+  },
+  "assets/pixelfx/src/core/act.js": {
+   "bytes": 24502,
+   "sha256": "a889dc43a2a29b68ab81a8454037300548406cac06eb0fb11351dd0f5472d061"
+  },
+  "assets/pixelfx/src/core/actor.js": {
+   "bytes": 4492,
+   "sha256": "be6db54805c24143d11ad7e56f5360515757e59fa1dca13891c68c39f920cf5b"
+  },
+  "assets/pixelfx/src/core/chain.js": {
+   "bytes": 2416,
+   "sha256": "a33d47695e73014a2341f92b408f0a532f1aca0440a401bce2a84b3850e630ea"
+  },
+  "assets/pixelfx/src/core/color.js": {
+   "bytes": 5370,
+   "sha256": "7b66ada79a732bda905ecbce4612231e50f33f3b6bd961c22c03efde19beee5e"
+  },
+  "assets/pixelfx/src/core/font.js": {
+   "bytes": 5487,
+   "sha256": "5fdba0ac43f4886f3a80e39db35bf01c806953daf101c5bccee2592750fc9adc"
+  },
+  "assets/pixelfx/src/core/fx.js": {
+   "bytes": 5238,
+   "sha256": "87ef1a49bfb09403860abf410f1fdbcf80d96bb0aedae6d73ccadf1a113ad0d7"
+  },
+  "assets/pixelfx/src/core/index.js": {
+   "bytes": 924,
+   "sha256": "7f091ce296a10273cfe06d34219c0f809c062f9c3e7a218414e2efad320ef1ee"
+  },
+  "assets/pixelfx/src/core/math.js": {
+   "bytes": 6254,
+   "sha256": "d8a788209cbd3bd21fd5d6839d4d96a95a80e9743d4ecc9812f548901c5f275a"
+  },
+  "assets/pixelfx/src/core/painter.js": {
+   "bytes": 17070,
+   "sha256": "7e6c6cf87f351abbf4519d2996c33dfcdfc44c8b6cdd158fde982408464c1e86"
+  },
+  "assets/pixelfx/src/core/particles.js": {
+   "bytes": 3334,
+   "sha256": "2de981a69439e3543a9741dbb20c116a2be346872f6ed326fb2e09e648a6fa69"
+  },
+  "assets/pixelfx/src/core/poses.js": {
+   "bytes": 2260,
+   "sha256": "a817b1c0d11e21f7dd759ec942f46a753b0429309a4a225f511931a282b4c269"
+  },
+  "assets/pixelfx/src/core/rig.js": {
+   "bytes": 28968,
+   "sha256": "9ca03b6620ea4100ca19f5e12e2338c4f61f0b9e62ad37dacc3dabc58838b0d9"
+  },
+  "assets/pixelfx/src/core/scene.js": {
+   "bytes": 1724,
+   "sha256": "33379b9efeb696824acc2e14a39301fb8db538808741da9640dc77b80a196866"
+  },
+  "assets/pixelfx/src/core/shapes.js": {
+   "bytes": 2280,
+   "sha256": "440e8244b752b626daeec565806a5031ac25049142e9292c4f25aa38dad50019"
+  },
+  "assets/pixelfx/src/core/sim.js": {
+   "bytes": 19972,
+   "sha256": "1446a6462ec5fdad9818a5f620e2befdf38c4eebaaa1475fe96ee077ed5f285f"
+  },
+  "assets/pixelfx/src/fx/arcane/_lib.js": {
+   "bytes": 8768,
+   "sha256": "bbfb38a6e83bcf5afba76609931e4a8f97a749062e5fe7cc47b4886b85167fba"
+  },
+  "assets/pixelfx/src/fx/arcane/arcane-orb.js": {
+   "bytes": 6084,
+   "sha256": "6b814128fbf22a781f1bf8a1e662034d0ac884568df5aa66bd820bdcb1b6c21a"
+  },
+  "assets/pixelfx/src/fx/arcane/magic-circle-cast.js": {
+   "bytes": 15464,
+   "sha256": "9c8ce8fbd062353179d66b289e382a2a84ab4db46948d1e0609582f421112153"
+  },
+  "assets/pixelfx/src/fx/arcane/mana-burst.js": {
+   "bytes": 6701,
+   "sha256": "f0f006342184d792fb25dd73093ae790ca028cc1c10480250a5786d1aba656ae"
+  },
+  "assets/pixelfx/src/fx/arcane/spell-charge.js": {
+   "bytes": 7170,
+   "sha256": "d77e5822c48b5d98fc092885385d8e1bfd2bf43a285efddbd4faed0c158f5af3"
+  },
+  "assets/pixelfx/src/fx/arcane/star-fall.js": {
+   "bytes": 5517,
+   "sha256": "4a18b076a232db761e38441866d969d2db131a7b3fafbfe9c679a9ff51e51bba"
+  },
+  "assets/pixelfx/src/fx/critters/_lib.js": {
+   "bytes": 16543,
+   "sha256": "14762cedad51a3cd93b96c775724ebb241bad077b8e59526e96585e24f5690f1"
+  },
+  "assets/pixelfx/src/fx/critters/bird.js": {
+   "bytes": 6027,
+   "sha256": "80b0fcc07b881436afbb05f9cec5fe4c4578f40d7fc769efec7b7fefd7ebda5a"
+  },
+  "assets/pixelfx/src/fx/explosions/_lib.js": {
+   "bytes": 23678,
+   "sha256": "c02ac27ef6168e12ffdd0a5db7b35aa25943d396de48f037365dc59edd98fb3d"
+  },
+  "assets/pixelfx/src/fx/explosions/big-explosion.js": {
+   "bytes": 12656,
+   "sha256": "f261f04f404ed7998e5e7848e2e01529363170ff1d502de143df737b7d2dd15c"
+  },
+  "assets/pixelfx/src/fx/explosions/cartoon-pow.js": {
+   "bytes": 5941,
+   "sha256": "d6e392911a8a868a3ccbc405cc171d2d39fbe1b96ed3062dc39cea61e269cf3c"
+  },
+  "assets/pixelfx/src/fx/explosions/dirt-explosion.js": {
+   "bytes": 6114,
+   "sha256": "612405f3aed7876c3698775d8e99d1716e53ca8b221ec13ff04c8af4ab275ae8"
+  },
+  "assets/pixelfx/src/fx/explosions/firework-burst.js": {
+   "bytes": 7386,
+   "sha256": "7624e87076fdbc82ec3c70ce20d2029defb135702854f87fba0acad3541ecbc5"
+  },
+  "assets/pixelfx/src/fx/explosions/small-explosion.js": {
+   "bytes": 8883,
+   "sha256": "c180df55752bfe549811590577babcc20461352f16ede7f1331030ad0e1433f6"
+  },
+  "assets/pixelfx/src/fx/fire/_lib.js": {
+   "bytes": 17576,
+   "sha256": "66feb3c5fdd5437ae02face106d6d7e73e377dfd17360532c9fedb7280181c09"
+  },
+  "assets/pixelfx/src/fx/fire/fire-tornado.js": {
+   "bytes": 6278,
+   "sha256": "bfda67122acb09ce4d654370c1b8ae3a95f940f013c026439c0e9426863276ab"
+  },
+  "assets/pixelfx/src/fx/fire/fireball.js": {
+   "bytes": 6178,
+   "sha256": "e2cb969ab03dc20f79e20b4344164b650ac475b93739e773b025caa7cc56535a"
+  },
+  "assets/pixelfx/src/fx/fire/flame-pillar.js": {
+   "bytes": 11780,
+   "sha256": "bf834e3b801073d0878c27f3445bb0dc2f48cb4337cda50de5032372116ff6bd"
+  },
+  "assets/pixelfx/src/fx/fire/meteor.js": {
+   "bytes": 11477,
+   "sha256": "4a3b98dcd14719c47034f9174ea887df6e484822d81220390f36f82fe3bf2907"
+  },
+  "assets/pixelfx/src/fx/holy/_lib.js": {
+   "bytes": 9171,
+   "sha256": "05fb67fb1949a9bf893755f243640ee80c595f6bf06aca0bab324bd3ba024b95"
+  },
+  "assets/pixelfx/src/fx/holy/feather-burst.js": {
+   "bytes": 4296,
+   "sha256": "ef491e506f410051efd420642ff1c8e2216ae4054d394e7b15b934e87b09ed95"
+  },
+  "assets/pixelfx/src/fx/ice/_lib.js": {
+   "bytes": 16842,
+   "sha256": "b1a3acfe7061f14bee85365ef6415c0aa435e4d2957e78693b21543b5f6dbdc9"
+  },
+  "assets/pixelfx/src/fx/ice/ice-shatter.js": {
+   "bytes": 13236,
+   "sha256": "6a3a856f3791191cc0dfb208380717da79ac961ee20009d35042ffcf35061b41"
+  },
+  "assets/pixelfx/src/fx/ice/snowflake-burst.js": {
+   "bytes": 6664,
+   "sha256": "df1ccfeebf21846460c6b805b94ca63e775ee0340866fd3fa5ab45354866fe7b"
+  },
+  "assets/pixelfx/src/fx/impacts/_lib.js": {
+   "bytes": 10507,
+   "sha256": "43950b54c0c6de11254084366bef58940b673e7558359f7714207b6b6ec50872"
+  },
+  "assets/pixelfx/src/fx/impacts/blunt-hit.js": {
+   "bytes": 6598,
+   "sha256": "c1e0ea8abf424cecd9c68ca4ad5b9a09b8e4b1d8d62c935e50fc42986924c94d"
+  },
+  "assets/pixelfx/src/fx/impacts/crit-hit.js": {
+   "bytes": 5798,
+   "sha256": "addc9a0d6491be809c9bc1206ce8f48916593a3d3b9144c1b05c4bf3f2da4dc7"
+  },
+  "assets/pixelfx/src/fx/impacts/ground-slam.js": {
+   "bytes": 9670,
+   "sha256": "0425502ca5d812672520ac7f1d283d8b6219164be1fd1d2c2078d09c2b356da9"
+  },
+  "assets/pixelfx/src/fx/impacts/heavy-landing.js": {
+   "bytes": 6151,
+   "sha256": "0999220f34a4c58fff25a3495b23747eff93a1f7e1ff1f5e226684fefab64ecf"
+  },
+  "assets/pixelfx/src/fx/impacts/hit-spark.js": {
+   "bytes": 4352,
+   "sha256": "b4abff89a55d5e73136c42649fdafb2852fe27228a1d0db0998e2ecd45a8e3df"
+  },
+  "assets/pixelfx/src/fx/impacts/parry.js": {
+   "bytes": 4350,
+   "sha256": "e788f9f1dbef9ccc716e2003957c8c909224e9e4a90c8b804299a33c40c30002"
+  },
+  "assets/pixelfx/src/fx/lightning/_lib.js": {
+   "bytes": 10627,
+   "sha256": "cedf88a1d8b8970feb310c3bba9af631fa2237fe3fcc118899a99a6cce710e42"
+  },
+  "assets/pixelfx/src/fx/lightning/lightning-strike.js": {
+   "bytes": 14428,
+   "sha256": "a40ec64f956e6153695f55dfef46773e59797dda812b90e0ba316a0e137a0642"
+  },
+  "assets/pixelfx/src/fx/lightning/spark-arc.js": {
+   "bytes": 5931,
+   "sha256": "fd971f305c5854d0249f08a357579f8cb245aff0b69fd6b5f1dd4a2c4894ccaf"
+  },
+  "assets/pixelfx/src/fx/melee/_lib.js": {
+   "bytes": 11293,
+   "sha256": "3f5a372c21ac442e1c3213893d9cc2b7ecc5bc751218192765b3526ef38d33f5"
+  },
+  "assets/pixelfx/src/fx/melee/claw-swipe.js": {
+   "bytes": 5871,
+   "sha256": "d8b1dac1a2b787118407443688cbc4fcc859a95dc0f2f923bc5030b529ff28e6"
+  },
+  "assets/pixelfx/src/fx/melee/dagger-flurry.js": {
+   "bytes": 6466,
+   "sha256": "37f39faf303c2c55b0f6fca39cc2d349a3e20220f713127516ae052e74d2a250"
+  },
+  "assets/pixelfx/src/fx/melee/double-slash.js": {
+   "bytes": 5835,
+   "sha256": "71e385c45454bd9f1e1111403d0f723c61c1269c85144b633e0d9bf92523a0d6"
+  },
+  "assets/pixelfx/src/fx/melee/hammer-smash.js": {
+   "bytes": 12988,
+   "sha256": "5490d392b2f1538a7ab923e2c82f95c1ef046c202d86068d44f0d94090c39e5b"
+  },
+  "assets/pixelfx/src/fx/melee/heavy-cleave.js": {
+   "bytes": 12123,
+   "sha256": "fd3710f300de13e8facec10c511b86cf48b14f7ad05986eb4d81d68513085f25"
+  },
+  "assets/pixelfx/src/fx/melee/spear-sweep.js": {
+   "bytes": 4981,
+   "sha256": "d096164031ebb792748207798cc5abc364d8cd1188b5e5d567ba0081b645567c"
+  },
+  "assets/pixelfx/src/fx/melee/spin-slash.js": {
+   "bytes": 8024,
+   "sha256": "12fc2c33d7bdeb27b3f4b95e0dc1226b38cea9da521a28d5a92359c9aa582b88"
+  },
+  "assets/pixelfx/src/fx/melee/sword-slash.js": {
+   "bytes": 6725,
+   "sha256": "8a5b90c9003e611e1af531897d870bd3cb412277ba0c924a659c98579af4de42"
+  },
+  "assets/pixelfx/src/fx/melee/thrust.js": {
+   "bytes": 7192,
+   "sha256": "468a43557290e36d6c2cc2bd8409d11d3098a56fcf7266ced6f4f589c953845a"
+  },
+  "assets/pixelfx/src/fx/melee/uppercut.js": {
+   "bytes": 6247,
+   "sha256": "9c39162d655103d16e46fd8ab038869fa32f37bdf7077115254e7495f5c07974"
+  },
+  "assets/pixelfx/src/fx/melee/whip-crack.js": {
+   "bytes": 7695,
+   "sha256": "830464890bae789fdb826cf9eb976d83285318a0289569a1f172cd1ea994be54"
+  },
+  "assets/pixelfx/src/fx/moves/fireball-throw.js": {
+   "bytes": 1992,
+   "sha256": "bf6b517d7cf4e849a468f839bd67de4c3287e4965d210489123ec94ad9ef85cb"
+  },
+  "assets/pixelfx/src/fx/nature/_lib.js": {
+   "bytes": 15777,
+   "sha256": "e4f3e9b34a838a6f05bfd99cab7e6fa2a82694e7905bd0066322468864be0dfe"
+  },
+  "assets/pixelfx/src/fx/nature/boulder.js": {
+   "bytes": 8642,
+   "sha256": "c0535d23677333eb32859d3866c49d58cbeaa1e83c7f95d7feefa073752ac545"
+  },
+  "assets/pixelfx/src/fx/nature/earth-spike.js": {
+   "bytes": 14310,
+   "sha256": "b6adf594b7bcf4ee341b3429dcb62ca25a176be452ba9297cf29f17284b6cac9"
+  },
+  "assets/pixelfx/src/fx/nature/leaf-storm.js": {
+   "bytes": 5022,
+   "sha256": "5da2c9b9acebde8b02a6f1f5359184125b069a698abba9bb22575fa9240346a5"
+  },
+  "assets/pixelfx/src/fx/nature/quake.js": {
+   "bytes": 7822,
+   "sha256": "cd77e977fa44b7b8fa8a05bdd8405d1e2f0f3829c6ed353b2c823b81af23df6c"
+  },
+  "assets/pixelfx/src/fx/nature/root-snare.js": {
+   "bytes": 10321,
+   "sha256": "388c52e3cafec1fb67b899a0e5c27fdb1f763406b3876124dce9829db69ff28c"
+  },
+  "assets/pixelfx/src/fx/pickups/_lib.js": {
+   "bytes": 21334,
+   "sha256": "e3e8700dd4c82e78c41edbf78e6b91a3bd8058273a598226762985d63cc3b5cd"
+  },
+  "assets/pixelfx/src/fx/pickups/collect-burst.js": {
+   "bytes": 4344,
+   "sha256": "3d0f58fa6bb91bae5ebad8b32ffd7dce3af5e05bf6b36317eb6e074d50499263"
+  },
+  "assets/pixelfx/src/fx/pickups/heart-pickup.js": {
+   "bytes": 3266,
+   "sha256": "a8be3c6de1607639c5eb7f8c9e983620e13e49cf49f1f03a32da2287489e40bc"
+  },
+  "assets/pixelfx/src/fx/pickups/potion.js": {
+   "bytes": 6454,
+   "sha256": "64280ec08997d6447cf49318ae4fc8cddcf66d116e672e8b487e6fa530d347eb"
+  },
+  "assets/pixelfx/src/fx/pickups/power-star.js": {
+   "bytes": 6024,
+   "sha256": "928a0df6e9964c7c54fb15995ee3c26d00b55a0bd1dd1405fd2126fcfea0d3c8"
+  },
+  "assets/pixelfx/src/fx/scifi/_lib.js": {
+   "bytes": 7167,
+   "sha256": "435c02e07414bdf17374b213f50e6b58e9ad28fc1f465876fea0eb6b0f8b9ea2"
+  },
+  "assets/pixelfx/src/fx/scifi/scanner.js": {
+   "bytes": 7076,
+   "sha256": "b7dfaabf77ff987b836821febe0c9cbed066dfbd9c3b4f4a618b38664cabf74b"
+  },
+  "assets/pixelfx/src/fx/spawn/poof.js": {
+   "bytes": 7104,
+   "sha256": "b4b0508a4d96d8ae43f732965b666431cad334c8df42b003767da677a5c95d44"
+  },
+  "assets/pixelfx/src/fx/status/_lib.js": {
+   "bytes": 12459,
+   "sha256": "e791f8fd2f4e47a049ea71a87ec18505c80bed11f0efbf901d705e73e1849ec6"
+  },
+  "assets/pixelfx/src/fx/status/charmed.js": {
+   "bytes": 4674,
+   "sha256": "0843963c9f70dcc7cfe268fdefdc77c28f74227c7cffa8a6794139d1e8c3f9b0"
+  },
+  "assets/pixelfx/src/fx/status/confused.js": {
+   "bytes": 5006,
+   "sha256": "168c00706bec463cd53ab4b1c8818f3f1fc05f5dc30ebd2cba669cfef04f0af9"
+  },
+  "assets/pixelfx/src/fx/status/frozen.js": {
+   "bytes": 8485,
+   "sha256": "2e357bcb39d918fcee8d756e305243808cc6b3113c2f44dcd81b77427c134bfd"
+  },
+  "assets/pixelfx/src/fx/status/rage.js": {
+   "bytes": 8697,
+   "sha256": "2b697a4f1757defcba149bc0e80302461cb1ac945833b8a25613934844cedc33"
+  },
+  "assets/pixelfx/src/fx/status/sleep.js": {
+   "bytes": 4861,
+   "sha256": "c63e0a681dd6290c605e31c5b6d9efebd336e22293710f054a9a887692e3d318"
+  },
+  "assets/pixelfx/src/fx/status/stunned.js": {
+   "bytes": 5166,
+   "sha256": "c8e61d2089680fd976a7e292cb9b3515f3f85bdea654ea46a7c5d6785af75c64"
+  },
+  "assets/pixelfx/src/fx/ui/_lib.js": {
+   "bytes": 9506,
+   "sha256": "d58fb4ece2f426daadc494e1647650fa72f9369e502dae13b66d66831660f06a"
+  },
+  "assets/pixelfx/src/fx/ui/confetti.js": {
+   "bytes": 8074,
+   "sha256": "8d2552bec9708b0affaab089167f6ca1ab35ceeb2196459d6eae599c73177145"
+  },
+  "assets/pixelfx/src/fx/ui/exclamation.js": {
+   "bytes": 5651,
+   "sha256": "1c562a5a0c9257b0f2de84186eff1d72e1206c2c5c395105316b99f6348b6c5b"
+  },
+  "assets/pixelfx/src/fx/ui/heart-lost.js": {
+   "bytes": 7634,
+   "sha256": "65a901dd1a47b946f968ae426deba62c08d54a4e8d9ec05548f6a6ca8e599118"
+  },
+  "assets/pixelfx/src/fx/water/_lib.js": {
+   "bytes": 9932,
+   "sha256": "89177df0867cad3b10b816ac039fe192aa8f8d73d77a93263e67dde866946005"
+  },
+  "assets/pixelfx/src/fx/water/bubbles.js": {
+   "bytes": 7160,
+   "sha256": "cd7d606a5e3bbc92fd86e0661076e531e483ade5ec3ec8081a353493979b1a88"
+  },
+  "assets/pixelfx/src/fx/water/geyser.js": {
+   "bytes": 15101,
+   "sha256": "203fda3f306820458327a80c79d00a8df30fd29a913af5839bf73dbc14587217"
+  },
+  "assets/pixelfx/src/fx/water/ripples.js": {
+   "bytes": 4040,
+   "sha256": "3bbe89a9e4713c66289ae40f28b40f456819a150d0a3fb128f0858468a02c943"
+  },
+  "assets/pixelfx/src/fx/water/splash.js": {
+   "bytes": 13235,
+   "sha256": "be3aa8702ce718b66a576dce6a9e70c5ee7bec80a5a7057771336aa98b0b617d"
+  },
+  "assets/pixelfx/src/fx/water/wave-crash.js": {
+   "bytes": 12185,
+   "sha256": "a6c0abde44bdb3b55c15dc25eaf9ca3eb6c8519f5799a14026d1dff394899f96"
+  },
+  "assets/pixelfx/src/fx/weather/_lib.js": {
+   "bytes": 15061,
+   "sha256": "e40c89da8585c2190622cf1754208641ffdeaa3e9592eac53b4a2b50986bb7ee"
+  },
+  "assets/pixelfx/src/fx/weather/cherry-blossoms.js": {
+   "bytes": 6683,
+   "sha256": "0c3e5b2f32bc7dd22fd20e45d71b23f6cd3107724d10d54f49e38af0d5c2634f"
+  },
+  "assets/pixelfx/src/fx/weather/god-rays.js": {
+   "bytes": 5461,
+   "sha256": "cfa9c80ea3fe182e4a88f92990b89a66ec434f94d1945fe6bb1604c6993d3377"
+  },
+  "clase-profe.js": {
+   "bytes": 60903,
+   "sha256": "a857c98312776874bc4530079dbbcb72d2c1e80841e02d3ebc609ad654910c13"
+  },
+  "fx-golpes.js": {
+   "bytes": 140812,
+   "sha256": "29dc34e30a4e4e850e8ee014df1f87dffded83b90d3c8f2c1801d9db20674b7e"
+  },
+  "fx-vivo.js": {
+   "bytes": 22541,
+   "sha256": "4587b8b418a35f9e08ce6a2ab81919519eeddbfcde6cab0d1f334d239b6e3eab"
+  },
+  "game.js": {
+   "bytes": 4272109,
+   "sha256": "e3a43ba5d88bc0f5e98a2e72aedd4b5ee165f99494ad227d4fcce253c977b1aa"
+  },
+  "index.html": {
+   "bytes": 200587,
+   "sha256": "a1f5ceaefc3af77e44dd879a3c7df3e53b68f8902cb8d92aa48670c115b376d9"
+  },
+  "manifest.webmanifest": {
+   "bytes": 676,
+   "sha256": "2e171eda6ac9e1ee3ee4cef5c0b8acd7d5befeae27c6d3adb190aeea1c2b4e9e"
+  },
+  "offline.js": {
+   "bytes": 3784,
+   "sha256": "9c092858133629af83c02264adcfed16e81c707e9f4dc9fcf4a7d3a7fa24d227"
+  },
+  "pesos.js": {
+   "bytes": 47401,
+   "sha256": "ee45446c277fdebd89c1561ffa2bf11e7d353ed5328a9309c8e903de018e9f67"
+  },
+  "rank-reglas.js": {
+   "bytes": 14145,
+   "sha256": "b7c11ac4056c474dcd26c96f94efd93f64f2486e2a500d5a579fb0e40b9ae497"
+  },
+  "rank.js": {
+   "bytes": 14647,
+   "sha256": "d27fb9d788d8f45b53696727692be802d54dda2b96d0067dd3dc497ce1201c00"
+  },
+  "sin-permiso.js": {
+   "bytes": 4531,
+   "sha256": "6c764921a7a46a42f2e357d8db43596d5581b2627d78fa8030fdb8ed51dbb98f"
+  },
+  "stats.js": {
+   "bytes": 7560,
+   "sha256": "c65400b2ca98c205e70f1b3f1e370b6073ea50e7861f29527beb00e4eb2f284f"
+  },
+  "sw-lista.js": {
+   "bytes": 74060,
+   "sha256": "55b2f913aec81b036a5ee612873320388a704f28caa2ae4e92d8630a96d823f8"
+  },
+  "sw.js": {
+   "bytes": 8734,
+   "sha256": "580f532dfae0b17ce3b9c794aea5a4422a3f82920f7a33b90daa4a4461c35cca"
+  },
+  "tazos-arte.js": {
+   "bytes": 48652,
+   "sha256": "ce1e0865054f299cbe6086010be7eaf9b3e6c98a8593ee329ea6ed794572cef0"
+  },
+  "tazos-catalogo.js": {
+   "bytes": 61835,
+   "sha256": "1c768023bbc8785af3157079b2d92d7ce31af98148179af601981c27ee8d8ad2"
+  }
+ },
+ "extras": {
+  "assets/cine/hsd-ultra-alfa.mp4": {
+   "bytes": 704069,
+   "sha256": "12d9b01406cd094f3010bf350189b7a00d3154220fa2851b6bb3c71a9d21c079"
+  },
+  "assets/cine/hsd-ultra-alfa.webm": {
+   "bytes": 432300,
+   "sha256": "21fdddb489ced06bf6cdb8fe96ed01e50733f14617090029bfea2981166dd03c"
+  }
+ },
+ "assets": {
+  "assets/audio/ann_acaba_el.mp3": {
+   "bytes": 26018,
+   "sha1": "2de65aac58"
+  },
+  "assets/audio/ann_acaba_ella.mp3": {
+   "bytes": 15046,
+   "sha1": "c5397ffd70"
+  },
+  "assets/audio/ann_bonus.mp3": {
+   "bytes": 44826,
+   "sha1": "de8b67612d"
+  },
+  "assets/audio/ann_breaker.mp3": {
+   "bytes": 10344,
+   "sha1": "febe188097"
+  },
+  "assets/audio/ann_brutal.mp3": {
+   "bytes": 17554,
+   "sha1": "a0ba93d72b"
+  },
+  "assets/audio/ann_carter.mp3": {
+   "bytes": 17188,
+   "sha1": "f7cbe9d05a"
+  },
+  "assets/audio/ann_conchetu.mp3": {
+   "bytes": 24764,
+   "sha1": "a788bd1076"
+  },
+  "assets/audio/ann_continuar.mp3": {
+   "bytes": 10344,
+   "sha1": "f37ff4c8ef"
+  },
+  "assets/audio/ann_elige.mp3": {
+   "bytes": 17554,
+   "sha1": "a5e996b272"
+  },
+  "assets/audio/ann_empate.mp3": {
+   "bytes": 14993,
+   "sha1": "bba472e658"
+  },
+  "assets/audio/ann_furia.mp3": {
+   "bytes": 23196,
+   "sha1": "ef0cfe5953"
+  },
+  "assets/audio/ann_gana.mp3": {
+   "bytes": 10344,
+   "sha1": "950c9ab571"
+  },
+  "assets/audio/ann_humillacion.mp3": {
+   "bytes": 19435,
+   "sha1": "e4a38615ab"
+  },
+  "assets/audio/ann_jefe.mp3": {
+   "bytes": 12538,
+   "sha1": "2e8c7b02e6"
+  },
+  "assets/audio/ann_ko.mp3": {
+   "bytes": 9873,
+   "sha1": "4667f3a5bb"
+  },
+  "assets/audio/ann_leo.mp3": {
+   "bytes": 18650,
+   "sha1": "c361649ccf"
+  },
+  "assets/audio/ann_mareado.mp3": {
+   "bytes": 10031,
+   "sha1": "9e043d92e0"
+  },
+  "assets/audio/ann_mortal.mp3": {
+   "bytes": 13165,
+   "sha1": "18a0c695e4"
+  },
+  "assets/audio/ann_pebre.mp3": {
+   "bytes": 11911,
+   "sha1": "4a516b6310"
+  },
+  "assets/audio/ann_pelea.mp3": {
+   "bytes": 13479,
+   "sha1": "6079f5ecbe"
+  },
+  "assets/audio/ann_perfecto.mp3": {
+   "bytes": 10970,
+   "sha1": "b205ea8b8e"
+  },
+  "assets/audio/ann_popin.mp3": {
+   "bytes": 10971,
+   "sha1": "61e1ecd05d"
+  },
+  "assets/audio/ann_primer.mp3": {
+   "bytes": 21315,
+   "sha1": "fc2a1ec01b"
+  },
+  "assets/audio/ann_prof.mp3": {
+   "bytes": 15046,
+   "sha1": "ea95b39a2f"
+  },
+  "assets/audio/ann_r1.mp3": {
+   "bytes": 20113,
+   "sha1": "a268b97e07"
+  },
+  "assets/audio/ann_r2.mp3": {
+   "bytes": 21942,
+   "sha1": "8e4f769089"
+  },
+  "assets/audio/ann_retador.mp3": {
+   "bytes": 27062,
+   "sha1": "d8560bdd8a"
+  },
+  "assets/audio/ann_rfinal.mp3": {
+   "bytes": 16927,
+   "sha1": "e1ddf4b68e"
+  },
+  "assets/audio/ann_rupertina.mp3": {
+   "bytes": 16613,
+   "sha1": "4c7accab49"
+  },
+  "assets/audio/ann_salomon.mp3": {
+   "bytes": 24868,
+   "sha1": "f668d3366c"
+  },
+  "assets/audio/ann_supercombo.mp3": {
+   "bytes": 27271,
+   "sha1": "f7b7ee94bf"
+  },
+  "assets/audio/ann_tiempo.mp3": {
+   "bytes": 21315,
+   "sha1": "f6ebd7dab7"
+  },
+  "assets/audio/ann_tutu.mp3": {
+   "bytes": 14993,
+   "sha1": "cacb8125b1"
+  },
+  "assets/audio/ann_ultra.mp3": {
+   "bytes": 14419,
+   "sha1": "e2a39cb5e7"
+  },
+  "assets/audio/ayu_alo.mp3": {
+   "bytes": 14733,
+   "sha1": "79c00fc3eb"
+  },
+  "assets/audio/ayu_ayuwoki.mp3": {
+   "bytes": 11643,
+   "sha1": "4e4b035962"
+  },
+  "assets/audio/ayu_heehee.mp3": {
+   "bytes": 7881,
+   "sha1": "b29a512ee5"
+  },
+  "assets/audio/ayu_jiji.mp3": {
+   "bytes": 19688,
+   "sha1": "baa90e6d87"
+  },
+  "assets/audio/ayu_pesado.mp3": {
+   "bytes": 23241,
+   "sha1": "3cc2a912fe"
+  },
+  "assets/audio/ayu_quetepasa.mp3": {
+   "bytes": 10703,
+   "sha1": "bfe6b63b6a"
+  },
+  "assets/audio/ayu_scooby.mp3": {
+   "bytes": 22883,
+   "sha1": "62406efa2b"
+  },
+  "assets/audio/ayu_soymaikel.mp3": {
+   "bytes": 35153,
+   "sha1": "965ba24cd3"
+  },
+  "assets/audio/ayu_stop.mp3": {
+   "bytes": 15405,
+   "sha1": "3b9fead89c"
+  },
+  "assets/audio/ayu_tranquila.mp3": {
+   "bytes": 18494,
+   "sha1": "ceada47a67"
+  },
+  "assets/audio/ayu_uy.mp3": {
+   "bytes": 13792,
+   "sha1": "eeb401ec4c"
+  },
+  "assets/audio/ayu_yadale.mp3": {
+   "bytes": 10658,
+   "sha1": "5b045b760d"
+  },
+  "assets/audio/ayu_yafue.mp3": {
+   "bytes": 11911,
+   "sha1": "dcf16a70ee"
+  },
+  "assets/audio/blo_basta.mp3": {
+   "bytes": 36406,
+   "sha1": "696a7cff06"
+  },
+  "assets/audio/blo_bastaya.mp3": {
+   "bytes": 18016,
+   "sha1": "1c7c263f16"
+  },
+  "assets/audio/blo_exito.mp3": {
+   "bytes": 27629,
+   "sha1": "046cb54408"
+  },
+  "assets/audio/blo_maravilloso.mp3": {
+   "bytes": 23031,
+   "sha1": "a058ea91e8"
+  },
+  "assets/audio/blo_maravillosokolinsky.mp3": {
+   "bytes": 20524,
+   "sha1": "f6c3eb8342"
+  },
+  "assets/audio/blo_nicolas.mp3": {
+   "bytes": 26793,
+   "sha1": "f06171b3ff"
+  },
+  "assets/audio/blo_pareja.mp3": {
+   "bytes": 48945,
+   "sha1": "37d5a1ff07"
+  },
+  "assets/audio/blo_pelo.mp3": {
+   "bytes": 33898,
+   "sha1": "dbe5dcb764"
+  },
+  "assets/audio/blo_preparate.mp3": {
+   "bytes": 30555,
+   "sha1": "a68cbd1175"
+  },
+  "assets/audio/blo_respeto.mp3": {
+   "bytes": 26375,
+   "sha1": "cbb6e75d91"
+  },
+  "assets/audio/blo_respetocorto.mp3": {
+   "bytes": 13000,
+   "sha1": "ef338c9650"
+  },
+  "assets/audio/blo_rubios.mp3": {
+   "bytes": 25539,
+   "sha1": "fcf80f9cb5"
+  },
+  "assets/audio/blo_somos.mp3": {
+   "bytes": 43511,
+   "sha1": "ac08906e06"
+  },
+  "assets/audio/blo_vamoskolinsky.mp3": {
+   "bytes": 25539,
+   "sha1": "4c37565075"
+  },
+  "assets/audio/blo_yuri.mp3": {
+   "bytes": 27629,
+   "sha1": "7eb5346595"
+  },
+  "assets/audio/bot_caliente.mp3": {
+   "bytes": 24136,
+   "sha1": "79d9052593"
+  },
+  "assets/audio/bot_decirlo.mp3": {
+   "bytes": 43885,
+   "sha1": "735c0f3a69"
+  },
+  "assets/audio/bot_pobre.mp3": {
+   "bytes": 11702,
+   "sha1": "64c24020f6"
+  },
+  "assets/audio/bot_quefue.mp3": {
+   "bytes": 24868,
+   "sha1": "8b5a929c57"
+  },
+  "assets/audio/bot_soymujer.mp3": {
+   "bytes": 31816,
+   "sha1": "3910d20c2b"
+  },
+  "assets/audio/bot_tirame.mp3": {
+   "bytes": 36205,
+   "sha1": "8bce023981"
+  },
+  "assets/audio/bot_tiramepoco.mp3": {
+   "bytes": 47542,
+   "sha1": "534bfd4026"
+  },
+  "assets/audio/candy_caballo.mp3": {
+   "bytes": 23405,
+   "sha1": "92fe713ff1"
+  },
+  "assets/audio/candy_colina.mp3": {
+   "bytes": 46079,
+   "sha1": "8480c7dd2c"
+  },
+  "assets/audio/candy_cometesa.mp3": {
+   "bytes": 33279,
+   "sha1": "0337325987"
+  },
+  "assets/audio/candy_eresterrible.mp3": {
+   "bytes": 28890,
+   "sha1": "8a5fc2e469"
+  },
+  "assets/audio/candy_guatonacandy.mp3": {
+   "bytes": 33279,
+   "sha1": "671346d87e"
+  },
+  "assets/audio/candy_imaginacion.mp3": {
+   "bytes": 23405,
+   "sha1": "9b07141f26"
+  },
+  "assets/audio/candy_no.mp3": {
+   "bytes": 14628,
+   "sha1": "ad2896e1d8"
+  },
+  "assets/audio/candy_no2.mp3": {
+   "bytes": 9142,
+   "sha1": "8e3d1517d4"
+  },
+  "assets/audio/candy_nomedejes.mp3": {
+   "bytes": 43885,
+   "sha1": "3637bc2864"
+  },
+  "assets/audio/candy_separar.mp3": {
+   "bytes": 36205,
+   "sha1": "953e0b5b96"
+  },
+  "assets/audio/candy_terrible.mp3": {
+   "bytes": 23770,
+   "sha1": "9fd30ec987"
+  },
+  "assets/audio/candy_terrible2.mp3": {
+   "bytes": 23405,
+   "sha1": "17ef58f969"
+  },
+  "assets/audio/candy_terrible_susana.mp3": {
+   "bytes": 49736,
+   "sha1": "be5bb235de"
+  },
+  "assets/audio/candy_terry2.mp3": {
+   "bytes": 13896,
+   "sha1": "d434b7f3ed"
+  },
+  "assets/audio/car_chucha.mp3": {
+   "bytes": 33279,
+   "sha1": "2e680f2817"
+  },
+  "assets/audio/car_curado.mp3": {
+   "bytes": 21942,
+   "sha1": "a6c603e299"
+  },
+  "assets/audio/car_nicagando.mp3": {
+   "bytes": 35108,
+   "sha1": "593efdab33"
+  },
+  "assets/audio/car_nicagando2.mp3": {
+   "bytes": 20479,
+   "sha1": "ab9b64975b"
+  },
+  "assets/audio/car_oiga.mp3": {
+   "bytes": 33279,
+   "sha1": "f11b42dadf"
+  },
+  "assets/audio/car_roto.mp3": {
+   "bytes": 26330,
+   "sha1": "e888c87cd2"
+  },
+  "assets/audio/car_roto2.mp3": {
+   "bytes": 13530,
+   "sha1": "2c109f6988"
+  },
+  "assets/audio/car_tais.mp3": {
+   "bytes": 21576,
+   "sha1": "0ae6c2fb25"
+  },
+  "assets/audio/car_trae.mp3": {
+   "bytes": 31450,
+   "sha1": "ca8eebc441"
+  },
+  "assets/audio/chr_concentren.mp3": {
+   "bytes": 20479,
+   "sha1": "6d35a8e829"
+  },
+  "assets/audio/chr_magia.mp3": {
+   "bytes": 20113,
+   "sha1": "e611331481"
+  },
+  "assets/audio/chr_magia2.mp3": {
+   "bytes": 20479,
+   "sha1": "058a81dd87"
+  },
+  "assets/audio/chr_reloj.mp3": {
+   "bytes": 14262,
+   "sha1": "64de419059"
+  },
+  "assets/audio/chr_sigueme.mp3": {
+   "bytes": 19382,
+   "sha1": "410847cb2c"
+  },
+  "assets/audio/chr_tranquilizate.mp3": {
+   "bytes": 13896,
+   "sha1": "16adbcba5d"
+  },
+  "assets/audio/dos_cirugia_laser.mp3": {
+   "bytes": 33279,
+   "sha1": "17bab35401"
+  },
+  "assets/audio/dos_cortar_brazo.mp3": {
+   "bytes": 24136,
+   "sha1": "3294643dc5"
+  },
+  "assets/audio/dos_elefantito.mp3": {
+   "bytes": 32913,
+   "sha1": "e2afabb45f"
+  },
+  "assets/audio/dos_estamos_mal.mp3": {
+   "bytes": 23770,
+   "sha1": "391a4a3920"
+  },
+  "assets/audio/dos_huesos.mp3": {
+   "bytes": 15725,
+   "sha1": "153e477386"
+  },
+  "assets/audio/dos_isapre_fonasa.mp3": {
+   "bytes": 21942,
+   "sha1": "747936a600"
+  },
+  "assets/audio/dos_muela.mp3": {
+   "bytes": 34376,
+   "sha1": "254e2ed563"
+  },
+  "assets/audio/dos_quien2.mp3": {
+   "bytes": 19382,
+   "sha1": "02ad04bbaa"
+  },
+  "assets/audio/dos_quien_es_el_dostor3.mp3": {
+   "bytes": 17919,
+   "sha1": "fed0585096"
+  },
+  "assets/audio/dos_quien_intro.mp3": {
+   "bytes": 20845,
+   "sha1": "1e847a9db7"
+  },
+  "assets/audio/dos_vino.mp3": {
+   "bytes": 23405,
+   "sha1": "d21ae60ba5"
+  },
+  "assets/audio/fla_afuera.mp3": {
+   "bytes": 10605,
+   "sha1": "3c0727a296"
+  },
+  "assets/audio/fla_afuera2.mp3": {
+   "bytes": 10605,
+   "sha1": "a22f10065b"
+  },
+  "assets/audio/fla_combos.mp3": {
+   "bytes": 23770,
+   "sha1": "c1343ab91a"
+  },
+  "assets/audio/fla_foco.mp3": {
+   "bytes": 17919,
+   "sha1": "42f2e569d1"
+  },
+  "assets/audio/fla_laser.mp3": {
+   "bytes": 24502,
+   "sha1": "85464f086e"
+  },
+  "assets/audio/fla_manana.mp3": {
+   "bytes": 32548,
+   "sha1": "95604c6516"
+  },
+  "assets/audio/fla_mimadre.mp3": {
+   "bytes": 21576,
+   "sha1": "59f1f68007"
+  },
+  "assets/audio/fla_mimama.mp3": {
+   "bytes": 23039,
+   "sha1": "bc38bce64d"
+  },
+  "assets/audio/fla_mimamarut.mp3": {
+   "bytes": 21210,
+   "sha1": "6ae97a1be7"
+  },
+  "assets/audio/fla_mirahue.mp3": {
+   "bytes": 31450,
+   "sha1": "e8b6d93886"
+  },
+  "assets/audio/fla_perrear.mp3": {
+   "bytes": 16456,
+   "sha1": "b850a11841"
+  },
+  "assets/audio/fla_pisando.mp3": {
+   "bytes": 25965,
+   "sha1": "23e3252f31"
+  },
+  "assets/audio/hsd_buenasnoches.mp3": {
+   "bytes": 46855,
+   "sha1": "e96c2d22eb"
+  },
+  "assets/audio/hsd_cancion.mp3": {
+   "bytes": 61902,
+   "sha1": "b834ae7592"
+  },
+  "assets/audio/hsd_concentracion.mp3": {
+   "bytes": 35570,
+   "sha1": "33b72c9ea3"
+  },
+  "assets/audio/hsd_guarifaifa.mp3": {
+   "bytes": 38078,
+   "sha1": "e8f0ccaff8"
+  },
+  "assets/audio/hsd_haydolor.mp3": {
+   "bytes": 22195,
+   "sha1": "3036f8624f"
+  },
+  "assets/audio/hsd_noduele.mp3": {
+   "bytes": 46019,
+   "sha1": "3bf93d6719"
+  },
+  "assets/audio/hsd_nohaydolor.mp3": {
+   "bytes": 28465,
+   "sha1": "59e7800b14"
+  },
+  "assets/audio/hsd_nohaydolor_p.mp3": {
+   "bytes": 12582,
+   "sha1": "1adb565b16"
+  },
+  "assets/audio/hsd_nolohagan.mp3": {
+   "bytes": 39750,
+   "sha1": "b660931749"
+  },
+  "assets/audio/hsd_nosesiente.mp3": {
+   "bytes": 18016,
+   "sha1": "74bd053894"
+  },
+  "assets/audio/hsd_profesionales.mp3": {
+   "bytes": 24285,
+   "sha1": "12852221a8"
+  },
+  "assets/audio/hsd_somosprofesionales.mp3": {
+   "bytes": 33062,
+   "sha1": "7c2151e574"
+  },
+  "assets/audio/hsd_sucasa.mp3": {
+   "bytes": 23449,
+   "sha1": "498888a1a7"
+  },
+  "assets/audio/hsd_unodostres.mp3": {
+   "bytes": 24285,
+   "sha1": "4763a4d155"
+  },
+  "assets/audio/hua_ay.mp3": {
+   "bytes": 23770,
+   "sha1": "af8bf93614"
+  },
+  "assets/audio/hua_intro.mp3": {
+   "bytes": 34010,
+   "sha1": "af67d867b8"
+  },
+  "assets/audio/hua_risa.mp3": {
+   "bytes": 17188,
+   "sha1": "15593622c2"
+  },
+  "assets/audio/hua_sombrero.mp3": {
+   "bytes": 29256,
+   "sha1": "0c63af0e78"
+  },
+  "assets/audio/hua_toma.mp3": {
+   "bytes": 24136,
+   "sha1": "0e83292cc7"
+  },
+  "assets/audio/hua_win.mp3": {
+   "bytes": 11336,
+   "sha1": "c3e4cf6be5"
+  },
+  "assets/audio/inicio_paisaje.mp3": {
+   "bytes": 28890,
+   "sha1": "8e5033bde1"
+  },
+  "assets/audio/leo_brigido.mp3": {
+   "bytes": 35473,
+   "sha1": "98b3e2ab68"
+  },
+  "assets/audio/leo_chanchito.mp3": {
+   "bytes": 47542,
+   "sha1": "7fc94b639b"
+  },
+  "assets/audio/leo_chupalo.mp3": {
+   "bytes": 23770,
+   "sha1": "f9b4cafd03"
+  },
+  "assets/audio/leo_estechico.mp3": {
+   "bytes": 23405,
+   "sha1": "8ff14857ef"
+  },
+  "assets/audio/leo_famoso.mp3": {
+   "bytes": 31816,
+   "sha1": "7e93312243"
+  },
+  "assets/audio/leo_feo.mp3": {
+   "bytes": 40959,
+   "sha1": "59a9eaf299"
+  },
+  "assets/audio/leo_gallinas.mp3": {
+   "bytes": 42056,
+   "sha1": "22d67e9ef4"
+  },
+  "assets/audio/leo_hombre.mp3": {
+   "bytes": 14993,
+   "sha1": "6e4c06b479"
+  },
+  "assets/audio/leo_julio.mp3": {
+   "bytes": 14993,
+   "sha1": "50c4b622df"
+  },
+  "assets/audio/leo_quebrigido.mp3": {
+   "bytes": 24868,
+   "sha1": "121d40f1ab"
+  },
+  "assets/audio/leo_suertecita.mp3": {
+   "bytes": 20479,
+   "sha1": "b52f9fbb9d"
+  },
+  "assets/audio/leo_ven.mp3": {
+   "bytes": 14993,
+   "sha1": "57c0b87e0a"
+  },
+  "assets/audio/mus57-boss-m.mp3": {
+   "bytes": 185263,
+   "sha1": "0fbf4fa1de"
+  },
+  "assets/audio/mus57-boss.mp3": {
+   "bytes": 324131,
+   "sha1": "2f063646c3"
+  },
+  "assets/audio/mus57-fight-m.mp3": {
+   "bytes": 206789,
+   "sha1": "b774d605a8"
+  },
+  "assets/audio/mus57-fight.mp3": {
+   "bytes": 361800,
+   "sha1": "6d3422f903"
+  },
+  "assets/audio/mus57-menu-m.mp3": {
+   "bytes": 287454,
+   "sha1": "ec1b24395a"
+  },
+  "assets/audio/mus57-menu.mp3": {
+   "bytes": 502965,
+   "sha1": "4c1943b84c"
+  },
+  "assets/audio/mus57-pcu47-m.mp3": {
+   "bytes": 196549,
+   "sha1": "bf877eed6a"
+  },
+  "assets/audio/mus57-pcu47.mp3": {
+   "bytes": 343880,
+   "sha1": "01847d68e2"
+  },
+  "assets/audio/oti_barato.mp3": {
+   "bytes": 16456,
+   "sha1": "1b3010222d"
+  },
+  "assets/audio/oti_besito.mp3": {
+   "bytes": 14628,
+   "sha1": "b954a2d780"
+  },
+  "assets/audio/oti_buenos.mp3": {
+   "bytes": 20845,
+   "sha1": "70b7df1329"
+  },
+  "assets/audio/oti_califica.mp3": {
+   "bytes": 26696,
+   "sha1": "ebf0e3546a"
+  },
+  "assets/audio/oti_conchesumadre.mp3": {
+   "bytes": 25965,
+   "sha1": "37faa5ae25"
+  },
+  "assets/audio/oti_hueas.mp3": {
+   "bytes": 26696,
+   "sha1": "83fb00a756"
+  },
+  "assets/audio/oti_lasweas.mp3": {
+   "bytes": 8410,
+   "sha1": "c3e0758900"
+  },
+  "assets/audio/oti_mejores.mp3": {
+   "bytes": 21210,
+   "sha1": "0b63242106"
+  },
+  "assets/audio/oti_mula.mp3": {
+   "bytes": 24502,
+   "sha1": "5a64fb8599"
+  },
+  "assets/audio/oti_otromundo.mp3": {
+   "bytes": 25599,
+   "sha1": "7ad0f28562"
+  },
+  "assets/audio/oti_papitas.mp3": {
+   "bytes": 30719,
+   "sha1": "d3347f50f8"
+  },
+  "assets/audio/oti_pico.mp3": {
+   "bytes": 23405,
+   "sha1": "ee54b03ada"
+  },
+  "assets/audio/oti_probar.mp3": {
+   "bytes": 19016,
+   "sha1": "37bcd8bba9"
+  },
+  "assets/audio/oti_sirotakin.mp3": {
+   "bytes": 27062,
+   "sha1": "3f40727f50"
+  },
+  "assets/audio/pcue_abajo.mp3": {
+   "bytes": 40168,
+   "sha1": "b3beaacabf"
+  },
+  "assets/audio/pcue_abajo2.mp3": {
+   "bytes": 38496,
+   "sha1": "78be7bfe70"
+  },
+  "assets/audio/pcue_alsaco.mp3": {
+   "bytes": 41004,
+   "sha1": "566be96f0c"
+  },
+  "assets/audio/pcue_alsaco2.mp3": {
+   "bytes": 33480,
+   "sha1": "f8e81573b1"
+  },
+  "assets/audio/pcue_cansado.mp3": {
+   "bytes": 37660,
+   "sha1": "b46c7cade6"
+  },
+  "assets/audio/pcue_cansado2.mp3": {
+   "bytes": 34734,
+   "sha1": "a4d799cf2b"
+  },
+  "assets/audio/pcue_carbon.mp3": {
+   "bytes": 31808,
+   "sha1": "7693d686e7"
+  },
+  "assets/audio/pcue_carbon2.mp3": {
+   "bytes": 31391,
+   "sha1": "b9cd26a4a0"
+  },
+  "assets/audio/pcue_carbon3.mp3": {
+   "bytes": 30973,
+   "sha1": "ed9c86b8bb"
+  },
+  "assets/audio/pcue_enoje.mp3": {
+   "bytes": 45601,
+   "sha1": "ef18477655"
+  },
+  "assets/audio/pcue_felizigual.mp3": {
+   "bytes": 76112,
+   "sha1": "85fa7f6aad"
+  },
+  "assets/audio/pcue_grr.mp3": {
+   "bytes": 30555,
+   "sha1": "2ddbd52d82"
+  },
+  "assets/audio/pcue_jojojo.mp3": {
+   "bytes": 38914,
+   "sha1": "931a77bcdb"
+  },
+  "assets/audio/pcue_jojojo6.mp3": {
+   "bytes": 43929,
+   "sha1": "035ba84b19"
+  },
+  "assets/audio/pcue_lista.mp3": {
+   "bytes": 44765,
+   "sha1": "64722747b5"
+  },
+  "assets/audio/pcue_lista2.mp3": {
+   "bytes": 55632,
+   "sha1": "1302582d1b"
+  },
+  "assets/audio/pcue_noregalos.mp3": {
+   "bytes": 46019,
+   "sha1": "3f93fe52ee"
+  },
+  "assets/audio/pcue_noregalos2.mp3": {
+   "bytes": 53542,
+   "sha1": "2acf2b1c92"
+  },
+  "assets/audio/pcue_porfiados.mp3": {
+   "bytes": 49363,
+   "sha1": "0582f4c496"
+  },
+  "assets/audio/pcue_porfiados2.mp3": {
+   "bytes": 46855,
+   "sha1": "a8f11c2a24"
+  },
+  "assets/audio/pcue_renos.mp3": {
+   "bytes": 38078,
+   "sha1": "6f467a8ff8"
+  },
+  "assets/audio/pcue_renos2.mp3": {
+   "bytes": 44765,
+   "sha1": "d88c0be446"
+  },
+  "assets/audio/pcue_urgh.mp3": {
+   "bytes": 27211,
+   "sha1": "bc7a3d4658"
+  },
+  "assets/audio/pcuj_abrazo.mp3": {
+   "bytes": 30137,
+   "sha1": "0ac2897aaa"
+  },
+  "assets/audio/pcuj_alsaco.mp3": {
+   "bytes": 30555,
+   "sha1": "dca5b5b8f2"
+  },
+  "assets/audio/pcuj_alsaco2.mp3": {
+   "bytes": 33480,
+   "sha1": "868913d74f"
+  },
+  "assets/audio/pcuj_carbon.mp3": {
+   "bytes": 51035,
+   "sha1": "e91f086d7b"
+  },
+  "assets/audio/pcuj_cric.mp3": {
+   "bytes": 21359,
+   "sha1": "9098115861"
+  },
+  "assets/audio/pcuj_cric2.mp3": {
+   "bytes": 27629,
+   "sha1": "6e99add678"
+  },
+  "assets/audio/pcuj_cric6.mp3": {
+   "bytes": 34734,
+   "sha1": "22e591ccdd"
+  },
+  "assets/audio/pcuj_duele.mp3": {
+   "bytes": 25539,
+   "sha1": "6be7b0d8b4"
+  },
+  "assets/audio/pcuj_escondido.mp3": {
+   "bytes": 21359,
+   "sha1": "f9a09220b3"
+  },
+  "assets/audio/pcuj_hola.mp3": {
+   "bytes": 28883,
+   "sha1": "6e8dc14cf4"
+  },
+  "assets/audio/pcuj_hola2.mp3": {
+   "bytes": 33480,
+   "sha1": "ba63594599"
+  },
+  "assets/audio/pcuj_jojojo.mp3": {
+   "bytes": 26375,
+   "sha1": "94cc7f347d"
+  },
+  "assets/audio/pcuj_jojojo2.mp3": {
+   "bytes": 22613,
+   "sha1": "0f4359d2e4"
+  },
+  "assets/audio/pcuj_jojojo3.mp3": {
+   "bytes": 28883,
+   "sha1": "79e75cc7b5"
+  },
+  "assets/audio/pcuj_jojojo4.mp3": {
+   "bytes": 20524,
+   "sha1": "3ab86335e1"
+  },
+  "assets/audio/pcuj_lista.mp3": {
+   "bytes": 20942,
+   "sha1": "9c9875848d"
+  },
+  "assets/audio/pcuj_meabrazas.mp3": {
+   "bytes": 29719,
+   "sha1": "e7b58f3ecd"
+  },
+  "assets/audio/pcuj_navidad.mp3": {
+   "bytes": 30973,
+   "sha1": "40c308ebe8"
+  },
+  "assets/audio/pcuj_porque.mp3": {
+   "bytes": 25539,
+   "sha1": "b2a4fc954c"
+  },
+  "assets/audio/pcuj_regalo.mp3": {
+   "bytes": 24285,
+   "sha1": "69dafc4fa4"
+  },
+  "assets/audio/pcuj_renos.mp3": {
+   "bytes": 30973,
+   "sha1": "787eba2b07"
+  },
+  "assets/audio/pcuj_snif.mp3": {
+   "bytes": 19688,
+   "sha1": "33c8ee128b"
+  },
+  "assets/audio/pcuv_abracito.mp3": {
+   "bytes": 29197,
+   "sha1": "598e9d9bee"
+  },
+  "assets/audio/pcuv_abrazo.mp3": {
+   "bytes": 24764,
+   "sha1": "f04e7834d5"
+  },
+  "assets/audio/pcuv_duele.mp3": {
+   "bytes": 25704,
+   "sha1": "2e07366850"
+  },
+  "assets/audio/pcuv_navidad.mp3": {
+   "bytes": 19435,
+   "sha1": "bb6102f8dd"
+  },
+  "assets/audio/pcuv_porque.mp3": {
+   "bytes": 23868,
+   "sha1": "03d6406857"
+  },
+  "assets/audio/pcuv_regalo.mp3": {
+   "bytes": 30406,
+   "sha1": "527106ca85"
+  },
+  "assets/audio/pcuv_uy.mp3": {
+   "bytes": 26018,
+   "sha1": "1836e2d62c"
+  },
+  "assets/audio/pmc_acompanenme.mp3": {
+   "bytes": 14993,
+   "sha1": "1de858baf5"
+  },
+  "assets/audio/pmc_alacuentadetres.mp3": {
+   "bytes": 31085,
+   "sha1": "d8a3d308a4"
+  },
+  "assets/audio/pmc_bienvenidos.mp3": {
+   "bytes": 37668,
+   "sha1": "9052ff2287"
+  },
+  "assets/audio/pmc_comopodranobservar.mp3": {
+   "bytes": 29256,
+   "sha1": "aa7ce98ba2"
+  },
+  "assets/audio/pmc_comosesiente.mp3": {
+   "bytes": 15359,
+   "sha1": "248b41676a"
+  },
+  "assets/audio/pmc_comosesientefeliz.mp3": {
+   "bytes": 25965,
+   "sha1": "0595efe110"
+  },
+  "assets/audio/pmc_comosesientehijito.mp3": {
+   "bytes": 22308,
+   "sha1": "3485c2a6d3"
+  },
+  "assets/audio/pmc_comotesientes.mp3": {
+   "bytes": 17188,
+   "sha1": "a0d1ccae36"
+  },
+  "assets/audio/pmc_efectivamente2.mp3": {
+   "bytes": 13530,
+   "sha1": "9304560a2c"
+  },
+  "assets/audio/pmc_ensusmarcas.mp3": {
+   "bytes": 42788,
+   "sha1": "b2c5631526"
+  },
+  "assets/audio/pmc_estoestierranuestra.mp3": {
+   "bytes": 28525,
+   "sha1": "dbeba374fa"
+  },
+  "assets/audio/pmc_fallofotografico.mp3": {
+   "bytes": 48273,
+   "sha1": "35a0af01b0"
+  },
+  "assets/audio/pmc_fantasticofantastico.mp3": {
+   "bytes": 32548,
+   "sha1": "5d963ccf94"
+  },
+  "assets/audio/pmc_hola.mp3": {
+   "bytes": 27062,
+   "sha1": "edd76ac82a"
+  },
+  "assets/audio/pmc_losiento.mp3": {
+   "bytes": 16456,
+   "sha1": "77fc151fde"
+  },
+  "assets/audio/pmc_muybien.mp3": {
+   "bytes": 14993,
+   "sha1": "b6d47d5be7"
+  },
+  "assets/audio/pmc_noesasi.mp3": {
+   "bytes": 16456,
+   "sha1": "547a7c1ce9"
+  },
+  "assets/audio/pmc_nosvemos.mp3": {
+   "bytes": 44250,
+   "sha1": "eeb74c9f1a"
+  },
+  "assets/audio/pmc_paico_aguita.mp3": {
+   "bytes": 57050,
+   "sha1": "a27a223862"
+  },
+  "assets/audio/pmc_paico_bucal.mp3": {
+   "bytes": 72410,
+   "sha1": "6215f03450"
+  },
+  "assets/audio/pmc_paico_depresion.mp3": {
+   "bytes": 58148,
+   "sha1": "ea62b31744"
+  },
+  "assets/audio/pmc_paico_ojo.mp3": {
+   "bytes": 52296,
+   "sha1": "a7bcc199d9"
+  },
+  "assets/audio/pmc_paico_palpaico.mp3": {
+   "bytes": 123976,
+   "sha1": "90deb7eb2b"
+  },
+  "assets/audio/pmc_paico_palpaicocorto.mp3": {
+   "bytes": 37302,
+   "sha1": "5e8f089103"
+  },
+  "assets/audio/pmc_paico_palquele.mp3": {
+   "bytes": 50468,
+   "sha1": "fe20f679ef"
+  },
+  "assets/audio/pmc_paico_pedazo.mp3": {
+   "bytes": 73873,
+   "sha1": "d3096de236"
+  },
+  "assets/audio/pmc_paico_sinconpaico.mp3": {
+   "bytes": 40228,
+   "sha1": "8b17761e4b"
+  },
+  "assets/audio/pmc_paico_tamano.mp3": {
+   "bytes": 68388,
+   "sha1": "aae9922396"
+  },
+  "assets/audio/pmc_paico_tomarsefrio.mp3": {
+   "bytes": 44616,
+   "sha1": "ddcd61c731"
+  },
+  "assets/audio/pmc_preparado.mp3": {
+   "bytes": 13530,
+   "sha1": "f90641e9c5"
+  },
+  "assets/audio/pmc_probemosla.mp3": {
+   "bytes": 17188,
+   "sha1": "3cd8160067"
+  },
+  "assets/audio/pmc_querico.mp3": {
+   "bytes": 23039,
+   "sha1": "89ec86c210"
+  },
+  "assets/audio/pmc_runthetape.mp3": {
+   "bytes": 22673,
+   "sha1": "cc191ba7aa"
+  },
+  "assets/audio/pmc_seguimosaqui.mp3": {
+   "bytes": 21942,
+   "sha1": "daec5240e5"
+  },
+  "assets/audio/pmc_sibienescierto.mp3": {
+   "bytes": 14628,
+   "sha1": "8c92567e28"
+  },
+  "assets/audio/pmc_soypaul.mp3": {
+   "bytes": 27793,
+   "sha1": "946b66dafd"
+  },
+  "assets/audio/pmc_soypaulyestoestierranuestra.mp3": {
+   "bytes": 56685,
+   "sha1": "562244fe6c"
+  },
+  "assets/audio/pmc_tranquilo.mp3": {
+   "bytes": 27062,
+   "sha1": "d5eb6e8193"
+  },
+  "assets/audio/pmc_undostres.mp3": {
+   "bytes": 28890,
+   "sha1": "e2ee7fafb4"
+  },
+  "assets/audio/pmc_veamos.mp3": {
+   "bytes": 13165,
+   "sha1": "09bd93f47a"
+  },
+  "assets/audio/pmc_veamosesto.mp3": {
+   "bytes": 25599,
+   "sha1": "953d91dab4"
+  },
+  "assets/audio/pmc_ves.mp3": {
+   "bytes": 25599,
+   "sha1": "1e4b54d68e"
+  },
+  "assets/audio/pop_equivoco.mp3": {
+   "bytes": 46706,
+   "sha1": "0666bec963"
+  },
+  "assets/audio/pop_hell.mp3": {
+   "bytes": 38243,
+   "sha1": "6f7e1b5488"
+  },
+  "assets/audio/pop_penca.mp3": {
+   "bytes": 15986,
+   "sha1": "66d28d7aaf"
+  },
+  "assets/audio/pop_strings.mp3": {
+   "bytes": 34168,
+   "sha1": "f473a457e6"
+  },
+  "assets/audio/pop_yeew.mp3": {
+   "bytes": 21002,
+   "sha1": "7e769c81d0"
+  },
+  "assets/audio/pop_yippie.mp3": {
+   "bytes": 49528,
+   "sha1": "06271ccbad"
+  },
+  "assets/audio/prof_dejaste.mp3": {
+   "bytes": 15725,
+   "sha1": "fa8620b899"
+  },
+  "assets/audio/prof_latuya.mp3": {
+   "bytes": 16456,
+   "sha1": "fc6c2c8d5c"
+  },
+  "assets/audio/prof_lava.mp3": {
+   "bytes": 14262,
+   "sha1": "1fcf8ca82e"
+  },
+  "assets/audio/prof_lujo.mp3": {
+   "bytes": 29256,
+   "sha1": "17940bec81"
+  },
+  "assets/audio/prof_mear.mp3": {
+   "bytes": 21942,
+   "sha1": "737b5fde8a"
+  },
+  "assets/audio/prof_mear2.mp3": {
+   "bytes": 25233,
+   "sha1": "9586825c2d"
+  },
+  "assets/audio/prof_mear3.mp3": {
+   "bytes": 15046,
+   "sha1": "42b3cd228e"
+  },
+  "assets/audio/prof_mojar.mp3": {
+   "bytes": 28525,
+   "sha1": "ff084ae8ba"
+  },
+  "assets/audio/prof_nolao.mp3": {
+   "bytes": 24868,
+   "sha1": "19e6ecd647"
+  },
+  "assets/audio/prof_pajaro.mp3": {
+   "bytes": 20845,
+   "sha1": "57ca231465"
+  },
+  "assets/audio/prof_pajaro_culiao.mp3": {
+   "bytes": 13896,
+   "sha1": "b852dd3e31"
+  },
+  "assets/audio/prof_pajaro_oh.mp3": {
+   "bytes": 16456,
+   "sha1": "f000a71e4e"
+  },
+  "assets/audio/prof_sabe.mp3": {
+   "bytes": 13896,
+   "sha1": "554a6c8b54"
+  },
+  "assets/audio/prof_sabi.mp3": {
+   "bytes": 32548,
+   "sha1": "3f7d7f8a69"
+  },
+  "assets/audio/prof_vengai.mp3": {
+   "bytes": 23770,
+   "sha1": "768f11bc7f"
+  },
+  "assets/audio/prof_verme.mp3": {
+   "bytes": 19382,
+   "sha1": "8f9b0dd3e6"
+  },
+  "assets/audio/prof_zapato.mp3": {
+   "bytes": 32548,
+   "sha1": "ef0d687f66"
+  },
+  "assets/audio/radio_atencion.mp3": {
+   "bytes": 31346,
+   "sha1": "4204ef14e3"
+  },
+  "assets/audio/radio_ko.mp3": {
+   "bytes": 63320,
+   "sha1": "6a47d92166"
+  },
+  "assets/audio/radio_perfecto.mp3": {
+   "bytes": 65515,
+   "sha1": "bad97214fa"
+  },
+  "assets/audio/radio_sismo.mp3": {
+   "bytes": 45453,
+   "sha1": "9d51613846"
+  },
+  "assets/audio/radio_ultra.mp3": {
+   "bytes": 44199,
+   "sha1": "7bd9f356b1"
+  },
+  "assets/audio/rat_ay1.mp3": {
+   "bytes": 33480,
+   "sha1": "6361083a39"
+  },
+  "assets/audio/rat_ay1_t53.mp3": {
+   "bytes": 18285,
+   "sha1": "faaf1564d7"
+  },
+  "assets/audio/rat_ay2.mp3": {
+   "bytes": 38078,
+   "sha1": "8583f1d92d"
+  },
+  "assets/audio/rat_ay2_t53.mp3": {
+   "bytes": 36205,
+   "sha1": "3dce4d3fec"
+  },
+  "assets/audio/rat_burla1.mp3": {
+   "bytes": 66499,
+   "sha1": "87ac5c4a1f"
+  },
+  "assets/audio/rat_burla1_loc.mp3": {
+   "bytes": 38765,
+   "sha1": "f4b225717a"
+  },
+  "assets/audio/rat_burla1_t53.mp3": {
+   "bytes": 68589,
+   "sha1": "bfd6160480"
+  },
+  "assets/audio/rat_burla2.mp3": {
+   "bytes": 49781,
+   "sha1": "843adff186"
+  },
+  "assets/audio/rat_burla2_t53.mp3": {
+   "bytes": 49370,
+   "sha1": "62e09dd05f"
+  },
+  "assets/audio/rat_burla3.mp3": {
+   "bytes": 66499,
+   "sha1": "d925603211"
+  },
+  "assets/audio/rat_burla3_t53.mp3": {
+   "bytes": 51199,
+   "sha1": "b83b60b75e"
+  },
+  "assets/audio/rat_campeon.mp3": {
+   "bytes": 78620,
+   "sha1": "4e468193fd"
+  },
+  "assets/audio/rat_corte.mp3": {
+   "bytes": 25539,
+   "sha1": "ba1970a2d1"
+  },
+  "assets/audio/rat_corte_loc.mp3": {
+   "bytes": 25965,
+   "sha1": "853fa98692"
+  },
+  "assets/audio/rat_corte_t53.mp3": {
+   "bytes": 28883,
+   "sha1": "39993e7a67"
+  },
+  "assets/audio/rat_giro.mp3": {
+   "bytes": 73873,
+   "sha1": "340937362f"
+  },
+  "assets/audio/rat_intro.mp3": {
+   "bytes": 79874,
+   "sha1": "13df572c43"
+  },
+  "assets/audio/rat_intro_loc.mp3": {
+   "bytes": 77530,
+   "sha1": "e56cf8e6c4"
+  },
+  "assets/audio/rat_intro_t53.mp3": {
+   "bytes": 90741,
+   "sha1": "9db2c5b7b2"
+  },
+  "assets/audio/rat_pauta.mp3": {
+   "bytes": 20524,
+   "sha1": "da7720c7c1"
+  },
+  "assets/audio/rat_pauta_t53.mp3": {
+   "bytes": 14993,
+   "sha1": "00c80d6c46"
+  },
+  "assets/audio/rat_pierde.mp3": {
+   "bytes": 79874,
+   "sha1": "79d4c36ade"
+  },
+  "assets/audio/rat_record.mp3": {
+   "bytes": 58558,
+   "sha1": "d8d7b62293"
+  },
+  "assets/audio/rat_record_t53.mp3": {
+   "bytes": 28525,
+   "sha1": "22e1efb204"
+  },
+  "assets/audio/rat_sube.mp3": {
+   "bytes": 45601,
+   "sha1": "68747a2881"
+  },
+  "assets/audio/rat_sube_t53.mp3": {
+   "bytes": 51930,
+   "sha1": "ee8ba365dc"
+  },
+  "assets/audio/rat_volvemos.mp3": {
+   "bytes": 29719,
+   "sha1": "f23fb3b990"
+  },
+  "assets/audio/rat_volvemos_t53.mp3": {
+   "bytes": 17188,
+   "sha1": "1a502219bc"
+  },
+  "assets/audio/rat_win.mp3": {
+   "bytes": 46019,
+   "sha1": "b80f4f7122"
+  },
+  "assets/audio/rat_win_t53.mp3": {
+   "bytes": 49370,
+   "sha1": "0d7e339d2f"
+  },
+  "assets/audio/rat_zapping.mp3": {
+   "bytes": 15926,
+   "sha1": "cba77a8c8a"
+  },
+  "assets/audio/rat_zapping_t53.mp3": {
+   "bytes": 9508,
+   "sha1": "caaa71f81a"
+  },
+  "assets/audio/roc_andate.mp3": {
+   "bytes": 33645,
+   "sha1": "f89220aa5b"
+  },
+  "assets/audio/roc_debilidad.mp3": {
+   "bytes": 26696,
+   "sha1": "8dacae73c9"
+  },
+  "assets/audio/roc_desprestigiando.mp3": {
+   "bytes": 46079,
+   "sha1": "75b3c83895"
+  },
+  "assets/audio/roc_diezmos.mp3": {
+   "bytes": 28204,
+   "sha1": "8904b9bd98"
+  },
+  "assets/audio/roc_diosito.mp3": {
+   "bytes": 35108,
+   "sha1": "fa82710880"
+  },
+  "assets/audio/roc_hay_alguna.mp3": {
+   "bytes": 34376,
+   "sha1": "d315ef01a0"
+  },
+  "assets/audio/roc_hola_hijo.mp3": {
+   "bytes": 44616,
+   "sha1": "6429945165"
+  },
+  "assets/audio/roc_nos_gustan.mp3": {
+   "bytes": 41690,
+   "sha1": "7ccc6d151f"
+  },
+  "assets/audio/roc_perritos.mp3": {
+   "bytes": 33645,
+   "sha1": "946c3bad1a"
+  },
+  "assets/audio/roc_que_pasa_hijo.mp3": {
+   "bytes": 29622,
+   "sha1": "734ec2a251"
+  },
+  "assets/audio/roc_vende_humo.mp3": {
+   "bytes": 16822,
+   "sha1": "756cdfb6eb"
+  },
+  "assets/audio/rup_buenas.mp3": {
+   "bytes": 33541,
+   "sha1": "4322bf9af1"
+  },
+  "assets/audio/rup_chicos.mp3": {
+   "bytes": 41690,
+   "sha1": "c2bc0788ea"
+  },
+  "assets/audio/rup_degenerado.mp3": {
+   "bytes": 33541,
+   "sha1": "a6c1524988"
+  },
+  "assets/audio/rup_estupida.mp3": {
+   "bytes": 29256,
+   "sha1": "3678920e84"
+  },
+  "assets/audio/rup_palo.mp3": {
+   "bytes": 64574,
+   "sha1": "39ec369ca1"
+  },
+  "assets/audio/rup_perro.mp3": {
+   "bytes": 35735,
+   "sha1": "02aba6e835"
+  },
+  "assets/audio/rupo_asinomas.mp3": {
+   "bytes": 18016,
+   "sha1": "2161478209"
+  },
+  "assets/audio/rupo_buenasmanos.mp3": {
+   "bytes": 89233,
+   "sha1": "8daeea3919"
+  },
+  "assets/audio/rupo_canta.mp3": {
+   "bytes": 30719,
+   "sha1": "c7b7a13352"
+  },
+  "assets/audio/rupo_confie.mp3": {
+   "bytes": 23770,
+   "sha1": "047b81d39e"
+  },
+  "assets/audio/rupo_disculpe.mp3": {
+   "bytes": 19382,
+   "sha1": "3b7f49c03f"
+  },
+  "assets/audio/rupo_ofcourse.mp3": {
+   "bytes": 12799,
+   "sha1": "d0c1351cc9"
+  },
+  "assets/audio/rupo_soyruperto.mp3": {
+   "bytes": 24136,
+   "sha1": "0a5f3087da"
+  },
+  "assets/audio/sal_andate.mp3": {
+   "bytes": 14993,
+   "sha1": "6e1381d991"
+  },
+  "assets/audio/sal_bolita.mp3": {
+   "bytes": 19382,
+   "sha1": "6fabd94001"
+  },
+  "assets/audio/sal_caca.mp3": {
+   "bytes": 23770,
+   "sha1": "6655ce681d"
+  },
+  "assets/audio/sal_cama.mp3": {
+   "bytes": 20113,
+   "sha1": "af5aba004f"
+  },
+  "assets/audio/sal_como.mp3": {
+   "bytes": 17188,
+   "sha1": "1989b8b91c"
+  },
+  "assets/audio/sal_hormigas.mp3": {
+   "bytes": 45348,
+   "sha1": "3779f68b74"
+  },
+  "assets/audio/sal_pajaras.mp3": {
+   "bytes": 29256,
+   "sha1": "f3cb5768b8"
+  },
+  "assets/audio/sal_palo.mp3": {
+   "bytes": 28525,
+   "sha1": "b0b5b140d2"
+  },
+  "assets/audio/sal_pendejos.mp3": {
+   "bytes": 33279,
+   "sha1": "b036aa76a5"
+  },
+  "assets/audio/sal_rey.mp3": {
+   "bytes": 18650,
+   "sha1": "d4798a6c41"
+  },
+  "assets/audio/sal_tuyo.mp3": {
+   "bytes": 21210,
+   "sha1": "31040dceb7"
+  },
+  "assets/audio/sal_ven.mp3": {
+   "bytes": 20845,
+   "sha1": "742139719d"
+  },
+  "assets/audio/sal_viaticos.mp3": {
+   "bytes": 16456,
+   "sha1": "e49636531c"
+  },
+  "assets/audio/sismo_calma.mp3": {
+   "bytes": 88711,
+   "sha1": "2563f5ca23"
+  },
+  "assets/audio/slf_bienvenidos.mp3": {
+   "bytes": 42788,
+   "sha1": "e0b6376853"
+  },
+  "assets/audio/slf_casualidad.mp3": {
+   "bytes": 19748,
+   "sha1": "231bd46899"
+  },
+  "assets/audio/slf_compadre.mp3": {
+   "bytes": 36570,
+   "sha1": "6afa3dee15"
+  },
+  "assets/audio/slf_decide.mp3": {
+   "bytes": 13896,
+   "sha1": "e05b2331ab"
+  },
+  "assets/audio/slf_hola.mp3": {
+   "bytes": 16090,
+   "sha1": "d82c8fe6c5"
+  },
+  "assets/audio/slf_quesesepa.mp3": {
+   "bytes": 16456,
+   "sha1": "4c983e1510"
+  },
+  "assets/audio/slf_superman.mp3": {
+   "bytes": 42422,
+   "sha1": "0e1a763b0a"
+  },
+  "assets/audio/truco_fah.mp3": {
+   "bytes": 24450,
+   "sha1": "039d29518f"
+  },
+  "assets/audio/tutu_cojolito.mp3": {
+   "bytes": 22308,
+   "sha1": "7b4d0caa91"
+  },
+  "assets/audio/tutu_forro.mp3": {
+   "bytes": 27428,
+   "sha1": "2ebae5ebc1"
+  },
+  "assets/audio/tutu_herramienta.mp3": {
+   "bytes": 25599,
+   "sha1": "596ece3bf1"
+  },
+  "assets/audio/tutu_mequiero.mp3": {
+   "bytes": 26696,
+   "sha1": "92cbea91c7"
+  },
+  "assets/audio/tutu_ninos.mp3": {
+   "bytes": 15360,
+   "sha1": "e87beb081b"
+  },
+  "assets/audio/tutu_oye.mp3": {
+   "bytes": 9873,
+   "sha1": "0ba26fa32a"
+  },
+  "assets/fonts/LilitaOne.ttf": {
+   "bytes": 28092,
+   "sha1": "70b4f26a47"
+  },
+  "assets/fonts/PressStart2P.ttf": {
+   "bytes": 118204,
+   "sha1": "53d0ade1ec"
+  },
+  "assets/fx/chispas-bloqueo.webp": {
+   "bytes": 52122,
+   "sha1": "548640ac63"
+  },
+  "assets/fx/chispas-fuerte.webp": {
+   "bytes": 346846,
+   "sha1": "954e08c01f"
+  },
+  "assets/fx/chispas-golpe.webp": {
+   "bytes": 33648,
+   "sha1": "03a6104481"
+  },
+  "assets/img/ahu-ambulante.webp": {
+   "bytes": 56958,
+   "sha1": "80f4a80c52"
+  },
+  "assets/img/atlas-bot.webp": {
+   "bytes": 1311502,
+   "sha1": "98043a57a1"
+  },
+  "assets/img/atlas-can.webp": {
+   "bytes": 1553570,
+   "sha1": "68ca095f86"
+  },
+  "assets/img/atlas-carter.webp": {
+   "bytes": 492790,
+   "sha1": "0401c2cf39"
+  },
+  "assets/img/atlas-chr.webp": {
+   "bytes": 1201386,
+   "sha1": "593e9cde87"
+  },
+  "assets/img/atlas-dos.webp": {
+   "bytes": 1317626,
+   "sha1": "0b33354070"
+  },
+  "assets/img/atlas-fla.webp": {
+   "bytes": 917740,
+   "sha1": "8016388363"
+  },
+  "assets/img/atlas-fondos.webp": {
+   "bytes": 331882,
+   "sha1": "76971c95fc"
+  },
+  "assets/img/atlas-hua.webp": {
+   "bytes": 1539510,
+   "sha1": "6e75af5677"
+  },
+  "assets/img/atlas-leo.webp": {
+   "bytes": 631582,
+   "sha1": "4d4af22b0a"
+  },
+  "assets/img/atlas-oti.webp": {
+   "bytes": 1460812,
+   "sha1": "8490148fe9"
+  },
+  "assets/img/atlas-pas.webp": {
+   "bytes": 1554274,
+   "sha1": "59e7ea59b9"
+  },
+  "assets/img/atlas-pop.webp": {
+   "bytes": 436756,
+   "sha1": "44ce31e2c8"
+  },
+  "assets/img/atlas-prof.webp": {
+   "bytes": 364906,
+   "sha1": "55e2d5aedf"
+  },
+  "assets/img/atlas-rat.webp": {
+   "bytes": 1207448,
+   "sha1": "8f03a2c9f0"
+  },
+  "assets/img/atlas-roc.webp": {
+   "bytes": 1396208,
+   "sha1": "81ee3b2979"
+  },
+  "assets/img/atlas-rpt.webp": {
+   "bytes": 1515668,
+   "sha1": "4a6e37fc3e"
+  },
+  "assets/img/atlas-rup.webp": {
+   "bytes": 680720,
+   "sha1": "e2256e7d38"
+  },
+  "assets/img/atlas-sal.webp": {
+   "bytes": 398534,
+   "sha1": "2606511024"
+  },
+  "assets/img/atlas-slf.webp": {
+   "bytes": 1420298,
+   "sha1": "ed3213a3d1"
+  },
+  "assets/img/atlas-tutu.webp": {
+   "bytes": 605934,
+   "sha1": "77cd861791"
+  },
+  "assets/img/atlas2-can.webp": {
+   "bytes": 70102,
+   "sha1": "98248a1881"
+  },
+  "assets/img/atlas2-carter.webp": {
+   "bytes": 559108,
+   "sha1": "8975689ddd"
+  },
+  "assets/img/atlas2-dos.webp": {
+   "bytes": 84804,
+   "sha1": "19b41ce44b"
+  },
+  "assets/img/atlas2-fla.webp": {
+   "bytes": 64738,
+   "sha1": "f1099d3412"
+  },
+  "assets/img/atlas2-hua.webp": {
+   "bytes": 94704,
+   "sha1": "741096c362"
+  },
+  "assets/img/atlas2-leo.webp": {
+   "bytes": 822790,
+   "sha1": "9aad136a3a"
+  },
+  "assets/img/atlas2-oti.webp": {
+   "bytes": 85986,
+   "sha1": "0805949ead"
+  },
+  "assets/img/atlas2-pop.webp": {
+   "bytes": 451622,
+   "sha1": "06a9c3058e"
+  },
+  "assets/img/atlas2-prof.webp": {
+   "bytes": 396408,
+   "sha1": "aa84fca956"
+  },
+  "assets/img/atlas2-rup.webp": {
+   "bytes": 495370,
+   "sha1": "14bf48796e"
+  },
+  "assets/img/atlas2-sal.webp": {
+   "bytes": 369342,
+   "sha1": "cf9f8b8600"
+  },
+  "assets/img/atlas2-slf.webp": {
+   "bytes": 76770,
+   "sha1": "18eeeb3b15"
+  },
+  "assets/img/atlas2-tutu.webp": {
+   "bytes": 1176720,
+   "sha1": "a6bea597c9"
+  },
+  "assets/img/atlas2b-rup.webp": {
+   "bytes": 74154,
+   "sha1": "c0fe936ad9"
+  },
+  "assets/img/atlas3-ayu-m-p1.webp": {
+   "bytes": 1340144,
+   "sha1": "1b21674ea4"
+  },
+  "assets/img/atlas3-ayu-m-p2.webp": {
+   "bytes": 1292036,
+   "sha1": "040d8f653c"
+  },
+  "assets/img/atlas3-ayu-m-p3.webp": {
+   "bytes": 45294,
+   "sha1": "75405764f6"
+  },
+  "assets/img/atlas3-ayu-p1.webp": {
+   "bytes": 2562392,
+   "sha1": "8064c22e5a"
+  },
+  "assets/img/atlas3-ayu-p2.webp": {
+   "bytes": 2455456,
+   "sha1": "a2b0562207"
+  },
+  "assets/img/atlas3-ayu-p3.webp": {
+   "bytes": 87024,
+   "sha1": "105673f739"
+  },
+  "assets/img/atlas3-bot-m-p1.webp": {
+   "bytes": 1465084,
+   "sha1": "312a45569a"
+  },
+  "assets/img/atlas3-bot-m-p2.webp": {
+   "bytes": 853872,
+   "sha1": "8d7d8733ce"
+  },
+  "assets/img/atlas3-bot-p1.webp": {
+   "bytes": 3067062,
+   "sha1": "741ae8eb2c"
+  },
+  "assets/img/atlas3-bot-p2.webp": {
+   "bytes": 1724878,
+   "sha1": "d6f1935fee"
+  },
+  "assets/img/atlas3-can-m-p1.webp": {
+   "bytes": 1404468,
+   "sha1": "cc32df492c"
+  },
+  "assets/img/atlas3-can-m-p2.webp": {
+   "bytes": 1128104,
+   "sha1": "d958b9701e"
+  },
+  "assets/img/atlas3-can-p1.webp": {
+   "bytes": 2965800,
+   "sha1": "cf0c1ea756"
+  },
+  "assets/img/atlas3-can-p2.webp": {
+   "bytes": 2414070,
+   "sha1": "c1650493fd"
+  },
+  "assets/img/atlas3-carter-m-p1.webp": {
+   "bytes": 1091620,
+   "sha1": "d970ddafdb"
+  },
+  "assets/img/atlas3-carter-m-p2.webp": {
+   "bytes": 1097968,
+   "sha1": "5edf12c865"
+  },
+  "assets/img/atlas3-carter-m-p3.webp": {
+   "bytes": 36126,
+   "sha1": "608c3bc8b3"
+  },
+  "assets/img/atlas3-carter-p1.webp": {
+   "bytes": 2070404,
+   "sha1": "1fe5338052"
+  },
+  "assets/img/atlas3-carter-p2.webp": {
+   "bytes": 2092466,
+   "sha1": "175f081398"
+  },
+  "assets/img/atlas3-carter-p3.webp": {
+   "bytes": 67568,
+   "sha1": "422b083fe4"
+  },
+  "assets/img/atlas3-chr-m-p1.webp": {
+   "bytes": 1090804,
+   "sha1": "cd34750537"
+  },
+  "assets/img/atlas3-chr-m-p2.webp": {
+   "bytes": 1147962,
+   "sha1": "87def140b9"
+  },
+  "assets/img/atlas3-chr-p1.webp": {
+   "bytes": 2139188,
+   "sha1": "b33f9eca9b"
+  },
+  "assets/img/atlas3-chr-p2.webp": {
+   "bytes": 2244972,
+   "sha1": "7d69a01951"
+  },
+  "assets/img/atlas3-dos-m-p1.webp": {
+   "bytes": 1293490,
+   "sha1": "3cf3eaf17a"
+  },
+  "assets/img/atlas3-dos-m-p2.webp": {
+   "bytes": 1067504,
+   "sha1": "76c11998d6"
+  },
+  "assets/img/atlas3-dos-p1.webp": {
+   "bytes": 2616426,
+   "sha1": "5214e62c7f"
+  },
+  "assets/img/atlas3-dos-p2.webp": {
+   "bytes": 2133618,
+   "sha1": "aba89b7bd2"
+  },
+  "assets/img/atlas3-fla-p1.webp": {
+   "bytes": 2412182,
+   "sha1": "5296458197"
+  },
+  "assets/img/atlas3-fla-p2.webp": {
+   "bytes": 1555598,
+   "sha1": "c4bc5ef37f"
+  },
+  "assets/img/atlas3-hua-m-p1.webp": {
+   "bytes": 1452724,
+   "sha1": "13fd8e3384"
+  },
+  "assets/img/atlas3-hua-m-p2.webp": {
+   "bytes": 1267202,
+   "sha1": "bb5659de4b"
+  },
+  "assets/img/atlas3-hua-p1.webp": {
+   "bytes": 2961438,
+   "sha1": "cc767f8136"
+  },
+  "assets/img/atlas3-hua-p2.webp": {
+   "bytes": 2644820,
+   "sha1": "752d367ff3"
+  },
+  "assets/img/atlas3-kur-m-p1.webp": {
+   "bytes": 1207088,
+   "sha1": "5cc40b1639"
+  },
+  "assets/img/atlas3-kur-m-p2.webp": {
+   "bytes": 344888,
+   "sha1": "b269ef5558"
+  },
+  "assets/img/atlas3-kur-p1.webp": {
+   "bytes": 2364618,
+   "sha1": "3d140abd83"
+  },
+  "assets/img/atlas3-kur-p2.webp": {
+   "bytes": 661926,
+   "sha1": "5642d356b7"
+  },
+  "assets/img/atlas3-leo-m-p1.webp": {
+   "bytes": 1342866,
+   "sha1": "10f48b5ecd"
+  },
+  "assets/img/atlas3-leo-m-p2.webp": {
+   "bytes": 1391656,
+   "sha1": "700399a37d"
+  },
+  "assets/img/atlas3-leo-m-p3.webp": {
+   "bytes": 462578,
+   "sha1": "d6212140e1"
+  },
+  "assets/img/atlas3-leo-p1.webp": {
+   "bytes": 2695264,
+   "sha1": "8842e2f5bb"
+  },
+  "assets/img/atlas3-leo-p2.webp": {
+   "bytes": 2789184,
+   "sha1": "a424f8b6b9"
+  },
+  "assets/img/atlas3-leo-p3.webp": {
+   "bytes": 921046,
+   "sha1": "09182db66b"
+  },
+  "assets/img/atlas3-nic-m-p1.webp": {
+   "bytes": 1440000,
+   "sha1": "81bdd53905"
+  },
+  "assets/img/atlas3-nic-m-p2.webp": {
+   "bytes": 777744,
+   "sha1": "1a32145104"
+  },
+  "assets/img/atlas3-nic-p1.webp": {
+   "bytes": 3022578,
+   "sha1": "8b92c74227"
+  },
+  "assets/img/atlas3-nic-p2.webp": {
+   "bytes": 1613936,
+   "sha1": "a8f831b817"
+  },
+  "assets/img/atlas3-oti-m-p1.webp": {
+   "bytes": 1118234,
+   "sha1": "f3c70c228c"
+  },
+  "assets/img/atlas3-oti-m-p2.webp": {
+   "bytes": 1130624,
+   "sha1": "c024477b9c"
+  },
+  "assets/img/atlas3-oti-p1.webp": {
+   "bytes": 2241140,
+   "sha1": "d237261aa8"
+  },
+  "assets/img/atlas3-oti-p2.webp": {
+   "bytes": 2256614,
+   "sha1": "2ab6a63eff"
+  },
+  "assets/img/atlas3-pab-m-p1.webp": {
+   "bytes": 1288620,
+   "sha1": "f7243c200e"
+  },
+  "assets/img/atlas3-pab-m-p2.webp": {
+   "bytes": 878772,
+   "sha1": "1a17cc2c7f"
+  },
+  "assets/img/atlas3-pab-p1.webp": {
+   "bytes": 2623856,
+   "sha1": "9489e70e4f"
+  },
+  "assets/img/atlas3-pab-p2.webp": {
+   "bytes": 1743240,
+   "sha1": "50002c8bf3"
+  },
+  "assets/img/atlas3-pas-m-p1.webp": {
+   "bytes": 1251100,
+   "sha1": "1f631f5a84"
+  },
+  "assets/img/atlas3-pas-m-p2.webp": {
+   "bytes": 1178984,
+   "sha1": "8181c2905e"
+  },
+  "assets/img/atlas3-pas-p1.webp": {
+   "bytes": 2432328,
+   "sha1": "babf0ead1a"
+  },
+  "assets/img/atlas3-pas-p2.webp": {
+   "bytes": 2254130,
+   "sha1": "ab60493ecf"
+  },
+  "assets/img/atlas3-pcu-m-p1.webp": {
+   "bytes": 1668064,
+   "sha1": "57879b135e"
+  },
+  "assets/img/atlas3-pcu-m-p2.webp": {
+   "bytes": 1830906,
+   "sha1": "0eefc3297f"
+  },
+  "assets/img/atlas3-pcu-m-p3.webp": {
+   "bytes": 1663272,
+   "sha1": "8b80e4c2aa"
+  },
+  "assets/img/atlas3-pcu-p1.webp": {
+   "bytes": 3247458,
+   "sha1": "db20425762"
+  },
+  "assets/img/atlas3-pcu-p2.webp": {
+   "bytes": 3808792,
+   "sha1": "f292b15f62"
+  },
+  "assets/img/atlas3-pcu-p3.webp": {
+   "bytes": 3418640,
+   "sha1": "1f7f16c75b"
+  },
+  "assets/img/atlas3-pmc-m-p1.webp": {
+   "bytes": 1579564,
+   "sha1": "8333b145f0"
+  },
+  "assets/img/atlas3-pmc-m-p2.webp": {
+   "bytes": 1212248,
+   "sha1": "59d583f808"
+  },
+  "assets/img/atlas3-pmc-p1.webp": {
+   "bytes": 3249150,
+   "sha1": "bd2ff7b3a2"
+  },
+  "assets/img/atlas3-pmc-p2.webp": {
+   "bytes": 2514040,
+   "sha1": "be658f9ea9"
+  },
+  "assets/img/atlas3-pop-m-p1.webp": {
+   "bytes": 1240992,
+   "sha1": "73d8199826"
+  },
+  "assets/img/atlas3-pop-m-p2.webp": {
+   "bytes": 925016,
+   "sha1": "dda3738ab9"
+  },
+  "assets/img/atlas3-pop-p1.webp": {
+   "bytes": 2329226,
+   "sha1": "b4b3817ab2"
+  },
+  "assets/img/atlas3-pop-p2.webp": {
+   "bytes": 1738524,
+   "sha1": "90e00542a7"
+  },
+  "assets/img/atlas3-prof-m-p1.webp": {
+   "bytes": 997474,
+   "sha1": "4c37980e59"
+  },
+  "assets/img/atlas3-prof-m-p2.webp": {
+   "bytes": 805638,
+   "sha1": "02c0c8cdb6"
+  },
+  "assets/img/atlas3-prof-p1.webp": {
+   "bytes": 1819742,
+   "sha1": "a3ff8c6bbd"
+  },
+  "assets/img/atlas3-prof-p2.webp": {
+   "bytes": 1486954,
+   "sha1": "1a3df44607"
+  },
+  "assets/img/atlas3-rat-m-p1.webp": {
+   "bytes": 1396538,
+   "sha1": "bfb44a9970"
+  },
+  "assets/img/atlas3-rat-m-p2.webp": {
+   "bytes": 919410,
+   "sha1": "47a3c8db93"
+  },
+  "assets/img/atlas3-rat-p1.webp": {
+   "bytes": 2777070,
+   "sha1": "a098b5d0d3"
+  },
+  "assets/img/atlas3-rat-p2.webp": {
+   "bytes": 1832424,
+   "sha1": "4ded2f1d50"
+  },
+  "assets/img/atlas3-roc-m-p1.webp": {
+   "bytes": 1072244,
+   "sha1": "a34719d752"
+  },
+  "assets/img/atlas3-roc-m-p2.webp": {
+   "bytes": 743538,
+   "sha1": "13efa887c3"
+  },
+  "assets/img/atlas3-roc-p1.webp": {
+   "bytes": 1998920,
+   "sha1": "242afe4070"
+  },
+  "assets/img/atlas3-roc-p2.webp": {
+   "bytes": 1384458,
+   "sha1": "b2feefca77"
+  },
+  "assets/img/atlas3-rpt-m-p1.webp": {
+   "bytes": 1195712,
+   "sha1": "8cc638feae"
+  },
+  "assets/img/atlas3-rpt-m-p2.webp": {
+   "bytes": 1233600,
+   "sha1": "9e3444918e"
+  },
+  "assets/img/atlas3-rpt-m-p3.webp": {
+   "bytes": 25878,
+   "sha1": "9039fc4165"
+  },
+  "assets/img/atlas3-rpt-p1.webp": {
+   "bytes": 2352986,
+   "sha1": "7745f11687"
+  },
+  "assets/img/atlas3-rpt-p2.webp": {
+   "bytes": 2421836,
+   "sha1": "c9298d8639"
+  },
+  "assets/img/atlas3-rpt-p3.webp": {
+   "bytes": 50032,
+   "sha1": "5ca5c145d4"
+  },
+  "assets/img/atlas3-rup-m-p1.webp": {
+   "bytes": 1535268,
+   "sha1": "1a4481e850"
+  },
+  "assets/img/atlas3-rup-m-p2.webp": {
+   "bytes": 1170490,
+   "sha1": "bffe4ac01e"
+  },
+  "assets/img/atlas3-rup-p1.webp": {
+   "bytes": 3107886,
+   "sha1": "db638745e5"
+  },
+  "assets/img/atlas3-rup-p2.webp": {
+   "bytes": 2404870,
+   "sha1": "a2eb26ba2c"
+  },
+  "assets/img/atlas3-sal-m-p1.webp": {
+   "bytes": 941136,
+   "sha1": "856c77d5b2"
+  },
+  "assets/img/atlas3-sal-m-p2.webp": {
+   "bytes": 978462,
+   "sha1": "24f9cc0b4c"
+  },
+  "assets/img/atlas3-sal-m-p3.webp": {
+   "bytes": 307936,
+   "sha1": "be68f07cf7"
+  },
+  "assets/img/atlas3-sal-p1.webp": {
+   "bytes": 1746118,
+   "sha1": "a397624b35"
+  },
+  "assets/img/atlas3-sal-p2.webp": {
+   "bytes": 1861032,
+   "sha1": "7217bbe303"
+  },
+  "assets/img/atlas3-sal-p3.webp": {
+   "bytes": 588998,
+   "sha1": "4b8a330c49"
+  },
+  "assets/img/atlas3-slf-m-p1.webp": {
+   "bytes": 1311394,
+   "sha1": "0c7259ca9e"
+  },
+  "assets/img/atlas3-slf-m-p2.webp": {
+   "bytes": 1220318,
+   "sha1": "1b6f4121ff"
+  },
+  "assets/img/atlas3-slf-p1.webp": {
+   "bytes": 2630136,
+   "sha1": "50cbeb0225"
+  },
+  "assets/img/atlas3-slf-p2.webp": {
+   "bytes": 2481240,
+   "sha1": "58cf3810b2"
+  },
+  "assets/img/atlas3-tutu-m-p1.webp": {
+   "bytes": 1689110,
+   "sha1": "de9d9d9273"
+  },
+  "assets/img/atlas3-tutu-m-p2.webp": {
+   "bytes": 1608560,
+   "sha1": "2c3935727a"
+  },
+  "assets/img/atlas3-tutu-m-p3.webp": {
+   "bytes": 93330,
+   "sha1": "c61f873cf2"
+  },
+  "assets/img/atlas3-tutu-p1.webp": {
+   "bytes": 3341328,
+   "sha1": "c845b77b80"
+  },
+  "assets/img/atlas3-tutu-p2.webp": {
+   "bytes": 3139124,
+   "sha1": "df5444ff27"
+  },
+  "assets/img/atlas3-tutu-p3.webp": {
+   "bytes": 181882,
+   "sha1": "21575de2ab"
+  },
+  "assets/img/atlas3-yur-m-p1.webp": {
+   "bytes": 1451900,
+   "sha1": "7edf056b2e"
+  },
+  "assets/img/atlas3-yur-m-p2.webp": {
+   "bytes": 472934,
+   "sha1": "5598eecc4c"
+  },
+  "assets/img/atlas3-yur-p1.webp": {
+   "bytes": 2842298,
+   "sha1": "97ac7fb468"
+  },
+  "assets/img/atlas3-yur-p2.webp": {
+   "bytes": 911500,
+   "sha1": "177350efb5"
+  },
+  "assets/img/atlas3x-a37-can-m-p1.webp": {
+   "bytes": 409860,
+   "sha1": "7186f367c4"
+  },
+  "assets/img/atlas3x-a37-can-p1.webp": {
+   "bytes": 764782,
+   "sha1": "ac3c63bfa7"
+  },
+  "assets/img/atlas3x-a37-carter-m-p1.webp": {
+   "bytes": 110994,
+   "sha1": "6b7242af47"
+  },
+  "assets/img/atlas3x-a37-carter-p1.webp": {
+   "bytes": 212768,
+   "sha1": "ffb2995a3e"
+  },
+  "assets/img/atlas3x-a37-fla-m-p1.webp": {
+   "bytes": 132696,
+   "sha1": "cac84fcf89"
+  },
+  "assets/img/atlas3x-a37-fla-p1.webp": {
+   "bytes": 253480,
+   "sha1": "02505ee714"
+  },
+  "assets/img/atlas3x-a37-leo-m-p1.webp": {
+   "bytes": 524666,
+   "sha1": "6a4854168e"
+  },
+  "assets/img/atlas3x-a37-leo-p1.webp": {
+   "bytes": 991674,
+   "sha1": "c4905d7fef"
+  },
+  "assets/img/atlas3x-a37-oti-m-p1.webp": {
+   "bytes": 282610,
+   "sha1": "4a07e4dc35"
+  },
+  "assets/img/atlas3x-a37-oti-p1.webp": {
+   "bytes": 585340,
+   "sha1": "7ae2058644"
+  },
+  "assets/img/atlas3x-a37-pmc-p1.webp": {
+   "bytes": 74334,
+   "sha1": "8bb7b11063"
+  },
+  "assets/img/atlas3x-a37-rpt-m-p1.webp": {
+   "bytes": 144462,
+   "sha1": "379a9c52dd"
+  },
+  "assets/img/atlas3x-a37-rpt-p1.webp": {
+   "bytes": 304646,
+   "sha1": "5702f79218"
+  },
+  "assets/img/atlas3x-a37k-can-m-p1.webp": {
+   "bytes": 353356,
+   "sha1": "a9634aab64"
+  },
+  "assets/img/atlas3x-a37k-can-p1.webp": {
+   "bytes": 575466,
+   "sha1": "aa9a464856"
+  },
+  "assets/img/atlas3x-bom-oti-m-p1.webp": {
+   "bytes": 419290,
+   "sha1": "b0752d6593"
+  },
+  "assets/img/atlas3x-bom-oti-p1.webp": {
+   "bytes": 712866,
+   "sha1": "cbf707cd62"
+  },
+  "assets/img/atlas3x-brazo-chr.webp": {
+   "bytes": 179904,
+   "sha1": "3f3a9272a0"
+  },
+  "assets/img/atlas3x-caballo-can.webp": {
+   "bytes": 818764,
+   "sha1": "e127e94cfa"
+  },
+  "assets/img/atlas3x-duo-nic.webp": {
+   "bytes": 992378,
+   "sha1": "881bebc3d7"
+  },
+  "assets/img/atlas3x-e-pod-pcu-c44.webp": {
+   "bytes": 584250,
+   "sha1": "97d2947ddf"
+  },
+  "assets/img/atlas3x-e-pod-pcu.webp": {
+   "bytes": 1938264,
+   "sha1": "9d73a06c39"
+  },
+  "assets/img/atlas3x-e-quieto-pcu-c44.webp": {
+   "bytes": 870606,
+   "sha1": "6186b537bd"
+  },
+  "assets/img/atlas3x-e-quieto-pcu.webp": {
+   "bytes": 1478298,
+   "sha1": "8ad69a1cdf"
+  },
+  "assets/img/atlas3x-e39-carter-m-p1.webp": {
+   "bytes": 119114,
+   "sha1": "f435cf3ed5"
+  },
+  "assets/img/atlas3x-e39-carter-p1.webp": {
+   "bytes": 220804,
+   "sha1": "ccc35b3838"
+  },
+  "assets/img/atlas3x-e39-chr-m-p1.webp": {
+   "bytes": 112130,
+   "sha1": "32f36c5cdb"
+  },
+  "assets/img/atlas3x-e39-chr-p1.webp": {
+   "bytes": 213818,
+   "sha1": "b54ad472a4"
+  },
+  "assets/img/atlas3x-e39-hua-m-p1.webp": {
+   "bytes": 191758,
+   "sha1": "394b06c6df"
+  },
+  "assets/img/atlas3x-e39-hua-p1.webp": {
+   "bytes": 390492,
+   "sha1": "a8423f9314"
+  },
+  "assets/img/atlas3x-e39-pmc-m-p1.webp": {
+   "bytes": 131582,
+   "sha1": "6937faefb3"
+  },
+  "assets/img/atlas3x-e39-pmc-p1.webp": {
+   "bytes": 258084,
+   "sha1": "23be57fdb0"
+  },
+  "assets/img/atlas3x-e39-pop-m-p1.webp": {
+   "bytes": 113938,
+   "sha1": "8dfc9c41c1"
+  },
+  "assets/img/atlas3x-e39-pop-p1.webp": {
+   "bytes": 213412,
+   "sha1": "2516de3020"
+  },
+  "assets/img/atlas3x-e39-rat-m-p1.webp": {
+   "bytes": 127872,
+   "sha1": "13478ff980"
+  },
+  "assets/img/atlas3x-e39-rat-p1.webp": {
+   "bytes": 257206,
+   "sha1": "e0240cec9d"
+  },
+  "assets/img/atlas3x-e39-rpt-m-p1.webp": {
+   "bytes": 349136,
+   "sha1": "bd3b917c8c"
+  },
+  "assets/img/atlas3x-e39-rpt-p1.webp": {
+   "bytes": 593608,
+   "sha1": "7f620b3274"
+  },
+  "assets/img/atlas3x-e39-slf-m-p1.webp": {
+   "bytes": 153992,
+   "sha1": "bf0492396b"
+  },
+  "assets/img/atlas3x-e39-slf-p1.webp": {
+   "bytes": 308446,
+   "sha1": "a8ace8ea85"
+  },
+  "assets/img/atlas3x-ent-prof.webp": {
+   "bytes": 686828,
+   "sha1": "1ae21bc7b3"
+  },
+  "assets/img/atlas3x-esp-oti.webp": {
+   "bytes": 291122,
+   "sha1": "c256d764a5"
+  },
+  "assets/img/atlas3x-esp-rup.webp": {
+   "bytes": 357446,
+   "sha1": "d2260ce5be"
+  },
+  "assets/img/atlas3x-flu-bot-m-p1.webp": {
+   "bytes": 446866,
+   "sha1": "884b97c0a5"
+  },
+  "assets/img/atlas3x-flu-bot-p1.webp": {
+   "bytes": 782736,
+   "sha1": "f98b778ee2"
+  },
+  "assets/img/atlas3x-flu-can-m-p1.webp": {
+   "bytes": 517340,
+   "sha1": "dce95697cd"
+  },
+  "assets/img/atlas3x-flu-can-p1.webp": {
+   "bytes": 891788,
+   "sha1": "15fc69697f"
+  },
+  "assets/img/atlas3x-flu-carter-m-p1.webp": {
+   "bytes": 429108,
+   "sha1": "b5128ee664"
+  },
+  "assets/img/atlas3x-flu-carter-p1.webp": {
+   "bytes": 737632,
+   "sha1": "96dc0f196a"
+  },
+  "assets/img/atlas3x-flu-chr-m-p1.webp": {
+   "bytes": 585996,
+   "sha1": "c9264b32aa"
+  },
+  "assets/img/atlas3x-flu-chr-p1.webp": {
+   "bytes": 1051502,
+   "sha1": "21e5c81170"
+  },
+  "assets/img/atlas3x-flu-dos-m-p1.webp": {
+   "bytes": 538926,
+   "sha1": "5ffe5b862b"
+  },
+  "assets/img/atlas3x-flu-dos-p1.webp": {
+   "bytes": 930360,
+   "sha1": "ca54bb4ee7"
+  },
+  "assets/img/atlas3x-flu-leo-m-p1.webp": {
+   "bytes": 483842,
+   "sha1": "c1b2dcac2f"
+  },
+  "assets/img/atlas3x-flu-leo-p1.webp": {
+   "bytes": 843178,
+   "sha1": "b6dbc18ec9"
+  },
+  "assets/img/atlas3x-flu-oti-m-p1.webp": {
+   "bytes": 481012,
+   "sha1": "610d926772"
+  },
+  "assets/img/atlas3x-flu-oti-p1.webp": {
+   "bytes": 851508,
+   "sha1": "7f01d49e2e"
+  },
+  "assets/img/atlas3x-flu-pmc-m-p1.webp": {
+   "bytes": 570824,
+   "sha1": "6b93a56bea"
+  },
+  "assets/img/atlas3x-flu-pmc-p1.webp": {
+   "bytes": 990876,
+   "sha1": "21ca2639fe"
+  },
+  "assets/img/atlas3x-flu-pop-m-p1.webp": {
+   "bytes": 432598,
+   "sha1": "17d9e9ec6e"
+  },
+  "assets/img/atlas3x-flu-pop-p1.webp": {
+   "bytes": 727284,
+   "sha1": "8cb032831e"
+  },
+  "assets/img/atlas3x-flu-prof-m-p1.webp": {
+   "bytes": 529856,
+   "sha1": "a633eacbbf"
+  },
+  "assets/img/atlas3x-flu-prof-p1.webp": {
+   "bytes": 900530,
+   "sha1": "9312f0d291"
+  },
+  "assets/img/atlas3x-flu-roc-m-p1.webp": {
+   "bytes": 518960,
+   "sha1": "68a4c0d6f4"
+  },
+  "assets/img/atlas3x-flu-roc-p1.webp": {
+   "bytes": 902316,
+   "sha1": "63655f56c2"
+  },
+  "assets/img/atlas3x-flu-sal-m-p1.webp": {
+   "bytes": 543584,
+   "sha1": "cbd85ebf34"
+  },
+  "assets/img/atlas3x-flu-sal-p1.webp": {
+   "bytes": 955046,
+   "sha1": "837476e616"
+  },
+  "assets/img/atlas3x-flu-tutu-m-p1.webp": {
+   "bytes": 861342,
+   "sha1": "b6e87bfce8"
+  },
+  "assets/img/atlas3x-flu-tutu-p1.webp": {
+   "bytes": 1522250,
+   "sha1": "3de736fbbd"
+  },
+  "assets/img/atlas3x-golpes-ayu.webp": {
+   "bytes": 693684,
+   "sha1": "2a5c471da7"
+  },
+  "assets/img/atlas3x-golpes-dos.webp": {
+   "bytes": 592182,
+   "sha1": "76c04c885c"
+  },
+  "assets/img/atlas3x-golpes-kur.webp": {
+   "bytes": 347854,
+   "sha1": "ed803ee816"
+  },
+  "assets/img/atlas3x-golpes-leo.webp": {
+   "bytes": 663510,
+   "sha1": "f06b745915"
+  },
+  "assets/img/atlas3x-golpes-pas.webp": {
+   "bytes": 385074,
+   "sha1": "d897029753"
+  },
+  "assets/img/atlas3x-golpes-prof.webp": {
+   "bytes": 797278,
+   "sha1": "ec80d380f5"
+  },
+  "assets/img/atlas3x-golpes-rpt.webp": {
+   "bytes": 405136,
+   "sha1": "283e2f3c75"
+  },
+  "assets/img/atlas3x-golpes-tutu.webp": {
+   "bytes": 1020684,
+   "sha1": "d3dc6885bd"
+  },
+  "assets/img/atlas3x-guante-ayu.webp": {
+   "bytes": 305082,
+   "sha1": "227caaf2f3"
+  },
+  "assets/img/atlas3x-h42-ayu-m-p1.webp": {
+   "bytes": 106188,
+   "sha1": "a49dd00a56"
+  },
+  "assets/img/atlas3x-h42-ayu-p1.webp": {
+   "bytes": 206460,
+   "sha1": "bb411cd84e"
+  },
+  "assets/img/atlas3x-h42-bot-m-p1.webp": {
+   "bytes": 134310,
+   "sha1": "eb04bb186c"
+  },
+  "assets/img/atlas3x-h42-bot-p1.webp": {
+   "bytes": 267006,
+   "sha1": "1f3613dfac"
+  },
+  "assets/img/atlas3x-h42-can-m-p1.webp": {
+   "bytes": 140582,
+   "sha1": "a4d0a931fe"
+  },
+  "assets/img/atlas3x-h42-can-p1.webp": {
+   "bytes": 288594,
+   "sha1": "7c7ff6ad1a"
+  },
+  "assets/img/atlas3x-h42-dos-m-p1.webp": {
+   "bytes": 123748,
+   "sha1": "7c7304c0d3"
+  },
+  "assets/img/atlas3x-h42-dos-p1.webp": {
+   "bytes": 244232,
+   "sha1": "19c40be15b"
+  },
+  "assets/img/atlas3x-h42-fla-m-p1.webp": {
+   "bytes": 115804,
+   "sha1": "bd17ccafb1"
+  },
+  "assets/img/atlas3x-h42-fla-p1.webp": {
+   "bytes": 222858,
+   "sha1": "0c8cfbaf07"
+  },
+  "assets/img/atlas3x-h42-kur-m-p1.webp": {
+   "bytes": 104622,
+   "sha1": "e40eb027a2"
+  },
+  "assets/img/atlas3x-h42-kur-p1.webp": {
+   "bytes": 204378,
+   "sha1": "07ff110181"
+  },
+  "assets/img/atlas3x-h42-nic-m-p1.webp": {
+   "bytes": 162478,
+   "sha1": "18e7c7b679"
+  },
+  "assets/img/atlas3x-h42-nic-p1.webp": {
+   "bytes": 332814,
+   "sha1": "663620b3d6"
+  },
+  "assets/img/atlas3x-h42-oti-m-p1.webp": {
+   "bytes": 124846,
+   "sha1": "0ddd3a933d"
+  },
+  "assets/img/atlas3x-h42-oti-p1.webp": {
+   "bytes": 247132,
+   "sha1": "c80336106c"
+  },
+  "assets/img/atlas3x-h42-pab-m-p1.webp": {
+   "bytes": 148760,
+   "sha1": "7d435a9866"
+  },
+  "assets/img/atlas3x-h42-pab-p1.webp": {
+   "bytes": 307512,
+   "sha1": "04e4b1b42c"
+  },
+  "assets/img/atlas3x-h42-pas-m-p1.webp": {
+   "bytes": 136422,
+   "sha1": "44e26f870c"
+  },
+  "assets/img/atlas3x-h42-pas-p1.webp": {
+   "bytes": 257722,
+   "sha1": "e41439cd9d"
+  },
+  "assets/img/atlas3x-h42-pcu-m-p1.webp": {
+   "bytes": 176458,
+   "sha1": "404ac0e70d"
+  },
+  "assets/img/atlas3x-h42-pcu-p1.webp": {
+   "bytes": 345916,
+   "sha1": "1aeb022c84"
+  },
+  "assets/img/atlas3x-h42-roc-m-p1.webp": {
+   "bytes": 91198,
+   "sha1": "a968b614d3"
+  },
+  "assets/img/atlas3x-h42-roc-p1.webp": {
+   "bytes": 168210,
+   "sha1": "8e92258cd7"
+  },
+  "assets/img/atlas3x-h42-rup-m-p1.webp": {
+   "bytes": 170698,
+   "sha1": "b8415cfd31"
+  },
+  "assets/img/atlas3x-h42-rup-p1.webp": {
+   "bytes": 337650,
+   "sha1": "9917bc6bae"
+  },
+  "assets/img/atlas3x-h42-sal-m-p1.webp": {
+   "bytes": 112722,
+   "sha1": "542b87116f"
+  },
+  "assets/img/atlas3x-h42-sal-p1.webp": {
+   "bytes": 210714,
+   "sha1": "b4ed86b465"
+  },
+  "assets/img/atlas3x-h42-yur-m-p1.webp": {
+   "bytes": 130226,
+   "sha1": "be11b36ab4"
+  },
+  "assets/img/atlas3x-h42-yur-p1.webp": {
+   "bytes": 249946,
+   "sha1": "9a84f33a83"
+  },
+  "assets/img/atlas3x-h42e-pcu-m-p1.webp": {
+   "bytes": 224236,
+   "sha1": "d4056a0303"
+  },
+  "assets/img/atlas3x-h42e-pcu-p1.webp": {
+   "bytes": 469346,
+   "sha1": "22544ecfdf"
+  },
+  "assets/img/atlas3x-h51-roc-m-p1.webp": {
+   "bytes": 90420,
+   "sha1": "aabec4ac13"
+  },
+  "assets/img/atlas3x-h51-roc-p1.webp": {
+   "bytes": 170644,
+   "sha1": "1972ac03e3"
+  },
+  "assets/img/atlas3x-intro-ayu.webp": {
+   "bytes": 322812,
+   "sha1": "99d44da52b"
+  },
+  "assets/img/atlas3x-intro-kur.webp": {
+   "bytes": 319976,
+   "sha1": "e3f84dce18"
+  },
+  "assets/img/atlas3x-intro-nic.webp": {
+   "bytes": 506226,
+   "sha1": "4e9b40bb0d"
+  },
+  "assets/img/atlas3x-intro-pab.webp": {
+   "bytes": 463622,
+   "sha1": "7c5a6ba76b"
+  },
+  "assets/img/atlas3x-intro-pas.webp": {
+   "bytes": 370694,
+   "sha1": "0cebb07667"
+  },
+  "assets/img/atlas3x-intro-pmc.webp": {
+   "bytes": 424608,
+   "sha1": "b37c03b25b"
+  },
+  "assets/img/atlas3x-intro-rpt.webp": {
+   "bytes": 364282,
+   "sha1": "62ff6a3055"
+  },
+  "assets/img/atlas3x-intro-yur.webp": {
+   "bytes": 283554,
+   "sha1": "36c170beb4"
+  },
+  "assets/img/atlas3x-mw-ayu.webp": {
+   "bytes": 599268,
+   "sha1": "c9739448f3"
+  },
+  "assets/img/atlas3x-par-ayu.webp": {
+   "bytes": 265554,
+   "sha1": "474e4d0e45"
+  },
+  "assets/img/atlas3x-par-bot.webp": {
+   "bytes": 271920,
+   "sha1": "8f490094bc"
+  },
+  "assets/img/atlas3x-par-can.webp": {
+   "bytes": 283638,
+   "sha1": "bc32f35e46"
+  },
+  "assets/img/atlas3x-par-carter.webp": {
+   "bytes": 203464,
+   "sha1": "6328ad7ad4"
+  },
+  "assets/img/atlas3x-par-chr.webp": {
+   "bytes": 211926,
+   "sha1": "f69ec1d201"
+  },
+  "assets/img/atlas3x-par-dos.webp": {
+   "bytes": 265218,
+   "sha1": "f8b368067f"
+  },
+  "assets/img/atlas3x-par-fla.webp": {
+   "bytes": 230962,
+   "sha1": "01f72b6939"
+  },
+  "assets/img/atlas3x-par-hua.webp": {
+   "bytes": 329492,
+   "sha1": "943ac47931"
+  },
+  "assets/img/atlas3x-par-kur.webp": {
+   "bytes": 214146,
+   "sha1": "f1e4493944"
+  },
+  "assets/img/atlas3x-par-leo.webp": {
+   "bytes": 271218,
+   "sha1": "d31175601b"
+  },
+  "assets/img/atlas3x-par-nic.webp": {
+   "bytes": 290642,
+   "sha1": "5d509be254"
+  },
+  "assets/img/atlas3x-par-oti.webp": {
+   "bytes": 230250,
+   "sha1": "81d6fdc06d"
+  },
+  "assets/img/atlas3x-par-pab.webp": {
+   "bytes": 312736,
+   "sha1": "8e3393ad1e"
+  },
+  "assets/img/atlas3x-par-pas.webp": {
+   "bytes": 275316,
+   "sha1": "8d405b4858"
+  },
+  "assets/img/atlas3x-par-pcu-c44.webp": {
+   "bytes": 412666,
+   "sha1": "7ddcf3bde5"
+  },
+  "assets/img/atlas3x-par-pcu.webp": {
+   "bytes": 849616,
+   "sha1": "319c757897"
+  },
+  "assets/img/atlas3x-par-pop.webp": {
+   "bytes": 222480,
+   "sha1": "337e35f29e"
+  },
+  "assets/img/atlas3x-par-prof.webp": {
+   "bytes": 170548,
+   "sha1": "e5384bf784"
+  },
+  "assets/img/atlas3x-par-roc.webp": {
+   "bytes": 187364,
+   "sha1": "8931ecff73"
+  },
+  "assets/img/atlas3x-par-rpt.webp": {
+   "bytes": 284424,
+   "sha1": "ea8ec63afb"
+  },
+  "assets/img/atlas3x-par-rup.webp": {
+   "bytes": 304204,
+   "sha1": "17297b2677"
+  },
+  "assets/img/atlas3x-par-sal.webp": {
+   "bytes": 217222,
+   "sha1": "6172c9f23e"
+  },
+  "assets/img/atlas3x-par-slf.webp": {
+   "bytes": 273300,
+   "sha1": "715b2a96c2"
+  },
+  "assets/img/atlas3x-par-tutu.webp": {
+   "bytes": 387796,
+   "sha1": "30329949be"
+  },
+  "assets/img/atlas3x-par-yur.webp": {
+   "bytes": 228910,
+   "sha1": "1e67e79d46"
+  },
+  "assets/img/atlas3x-pod-ayu.webp": {
+   "bytes": 859122,
+   "sha1": "c10c31d416"
+  },
+  "assets/img/atlas3x-pod-bot.webp": {
+   "bytes": 1051460,
+   "sha1": "bc35e3e2a7"
+  },
+  "assets/img/atlas3x-pod-can.webp": {
+   "bytes": 1140846,
+   "sha1": "ff439b5475"
+  },
+  "assets/img/atlas3x-pod-carter.webp": {
+   "bytes": 905072,
+   "sha1": "168c47d3c3"
+  },
+  "assets/img/atlas3x-pod-chr.webp": {
+   "bytes": 887746,
+   "sha1": "fc14046c87"
+  },
+  "assets/img/atlas3x-pod-dos.webp": {
+   "bytes": 1178298,
+   "sha1": "b6bf0e7e9e"
+  },
+  "assets/img/atlas3x-pod-fla.webp": {
+   "bytes": 786520,
+   "sha1": "859297357c"
+  },
+  "assets/img/atlas3x-pod-hua.webp": {
+   "bytes": 1217192,
+   "sha1": "b4daf842a2"
+  },
+  "assets/img/atlas3x-pod-leo.webp": {
+   "bytes": 1035924,
+   "sha1": "da58b21090"
+  },
+  "assets/img/atlas3x-pod-oti.webp": {
+   "bytes": 1035044,
+   "sha1": "7f3b3c007c"
+  },
+  "assets/img/atlas3x-pod-pas.webp": {
+   "bytes": 1129562,
+   "sha1": "16ce70975d"
+  },
+  "assets/img/atlas3x-pod-pmc.webp": {
+   "bytes": 1133964,
+   "sha1": "50aa44e76f"
+  },
+  "assets/img/atlas3x-pod-pop.webp": {
+   "bytes": 860180,
+   "sha1": "63dd7dc48e"
+  },
+  "assets/img/atlas3x-pod-prof.webp": {
+   "bytes": 855050,
+   "sha1": "007ed27a06"
+  },
+  "assets/img/atlas3x-pod-rat.webp": {
+   "bytes": 1062404,
+   "sha1": "cece683120"
+  },
+  "assets/img/atlas3x-pod-roc.webp": {
+   "bytes": 883918,
+   "sha1": "d27dc14034"
+  },
+  "assets/img/atlas3x-pod-rpt.webp": {
+   "bytes": 917612,
+   "sha1": "6fe00ebc35"
+  },
+  "assets/img/atlas3x-pod-rup.webp": {
+   "bytes": 902614,
+   "sha1": "105581b41e"
+  },
+  "assets/img/atlas3x-pod-sal.webp": {
+   "bytes": 1000304,
+   "sha1": "7bab01172d"
+  },
+  "assets/img/atlas3x-pod-slf.webp": {
+   "bytes": 1029248,
+   "sha1": "5194977423"
+  },
+  "assets/img/atlas3x-pod-tutu.webp": {
+   "bytes": 1820924,
+   "sha1": "185ecee69c"
+  },
+  "assets/img/atlas3x-reto-kur.webp": {
+   "bytes": 704258,
+   "sha1": "e23b3d0341"
+  },
+  "assets/img/atlas3x-t-pod-pcu-c44.webp": {
+   "bytes": 485884,
+   "sha1": "95afe3746a"
+  },
+  "assets/img/atlas3x-t-pod-pcu.webp": {
+   "bytes": 1616260,
+   "sha1": "f44d4a9313"
+  },
+  "assets/img/atlas3x-t-quieto-pcu-c44.webp": {
+   "bytes": 753402,
+   "sha1": "b1c0ab085e"
+  },
+  "assets/img/atlas3x-t-quieto-pcu.webp": {
+   "bytes": 1254556,
+   "sha1": "53d4f6ab5d"
+  },
+  "assets/img/ayu-idle.webp": {
+   "bytes": 184410,
+   "sha1": "e413fe6b5d"
+  },
+  "assets/img/bar-crate.webp": {
+   "bytes": 71810,
+   "sha1": "bdf87714e8"
+  },
+  "assets/img/bg-bar.webp": {
+   "bytes": 141538,
+   "sha1": "d0d11aa57e"
+  },
+  "assets/img/bg-bar2.webp": {
+   "bytes": 151524,
+   "sha1": "fc580081e3"
+  },
+  "assets/img/bg-estadio.webp": {
+   "bytes": 206076,
+   "sha1": "f48c91db2a"
+  },
+  "assets/img/bg-henkka.webp": {
+   "bytes": 136058,
+   "sha1": "5da9051528"
+  },
+  "assets/img/bg-metro.webp": {
+   "bytes": 75016,
+   "sha1": "1fc6cafb1a"
+  },
+  "assets/img/bg-rossa.webp": {
+   "bytes": 252254,
+   "sha1": "30c95cf116"
+  },
+  "assets/img/bg-vega.webp": {
+   "bytes": 295658,
+   "sha1": "953ee3e814"
+  },
+  "assets/img/bom-idle.webp": {
+   "bytes": 52856,
+   "sha1": "7b1446d8c1"
+  },
+  "assets/img/bot-idle.webp": {
+   "bytes": 63854,
+   "sha1": "e88679e15d"
+  },
+  "assets/img/can-idle.webp": {
+   "bytes": 80294,
+   "sha1": "b94974b6a4"
+  },
+  "assets/img/car-cuchufli.webp": {
+   "bytes": 42234,
+   "sha1": "67f75b489f"
+  },
+  "assets/img/car-ola.webp": {
+   "bytes": 123610,
+   "sha1": "564e942f00"
+  },
+  "assets/img/carter-airkick.webp": {
+   "bytes": 84604,
+   "sha1": "356a529e61"
+  },
+  "assets/img/carter-crouch.webp": {
+   "bytes": 61028,
+   "sha1": "21c2938547"
+  },
+  "assets/img/carter-cupper.webp": {
+   "bytes": 53946,
+   "sha1": "d2eb6b195f"
+  },
+  "assets/img/carter-grab.webp": {
+   "bytes": 64730,
+   "sha1": "3501e74f4b"
+  },
+  "assets/img/carter-hurt.webp": {
+   "bytes": 63424,
+   "sha1": "77f3561712"
+  },
+  "assets/img/carter-idle.webp": {
+   "bytes": 50492,
+   "sha1": "aad9e67e83"
+  },
+  "assets/img/carter-kick.webp": {
+   "bytes": 47192,
+   "sha1": "74bc88acd2"
+  },
+  "assets/img/carter-ko.webp": {
+   "bytes": 112048,
+   "sha1": "d69654be23"
+  },
+  "assets/img/carter-lowpunch.webp": {
+   "bytes": 69482,
+   "sha1": "8282f18f41"
+  },
+  "assets/img/carter-punch.webp": {
+   "bytes": 59620,
+   "sha1": "2aa7bb8f53"
+  },
+  "assets/img/carter-special.webp": {
+   "bytes": 77866,
+   "sha1": "47fc24bcdb"
+  },
+  "assets/img/carter-stomp.webp": {
+   "bytes": 59702,
+   "sha1": "a8ef8b7c46"
+  },
+  "assets/img/carter-super.webp": {
+   "bytes": 65708,
+   "sha1": "d0a5bb9f3b"
+  },
+  "assets/img/carter-sweep.webp": {
+   "bytes": 74768,
+   "sha1": "6b6427b216"
+  },
+  "assets/img/carter-taunt.webp": {
+   "bytes": 52582,
+   "sha1": "14b8bdbdc0"
+  },
+  "assets/img/carter-throw.webp": {
+   "bytes": 69694,
+   "sha1": "95e2afb2b5"
+  },
+  "assets/img/carter-uppercut.webp": {
+   "bytes": 43568,
+   "sha1": "677e9948db"
+  },
+  "assets/img/carter-win.webp": {
+   "bytes": 54732,
+   "sha1": "770b44e517"
+  },
+  "assets/img/chr-caja3-abierta.webp": {
+   "bytes": 67606,
+   "sha1": "8b92eb9cc0"
+  },
+  "assets/img/chr-caja3-cerrada.webp": {
+   "bytes": 394038,
+   "sha1": "2e81cd5aad"
+  },
+  "assets/img/chr-idle.webp": {
+   "bytes": 51742,
+   "sha1": "5809255f26"
+  },
+  "assets/img/city-ac.webp": {
+   "bytes": 66882,
+   "sha1": "89d4632bbf"
+  },
+  "assets/img/city-chimney.webp": {
+   "bytes": 78670,
+   "sha1": "55084920a1"
+  },
+  "assets/img/com-alonso.webp": {
+   "bytes": 7732,
+   "sha1": "0291bd4583"
+  },
+  "assets/img/com-arconte.webp": {
+   "bytes": 25010,
+   "sha1": "68b0e8cb53"
+  },
+  "assets/img/com-batousaittv.webp": {
+   "bytes": 27444,
+   "sha1": "0a782fa688"
+  },
+  "assets/img/com-bernagonia.webp": {
+   "bytes": 5444,
+   "sha1": "15b4069202"
+  },
+  "assets/img/com-eltruenoz.webp": {
+   "bytes": 25778,
+   "sha1": "dd92f444c5"
+  },
+  "assets/img/com-frikigonia.webp": {
+   "bytes": 14776,
+   "sha1": "8cb03aa454"
+  },
+  "assets/img/com-frikigonia53b.webp": {
+   "bytes": 22342,
+   "sha1": "3ff5534bbe"
+  },
+  "assets/img/com-fromhell.webp": {
+   "bytes": 18188,
+   "sha1": "3e637664c4"
+  },
+  "assets/img/com-gamedxs.webp": {
+   "bytes": 19168,
+   "sha1": "22b0883081"
+  },
+  "assets/img/com-henkka.webp": {
+   "bytes": 8624,
+   "sha1": "3fbdf8ca88"
+  },
+  "assets/img/com-james.webp": {
+   "bytes": 19328,
+   "sha1": "ec1c7565c9"
+  },
+  "assets/img/com-jorgemancilla.webp": {
+   "bytes": 27758,
+   "sha1": "4d0711ffd1"
+  },
+  "assets/img/com-jorgemancilla53.webp": {
+   "bytes": 27930,
+   "sha1": "464f8b4e8d"
+  },
+  "assets/img/com-jp.webp": {
+   "bytes": 10786,
+   "sha1": "8ed14d664e"
+  },
+  "assets/img/com-kokegoldzeo.webp": {
+   "bytes": 7600,
+   "sha1": "fa71b2e8bb"
+  },
+  "assets/img/com-maisheetapp.webp": {
+   "bytes": 4504,
+   "sha1": "0cee828cc5"
+  },
+  "assets/img/com-malaclase.webp": {
+   "bytes": 11892,
+   "sha1": "ac36ad977f"
+  },
+  "assets/img/com-manuelcass.webp": {
+   "bytes": 2450,
+   "sha1": "d90f28222e"
+  },
+  "assets/img/com-piperetro.webp": {
+   "bytes": 7076,
+   "sha1": "0cd951e1a9"
+  },
+  "assets/img/com-raphagh.webp": {
+   "bytes": 7628,
+   "sha1": "27fdb83d00"
+  },
+  "assets/img/com-shengue.webp": {
+   "bytes": 23566,
+   "sha1": "1f1673a684"
+  },
+  "assets/img/com-sonidourbano.webp": {
+   "bytes": 14410,
+   "sha1": "4e2f0db362"
+  },
+  "assets/img/com-tioragnar.webp": {
+   "bytes": 14220,
+   "sha1": "3bd4f747ce"
+  },
+  "assets/img/com-tiosektor.webp": {
+   "bytes": 13152,
+   "sha1": "bc8d64e64c"
+  },
+  "assets/img/com-troy.webp": {
+   "bytes": 25960,
+   "sha1": "e0b52faddf"
+  },
+  "assets/img/com-wilson.webp": {
+   "bytes": 16034,
+   "sha1": "3810357de7"
+  },
+  "assets/img/com-xwolfr.webp": {
+   "bytes": 11530,
+   "sha1": "9649fd62d0"
+  },
+  "assets/img/copa51-festigame.webp": {
+   "bytes": 54258,
+   "sha1": "4f3d3b6cdb"
+  },
+  "assets/img/copa52-festigame.webp": {
+   "bytes": 48646,
+   "sha1": "8f81c9009a"
+  },
+  "assets/img/copa52-recorte.webp": {
+   "bytes": 49880,
+   "sha1": "8b43de58be"
+  },
+  "assets/img/credits-pronto.jpg": {
+   "bytes": 145344,
+   "sha1": "ebb7d63618"
+  },
+  "assets/img/demon.webp": {
+   "bytes": 99522,
+   "sha1": "66ebe94d6b"
+  },
+  "assets/img/dos-idle.webp": {
+   "bytes": 67772,
+   "sha1": "6f4fcd6026"
+  },
+  "assets/img/equipo57.webp": {
+   "bytes": 68210,
+   "sha1": "bb9b67143e"
+  },
+  "assets/img/fer-cart.webp": {
+   "bytes": 139338,
+   "sha1": "ce1f2dcc87"
+  },
+  "assets/img/fer-sack.webp": {
+   "bytes": 96840,
+   "sha1": "ce9e0862af"
+  },
+  "assets/img/fer-tomato.webp": {
+   "bytes": 88554,
+   "sha1": "b955fee709"
+  },
+  "assets/img/fla-idle.webp": {
+   "bytes": 52074,
+   "sha1": "084577bc00"
+  },
+  "assets/img/fun-mote.webp": {
+   "bytes": 50840,
+   "sha1": "be65900fe7"
+  },
+  "assets/img/hua-idle.webp": {
+   "bytes": 76280,
+   "sha1": "69a3723f06"
+  },
+  "assets/img/hurt-sheet.webp": {
+   "bytes": 227076,
+   "sha1": "ce8193196a"
+  },
+  "assets/img/kur-idle.webp": {
+   "bytes": 44444,
+   "sha1": "2fbfbd673b"
+  },
+  "assets/img/leo-airkick.webp": {
+   "bytes": 112492,
+   "sha1": "dae7e05cb8"
+  },
+  "assets/img/leo-cable.webp": {
+   "bytes": 98414,
+   "sha1": "8f38fdecc4"
+  },
+  "assets/img/leo-crouch.webp": {
+   "bytes": 91434,
+   "sha1": "dd0448bc96"
+  },
+  "assets/img/leo-cupper.webp": {
+   "bytes": 69722,
+   "sha1": "b0ca50d13b"
+  },
+  "assets/img/leo-grab.webp": {
+   "bytes": 95652,
+   "sha1": "780685cb2f"
+  },
+  "assets/img/leo-hurt.webp": {
+   "bytes": 97322,
+   "sha1": "928165cf7d"
+  },
+  "assets/img/leo-idle.webp": {
+   "bytes": 73600,
+   "sha1": "45f409fe35"
+  },
+  "assets/img/leo-kick.webp": {
+   "bytes": 76548,
+   "sha1": "1f24374521"
+  },
+  "assets/img/leo-ko.webp": {
+   "bytes": 237866,
+   "sha1": "a080936887"
+  },
+  "assets/img/leo-lowpunch.webp": {
+   "bytes": 115154,
+   "sha1": "a8816b2a43"
+  },
+  "assets/img/leo-punch.webp": {
+   "bytes": 81674,
+   "sha1": "0275f9fa4a"
+  },
+  "assets/img/leo-special.webp": {
+   "bytes": 82266,
+   "sha1": "921fc8de6f"
+  },
+  "assets/img/leo-spin.webp": {
+   "bytes": 102456,
+   "sha1": "2451cbbc2d"
+  },
+  "assets/img/leo-stomp.webp": {
+   "bytes": 88740,
+   "sha1": "343120d06a"
+  },
+  "assets/img/leo-super.webp": {
+   "bytes": 88168,
+   "sha1": "0cb74dff66"
+  },
+  "assets/img/leo-sweep.webp": {
+   "bytes": 118184,
+   "sha1": "d7e5830f03"
+  },
+  "assets/img/leo-taunt.webp": {
+   "bytes": 80258,
+   "sha1": "d04bbf5e43"
+  },
+  "assets/img/leo-throw.webp": {
+   "bytes": 91454,
+   "sha1": "db1e575a29"
+  },
+  "assets/img/leo-uppercut.webp": {
+   "bytes": 54724,
+   "sha1": "69bf25a005"
+  },
+  "assets/img/leo-win.webp": {
+   "bytes": 78350,
+   "sha1": "46d8e94508"
+  },
+  "assets/img/mapas3-mini.webp": {
+   "bytes": 1251696,
+   "sha1": "a2afd458a2"
+  },
+  "assets/img/mei-carro.webp": {
+   "bytes": 59220,
+   "sha1": "db67030676"
+  },
+  "assets/img/menu-bg.jpg": {
+   "bytes": 93893,
+   "sha1": "dc9d9e2006"
+  },
+  "assets/img/mer-garzon.webp": {
+   "bytes": 36540,
+   "sha1": "06dd7712dd"
+  },
+  "assets/img/metro-bench.webp": {
+   "bytes": 48162,
+   "sha1": "540ca42bb7"
+  },
+  "assets/img/metro-bin.webp": {
+   "bytes": 44398,
+   "sha1": "17788078ff"
+  },
+  "assets/img/metro-car.webp": {
+   "bytes": 64124,
+   "sha1": "1a94de9942"
+  },
+  "assets/img/metro-car2.webp": {
+   "bytes": 47558,
+   "sha1": "e17e14ba29"
+  },
+  "assets/img/micro-bus.webp": {
+   "bytes": 142686,
+   "sha1": "4f5e26ee20"
+  },
+  "assets/img/micro-far.webp": {
+   "bytes": 75414,
+   "sha1": "21676d576d"
+  },
+  "assets/img/micro-lamp.webp": {
+   "bytes": 24728,
+   "sha1": "9ee1122be7"
+  },
+  "assets/img/micro-light.webp": {
+   "bytes": 17448,
+   "sha1": "bceedfe490"
+  },
+  "assets/img/micro-stop.webp": {
+   "bytes": 16674,
+   "sha1": "f22dff38c4"
+  },
+  "assets/img/micro-street.webp": {
+   "bytes": 256276,
+   "sha1": "9d1c2e6e1c"
+  },
+  "assets/img/micro-tree.webp": {
+   "bytes": 67404,
+   "sha1": "9a3816bcbc"
+  },
+  "assets/img/mir-bush.webp": {
+   "bytes": 108250,
+   "sha1": "601585ebcd"
+  },
+  "assets/img/mir-rock.webp": {
+   "bytes": 126030,
+   "sha1": "48fd5eb8e8"
+  },
+  "assets/img/mir-sign.webp": {
+   "bytes": 48648,
+   "sha1": "47552e93e1"
+  },
+  "assets/img/mode-2p.jpg": {
+   "bytes": 216904,
+   "sha1": "571b06f247"
+  },
+  "assets/img/mode-2v2.jpg": {
+   "bytes": 216673,
+   "sha1": "9baaa8d573"
+  },
+  "assets/img/mode-bonus.jpg": {
+   "bytes": 212973,
+   "sha1": "e1c69b1802"
+  },
+  "assets/img/mode-clases.jpg": {
+   "bytes": 151325,
+   "sha1": "c6ba3fab34"
+  },
+  "assets/img/mode-cpu.jpg": {
+   "bytes": 189317,
+   "sha1": "6b55f1eb66"
+  },
+  "assets/img/mode-creditos.jpg": {
+   "bytes": 165326,
+   "sha1": "adfb665159"
+  },
+  "assets/img/mode-demo.jpg": {
+   "bytes": 155317,
+   "sha1": "32f3e89075"
+  },
+  "assets/img/mode-diff.jpg": {
+   "bytes": 163536,
+   "sha1": "ebff60ff67"
+  },
+  "assets/img/mode-historia.jpg": {
+   "bytes": 208703,
+   "sha1": "9c05d23c60"
+  },
+  "assets/img/mode-keys.jpg": {
+   "bytes": 181513,
+   "sha1": "415c324665"
+  },
+  "assets/img/mode-moves.jpg": {
+   "bytes": 174791,
+   "sha1": "b3a4ee5604"
+  },
+  "assets/img/mode-pad.jpg": {
+   "bytes": 123083,
+   "sha1": "a8fe8ad925"
+  },
+  "assets/img/mode-practica.jpg": {
+   "bytes": 175605,
+   "sha1": "63a285e7cf"
+  },
+  "assets/img/mode-secretos.jpg": {
+   "bytes": 192207,
+   "sha1": "96c5d34138"
+  },
+  "assets/img/mode-sound.jpg": {
+   "bytes": 203674,
+   "sha1": "33018cc705"
+  },
+  "assets/img/mv-antofa-lejos-dia.webp": {
+   "bytes": 41228,
+   "sha1": "0293df47cd"
+  },
+  "assets/img/mv-antofa-lejos-noche.webp": {
+   "bytes": 70822,
+   "sha1": "282c73d5b0"
+  },
+  "assets/img/mv-antofa-lejos-tarde.webp": {
+   "bytes": 38476,
+   "sha1": "7a59e3e497"
+  },
+  "assets/img/mv-antofa-medio-dia.webp": {
+   "bytes": 14012,
+   "sha1": "d1e16ad2ce"
+  },
+  "assets/img/mv-antofa-medio-noche.webp": {
+   "bytes": 13668,
+   "sha1": "bdc3f31bed"
+  },
+  "assets/img/mv-antofa-piso-dia.webp": {
+   "bytes": 122050,
+   "sha1": "586b9b8609"
+  },
+  "assets/img/mv-antofa-vista.webp": {
+   "bytes": 160972,
+   "sha1": "69aa8e2dd2"
+  },
+  "assets/img/mv-austral-cerca-dia.webp": {
+   "bytes": 29472,
+   "sha1": "5eb40af070"
+  },
+  "assets/img/mv-austral-cerca-noche.webp": {
+   "bytes": 28896,
+   "sha1": "fb25ca40ae"
+  },
+  "assets/img/mv-austral-cerca-tarde.webp": {
+   "bytes": 29910,
+   "sha1": "c30baa2262"
+  },
+  "assets/img/mv-austral-lejos-dia.webp": {
+   "bytes": 75198,
+   "sha1": "096ae83e9c"
+  },
+  "assets/img/mv-austral-lejos-noche.webp": {
+   "bytes": 91190,
+   "sha1": "667703a265"
+  },
+  "assets/img/mv-austral-lejos-tarde.webp": {
+   "bytes": 66812,
+   "sha1": "41a516995f"
+  },
+  "assets/img/mv-austral-medio-dia.webp": {
+   "bytes": 51972,
+   "sha1": "05c2f8b7a8"
+  },
+  "assets/img/mv-austral-medio-noche.webp": {
+   "bytes": 57308,
+   "sha1": "fcc2a71c2f"
+  },
+  "assets/img/mv-austral-medio-tarde.webp": {
+   "bytes": 52982,
+   "sha1": "60662d8769"
+  },
+  "assets/img/mv-austral-piso-dia.webp": {
+   "bytes": 109270,
+   "sha1": "2615ed01d8"
+  },
+  "assets/img/mv-austral-piso-noche.webp": {
+   "bytes": 112150,
+   "sha1": "068f21f7da"
+  },
+  "assets/img/mv-austral-piso-tarde.webp": {
+   "bytes": 105092,
+   "sha1": "5dbc29672a"
+  },
+  "assets/img/mv-austral-vista.webp": {
+   "bytes": 233378,
+   "sha1": "00f0fc8dfc"
+  },
+  "assets/img/mv-aysen-lejos-dia.webp": {
+   "bytes": 51598,
+   "sha1": "4aa5a0c731"
+  },
+  "assets/img/mv-aysen-lejos-noche.webp": {
+   "bytes": 56994,
+   "sha1": "e1555e9864"
+  },
+  "assets/img/mv-aysen-lejos-tarde.webp": {
+   "bytes": 53422,
+   "sha1": "e29eb9c057"
+  },
+  "assets/img/mv-aysen-medio-dia.webp": {
+   "bytes": 25002,
+   "sha1": "0de0ddcaaa"
+  },
+  "assets/img/mv-aysen-medio-noche.webp": {
+   "bytes": 26854,
+   "sha1": "e80fbe9fbc"
+  },
+  "assets/img/mv-aysen-piso-dia.webp": {
+   "bytes": 81416,
+   "sha1": "e8870f7e0e"
+  },
+  "assets/img/mv-aysen-vista.webp": {
+   "bytes": 223856,
+   "sha1": "855548aaa0"
+  },
+  "assets/img/mv-cabeza-a.webp": {
+   "bytes": 4558,
+   "sha1": "8e66e66dcd"
+  },
+  "assets/img/mv-cabeza-b.webp": {
+   "bytes": 5258,
+   "sha1": "b9c66220eb"
+  },
+  "assets/img/mv-chiloe-lejos-dia.webp": {
+   "bytes": 73934,
+   "sha1": "019fb2f042"
+  },
+  "assets/img/mv-chiloe-lejos-noche.webp": {
+   "bytes": 71962,
+   "sha1": "82cf7555b4"
+  },
+  "assets/img/mv-chiloe-lejos-tarde.webp": {
+   "bytes": 71596,
+   "sha1": "2a7ec9b77f"
+  },
+  "assets/img/mv-chiloe-medio-dia.webp": {
+   "bytes": 49826,
+   "sha1": "cc55b66f97"
+  },
+  "assets/img/mv-chiloe-medio-noche.webp": {
+   "bytes": 50468,
+   "sha1": "01847ac4d1"
+  },
+  "assets/img/mv-chiloe-piso-dia.webp": {
+   "bytes": 97516,
+   "sha1": "98cfdbe898"
+  },
+  "assets/img/mv-chiloe-vista.webp": {
+   "bytes": 255906,
+   "sha1": "81917681ce"
+  },
+  "assets/img/mv-circo-lejos-dia.webp": {
+   "bytes": 82100,
+   "sha1": "a3e709e232"
+  },
+  "assets/img/mv-circo-medio-dia.webp": {
+   "bytes": 10972,
+   "sha1": "1f3054ae96"
+  },
+  "assets/img/mv-circo-piso-dia.webp": {
+   "bytes": 112788,
+   "sha1": "4432ecacad"
+  },
+  "assets/img/mv-circo-vista.webp": {
+   "bytes": 254058,
+   "sha1": "8b8816f0db"
+  },
+  "assets/img/mv-cuerpo-a.webp": {
+   "bytes": 10742,
+   "sha1": "b3d5815b93"
+  },
+  "assets/img/mv-cuerpo-b.webp": {
+   "bytes": 10672,
+   "sha1": "5abad72638"
+  },
+  "assets/img/mv-ecuador-lejos-dia.webp": {
+   "bytes": 76662,
+   "sha1": "333f71c4af"
+  },
+  "assets/img/mv-ecuador-lejos-noche.webp": {
+   "bytes": 72020,
+   "sha1": "b27db4ea2c"
+  },
+  "assets/img/mv-ecuador-lejos-tarde.webp": {
+   "bytes": 81122,
+   "sha1": "f6de5a7347"
+  },
+  "assets/img/mv-ecuador-piso-dia.webp": {
+   "bytes": 107084,
+   "sha1": "2ed86f206c"
+  },
+  "assets/img/mv-ecuador-vista.webp": {
+   "bytes": 285164,
+   "sha1": "4e41cc4a0a"
+  },
+  "assets/img/mv-estadio-cerca-dia.webp": {
+   "bytes": 10398,
+   "sha1": "b842428913"
+  },
+  "assets/img/mv-estadio-cerca-noche.webp": {
+   "bytes": 9992,
+   "sha1": "9e98e1e166"
+  },
+  "assets/img/mv-estadio-lejos-dia.webp": {
+   "bytes": 88542,
+   "sha1": "725ad69608"
+  },
+  "assets/img/mv-estadio-lejos-noche.webp": {
+   "bytes": 91374,
+   "sha1": "5ca8c7fe94"
+  },
+  "assets/img/mv-estadio-lejos-tarde.webp": {
+   "bytes": 94066,
+   "sha1": "675dbcea34"
+  },
+  "assets/img/mv-estadio-medio-dia.webp": {
+   "bytes": 39200,
+   "sha1": "446426b8ac"
+  },
+  "assets/img/mv-estadio-medio-noche.webp": {
+   "bytes": 40254,
+   "sha1": "2dfaad86ff"
+  },
+  "assets/img/mv-estadio-medio-tarde.webp": {
+   "bytes": 39542,
+   "sha1": "c7e2b1dade"
+  },
+  "assets/img/mv-estadio-piso-dia.webp": {
+   "bytes": 111592,
+   "sha1": "dd69cb755e"
+  },
+  "assets/img/mv-estadio-piso-noche.webp": {
+   "bytes": 98240,
+   "sha1": "28aa19d4cd"
+  },
+  "assets/img/mv-estadio-vista.webp": {
+   "bytes": 235398,
+   "sha1": "fcf468c410"
+  },
+  "assets/img/mv-festigame-lejos-dia.webp": {
+   "bytes": 96432,
+   "sha1": "5a3ec50a71"
+  },
+  "assets/img/mv-festigame-medio-dia.webp": {
+   "bytes": 37902,
+   "sha1": "2acb7b366f"
+  },
+  "assets/img/mv-festigame-piso-dia.webp": {
+   "bytes": 63424,
+   "sha1": "a777aa3a6f"
+  },
+  "assets/img/mv-festigame-vista.webp": {
+   "bytes": 199812,
+   "sha1": "e13102aff2"
+  },
+  "assets/img/mv-fonda-lejos-dia.webp": {
+   "bytes": 93738,
+   "sha1": "8996772ce1"
+  },
+  "assets/img/mv-fonda-lejos-noche.webp": {
+   "bytes": 98478,
+   "sha1": "3fad42f586"
+  },
+  "assets/img/mv-fonda-lejos-tarde.webp": {
+   "bytes": 97506,
+   "sha1": "ba01ef9e65"
+  },
+  "assets/img/mv-fonda-medio-dia.webp": {
+   "bytes": 52604,
+   "sha1": "c0e1918ae6"
+  },
+  "assets/img/mv-fonda-medio-noche.webp": {
+   "bytes": 55704,
+   "sha1": "4611851688"
+  },
+  "assets/img/mv-fonda-medio-tarde.webp": {
+   "bytes": 52498,
+   "sha1": "e0cdc05c9b"
+  },
+  "assets/img/mv-fonda-piso-dia.webp": {
+   "bytes": 122416,
+   "sha1": "b96d0b81c1"
+  },
+  "assets/img/mv-fonda-piso-noche.webp": {
+   "bytes": 84562,
+   "sha1": "a9de746be8"
+  },
+  "assets/img/mv-fonda-vista.webp": {
+   "bytes": 299286,
+   "sha1": "e666060880"
+  },
+  "assets/img/mv-frente.webp": {
+   "bytes": 10336,
+   "sha1": "64581a6182"
+  },
+  "assets/img/mv-lastarria-cerca-dia.webp": {
+   "bytes": 20754,
+   "sha1": "594cf198f1"
+  },
+  "assets/img/mv-lastarria-cerca-noche.webp": {
+   "bytes": 22484,
+   "sha1": "ddc7d7ebc0"
+  },
+  "assets/img/mv-lastarria-cerca-tarde.webp": {
+   "bytes": 23472,
+   "sha1": "156df0c276"
+  },
+  "assets/img/mv-lastarria-lejos-dia.webp": {
+   "bytes": 64404,
+   "sha1": "63630437af"
+  },
+  "assets/img/mv-lastarria-lejos-noche.webp": {
+   "bytes": 69890,
+   "sha1": "49d4fc97ce"
+  },
+  "assets/img/mv-lastarria-lejos-tarde.webp": {
+   "bytes": 51194,
+   "sha1": "8f53018f29"
+  },
+  "assets/img/mv-lastarria-medio-dia.webp": {
+   "bytes": 42288,
+   "sha1": "fb36b83345"
+  },
+  "assets/img/mv-lastarria-medio-noche.webp": {
+   "bytes": 48902,
+   "sha1": "1164cd459a"
+  },
+  "assets/img/mv-lastarria-medio-tarde.webp": {
+   "bytes": 49298,
+   "sha1": "87afa85263"
+  },
+  "assets/img/mv-lastarria-piso-dia.webp": {
+   "bytes": 111608,
+   "sha1": "ae4f88b103"
+  },
+  "assets/img/mv-lastarria-piso-noche.webp": {
+   "bytes": 96904,
+   "sha1": "08780f2c38"
+  },
+  "assets/img/mv-lastarria-piso-tarde.webp": {
+   "bytes": 100538,
+   "sha1": "76ff0ff90e"
+  },
+  "assets/img/mv-lastarria-vista.webp": {
+   "bytes": 210592,
+   "sha1": "747fc287bb"
+  },
+  "assets/img/mv-maisheet-lejos-dia.webp": {
+   "bytes": 44,
+   "sha1": "0a93591a30"
+  },
+  "assets/img/mv-maisheet-medio-dia.webp": {
+   "bytes": 40470,
+   "sha1": "5b1cc9acea"
+  },
+  "assets/img/mv-maisheet-piso-dia.webp": {
+   "bytes": 7920,
+   "sha1": "2907e71b38"
+  },
+  "assets/img/mv-maisheet-vista.webp": {
+   "bytes": 126496,
+   "sha1": "ed01c8fb11"
+  },
+  "assets/img/mv-metro-cerca-dia.webp": {
+   "bytes": 16026,
+   "sha1": "ed6ebc1dc2"
+  },
+  "assets/img/mv-metro-cerca-noche.webp": {
+   "bytes": 18686,
+   "sha1": "925a200b6b"
+  },
+  "assets/img/mv-metro-lejos-dia.webp": {
+   "bytes": 83190,
+   "sha1": "762960b420"
+  },
+  "assets/img/mv-metro-lejos-noche.webp": {
+   "bytes": 91904,
+   "sha1": "c41c0ad03e"
+  },
+  "assets/img/mv-metro-lejos-tarde.webp": {
+   "bytes": 88324,
+   "sha1": "362cdb6fdd"
+  },
+  "assets/img/mv-metro-medio-dia.webp": {
+   "bytes": 30998,
+   "sha1": "cd4df31103"
+  },
+  "assets/img/mv-metro-medio-noche.webp": {
+   "bytes": 32650,
+   "sha1": "41b8b4ab9b"
+  },
+  "assets/img/mv-metro-medio-tarde.webp": {
+   "bytes": 32994,
+   "sha1": "b2c457dbf4"
+  },
+  "assets/img/mv-metro-piso-dia.webp": {
+   "bytes": 109270,
+   "sha1": "161d8a4c2a"
+  },
+  "assets/img/mv-metro-piso-noche.webp": {
+   "bytes": 85972,
+   "sha1": "7c945a5301"
+  },
+  "assets/img/mv-metro-vista.webp": {
+   "bytes": 223710,
+   "sha1": "bdaec82914"
+  },
+  "assets/img/mv-micro-lejos-dia.webp": {
+   "bytes": 33228,
+   "sha1": "f5858fa42c"
+  },
+  "assets/img/mv-micro-medio-alameda-dia.webp": {
+   "bytes": 53394,
+   "sha1": "66bcda7287"
+  },
+  "assets/img/mv-micro-medio-alameda-noche.webp": {
+   "bytes": 54284,
+   "sha1": "d195cf2e03"
+  },
+  "assets/img/mv-micro-medio-centro-dia.webp": {
+   "bytes": 38698,
+   "sha1": "b845aca1e4"
+  },
+  "assets/img/mv-micro-medio-centro-noche.webp": {
+   "bytes": 42014,
+   "sha1": "b04d7750d8"
+  },
+  "assets/img/mv-micro-medio-provi-dia.webp": {
+   "bytes": 47094,
+   "sha1": "cf1fceaf28"
+  },
+  "assets/img/mv-micro-medio-provi-noche.webp": {
+   "bytes": 51586,
+   "sha1": "6ade2e3d70"
+  },
+  "assets/img/mv-micro-vista.webp": {
+   "bytes": 194996,
+   "sha1": "1158bfdb7b"
+  },
+  "assets/img/mv-multiverso-lejos-dia.webp": {
+   "bytes": 65978,
+   "sha1": "14103b4bce"
+  },
+  "assets/img/mv-multiverso-lejos-noche.webp": {
+   "bytes": 80424,
+   "sha1": "d9affe195b"
+  },
+  "assets/img/mv-multiverso-lejos-tarde.webp": {
+   "bytes": 69344,
+   "sha1": "376ef61c68"
+  },
+  "assets/img/mv-multiverso-medio-dia.webp": {
+   "bytes": 52400,
+   "sha1": "759d486445"
+  },
+  "assets/img/mv-multiverso-piso-dia.webp": {
+   "bytes": 64770,
+   "sha1": "e9915e6ee0"
+  },
+  "assets/img/mv-multiverso-vista.webp": {
+   "bytes": 224400,
+   "sha1": "8c7cc68714"
+  },
+  "assets/img/mv-navidad-cerca-dia.webp": {
+   "bytes": 20120,
+   "sha1": "15ae325f71"
+  },
+  "assets/img/mv-navidad-cerca-noche.webp": {
+   "bytes": 20214,
+   "sha1": "86a0e9d3a4"
+  },
+  "assets/img/mv-navidad-cerca-tarde.webp": {
+   "bytes": 19624,
+   "sha1": "5faa5eb266"
+  },
+  "assets/img/mv-navidad-lejos-dia.webp": {
+   "bytes": 86642,
+   "sha1": "1686b9f723"
+  },
+  "assets/img/mv-navidad-lejos-noche.webp": {
+   "bytes": 96006,
+   "sha1": "693737d381"
+  },
+  "assets/img/mv-navidad-lejos-tarde.webp": {
+   "bytes": 75290,
+   "sha1": "62dd10ca4e"
+  },
+  "assets/img/mv-navidad-medio-dia.webp": {
+   "bytes": 47704,
+   "sha1": "b869d55856"
+  },
+  "assets/img/mv-navidad-medio-noche.webp": {
+   "bytes": 45662,
+   "sha1": "967168a878"
+  },
+  "assets/img/mv-navidad-medio-tarde.webp": {
+   "bytes": 45650,
+   "sha1": "1580fdfb00"
+  },
+  "assets/img/mv-navidad-piso-dia.webp": {
+   "bytes": 118122,
+   "sha1": "9dd947fcc5"
+  },
+  "assets/img/mv-navidad-piso-noche.webp": {
+   "bytes": 101394,
+   "sha1": "a2351bcb83"
+  },
+  "assets/img/mv-navidad-piso-tarde.webp": {
+   "bytes": 102342,
+   "sha1": "a145b9b16c"
+  },
+  "assets/img/mv-navidad-vista.webp": {
+   "bytes": 302842,
+   "sha1": "b4a88d5c76"
+  },
+  "assets/img/mv-plate.webp": {
+   "bytes": 62174,
+   "sha1": "8fd269aae5"
+  },
+  "assets/img/mv-plaza-cerca-dia.webp": {
+   "bytes": 22642,
+   "sha1": "957c57a8eb"
+  },
+  "assets/img/mv-plaza-cerca-noche.webp": {
+   "bytes": 23342,
+   "sha1": "1bccd649e2"
+  },
+  "assets/img/mv-plaza-cerca-tarde.webp": {
+   "bytes": 24378,
+   "sha1": "30a04560c2"
+  },
+  "assets/img/mv-plaza-lejos-dia.webp": {
+   "bytes": 61476,
+   "sha1": "ad5bf25eb2"
+  },
+  "assets/img/mv-plaza-lejos-noche.webp": {
+   "bytes": 91348,
+   "sha1": "d3cf8ccf38"
+  },
+  "assets/img/mv-plaza-lejos-tarde.webp": {
+   "bytes": 66364,
+   "sha1": "9b36a00e2a"
+  },
+  "assets/img/mv-plaza-medio-dia.webp": {
+   "bytes": 34566,
+   "sha1": "416c8a543c"
+  },
+  "assets/img/mv-plaza-medio-noche.webp": {
+   "bytes": 38698,
+   "sha1": "49d4736586"
+  },
+  "assets/img/mv-plaza-medio-tarde.webp": {
+   "bytes": 36698,
+   "sha1": "2c44bed6a4"
+  },
+  "assets/img/mv-plaza-piso-dia.webp": {
+   "bytes": 110092,
+   "sha1": "b9bd98c70b"
+  },
+  "assets/img/mv-plaza-piso-noche.webp": {
+   "bytes": 84544,
+   "sha1": "5ddb6f121a"
+  },
+  "assets/img/mv-plaza-piso-tarde.webp": {
+   "bytes": 90954,
+   "sha1": "e4784e3478"
+  },
+  "assets/img/mv-plaza-vista.webp": {
+   "bytes": 198280,
+   "sha1": "af7958d529"
+  },
+  "assets/img/mv-ptarenas-lejos-dia.webp": {
+   "bytes": 67352,
+   "sha1": "15d6856820"
+  },
+  "assets/img/mv-ptarenas-lejos-noche.webp": {
+   "bytes": 79294,
+   "sha1": "f063f8d519"
+  },
+  "assets/img/mv-ptarenas-lejos-tarde.webp": {
+   "bytes": 73056,
+   "sha1": "b4e59baee8"
+  },
+  "assets/img/mv-ptarenas-medio-dia.webp": {
+   "bytes": 31120,
+   "sha1": "5a67255fd3"
+  },
+  "assets/img/mv-ptarenas-medio-noche.webp": {
+   "bytes": 32420,
+   "sha1": "09eb95a222"
+  },
+  "assets/img/mv-ptarenas-piso-dia.webp": {
+   "bytes": 116478,
+   "sha1": "a57e22d681"
+  },
+  "assets/img/mv-ptarenas-vista.webp": {
+   "bytes": 261632,
+   "sha1": "ec905ec5d1"
+  },
+  "assets/img/mv-ptomontt-lejos-dia.webp": {
+   "bytes": 60250,
+   "sha1": "fccd6b06ee"
+  },
+  "assets/img/mv-ptomontt-lejos-noche.webp": {
+   "bytes": 76874,
+   "sha1": "68f486d2f7"
+  },
+  "assets/img/mv-ptomontt-lejos-tarde.webp": {
+   "bytes": 60682,
+   "sha1": "87f55ec4a9"
+  },
+  "assets/img/mv-ptomontt-medio-dia.webp": {
+   "bytes": 24572,
+   "sha1": "8618db0753"
+  },
+  "assets/img/mv-ptomontt-medio-noche.webp": {
+   "bytes": 25850,
+   "sha1": "2b55ca0a63"
+  },
+  "assets/img/mv-ptomontt-piso-dia.webp": {
+   "bytes": 112000,
+   "sha1": "c6fe19515f"
+  },
+  "assets/img/mv-ptomontt-vista.webp": {
+   "bytes": 227250,
+   "sha1": "e77207e0b0"
+  },
+  "assets/img/mv-pucon-lejos-dia.webp": {
+   "bytes": 61940,
+   "sha1": "6f37cc11b4"
+  },
+  "assets/img/mv-pucon-lejos-noche.webp": {
+   "bytes": 77732,
+   "sha1": "dad075fedb"
+  },
+  "assets/img/mv-pucon-lejos-tarde.webp": {
+   "bytes": 63690,
+   "sha1": "f26e19b451"
+  },
+  "assets/img/mv-pucon-medio-dia.webp": {
+   "bytes": 36856,
+   "sha1": "ef48cb99ae"
+  },
+  "assets/img/mv-pucon-medio-noche.webp": {
+   "bytes": 38760,
+   "sha1": "fbf8380d1a"
+  },
+  "assets/img/mv-pucon-piso-dia.webp": {
+   "bytes": 125318,
+   "sha1": "0fd200228c"
+  },
+  "assets/img/mv-pucon-vista.webp": {
+   "bytes": 244478,
+   "sha1": "f410c4e089"
+  },
+  "assets/img/mv-rapanui-lejos-dia.webp": {
+   "bytes": 51324,
+   "sha1": "d8b2268ac3"
+  },
+  "assets/img/mv-rapanui-lejos-noche.webp": {
+   "bytes": 67080,
+   "sha1": "4857c4a3ac"
+  },
+  "assets/img/mv-rapanui-lejos-tarde.webp": {
+   "bytes": 53742,
+   "sha1": "93b0029847"
+  },
+  "assets/img/mv-rapanui-medio-dia.webp": {
+   "bytes": 50760,
+   "sha1": "24ab93b677"
+  },
+  "assets/img/mv-rapanui-medio-noche.webp": {
+   "bytes": 54330,
+   "sha1": "50ca346c9b"
+  },
+  "assets/img/mv-rapanui-piso-dia.webp": {
+   "bytes": 124530,
+   "sha1": "b27b199cfa"
+  },
+  "assets/img/mv-rapanui-vista.webp": {
+   "bytes": 271540,
+   "sha1": "3389598b79"
+  },
+  "assets/img/mv-santalucia-lejos-dia.webp": {
+   "bytes": 68916,
+   "sha1": "d2e35d01e9"
+  },
+  "assets/img/mv-santalucia-lejos-noche.webp": {
+   "bytes": 84292,
+   "sha1": "9d8576a2d9"
+  },
+  "assets/img/mv-santalucia-lejos-tarde.webp": {
+   "bytes": 73968,
+   "sha1": "24debb357e"
+  },
+  "assets/img/mv-santalucia-medio-dia.webp": {
+   "bytes": 62080,
+   "sha1": "22cd7127d8"
+  },
+  "assets/img/mv-santalucia-medio-noche.webp": {
+   "bytes": 65116,
+   "sha1": "9e82db4a4c"
+  },
+  "assets/img/mv-santalucia-piso-dia.webp": {
+   "bytes": 97352,
+   "sha1": "3cf0d6c80e"
+  },
+  "assets/img/mv-santalucia-vista.webp": {
+   "bytes": 320208,
+   "sha1": "1be0ac7926"
+  },
+  "assets/img/mv-talca-lejos-dia.webp": {
+   "bytes": 68908,
+   "sha1": "2bb21b4792"
+  },
+  "assets/img/mv-talca-lejos-noche.webp": {
+   "bytes": 75336,
+   "sha1": "2d6c9ccf76"
+  },
+  "assets/img/mv-talca-lejos-tarde.webp": {
+   "bytes": 77688,
+   "sha1": "147aae7f26"
+  },
+  "assets/img/mv-talca-medio-dia.webp": {
+   "bytes": 54422,
+   "sha1": "209c2fe2f0"
+  },
+  "assets/img/mv-talca-medio-noche.webp": {
+   "bytes": 53134,
+   "sha1": "434a5f5554"
+  },
+  "assets/img/mv-talca-piso-dia.webp": {
+   "bytes": 81540,
+   "sha1": "bea356d69a"
+  },
+  "assets/img/mv-talca-vista.webp": {
+   "bytes": 241270,
+   "sha1": "73b99c7cde"
+  },
+  "assets/img/mv-torre-lejos-dia.webp": {
+   "bytes": 74660,
+   "sha1": "4e4c5a8300"
+  },
+  "assets/img/mv-torre-lejos-noche.webp": {
+   "bytes": 79154,
+   "sha1": "173724a94b"
+  },
+  "assets/img/mv-torre-lejos-tarde.webp": {
+   "bytes": 80424,
+   "sha1": "4e250c3aee"
+  },
+  "assets/img/mv-torre-medio-dia.webp": {
+   "bytes": 29358,
+   "sha1": "c1d7cb1c7c"
+  },
+  "assets/img/mv-torre-piso-dia.webp": {
+   "bytes": 67308,
+   "sha1": "273480985c"
+  },
+  "assets/img/mv-torre-vista.webp": {
+   "bytes": 241820,
+   "sha1": "e135b3a222"
+  },
+  "assets/img/mv-tv-lejos-dia.webp": {
+   "bytes": 36400,
+   "sha1": "43fc94ac11"
+  },
+  "assets/img/mv-tv-medio-dia.webp": {
+   "bytes": 21398,
+   "sha1": "306636aaab"
+  },
+  "assets/img/mv-tv-piso-dia.webp": {
+   "bytes": 37780,
+   "sha1": "02d57f0286"
+  },
+  "assets/img/mv-tv-vista.webp": {
+   "bytes": 171942,
+   "sha1": "b41a10255b"
+  },
+  "assets/img/mv-valdivia-lejos-dia.webp": {
+   "bytes": 61058,
+   "sha1": "1d9093f436"
+  },
+  "assets/img/mv-valdivia-lejos-noche.webp": {
+   "bytes": 73930,
+   "sha1": "c986c0b241"
+  },
+  "assets/img/mv-valdivia-lejos-tarde.webp": {
+   "bytes": 66700,
+   "sha1": "60352bf481"
+  },
+  "assets/img/mv-valdivia-medio-dia.webp": {
+   "bytes": 25674,
+   "sha1": "1f21044850"
+  },
+  "assets/img/mv-valdivia-medio-noche.webp": {
+   "bytes": 27040,
+   "sha1": "7ab7916cff"
+  },
+  "assets/img/mv-valdivia-piso-dia.webp": {
+   "bytes": 120118,
+   "sha1": "018d895b16"
+  },
+  "assets/img/mv-valdivia-vista.webp": {
+   "bytes": 253058,
+   "sha1": "5a2213c6ee"
+  },
+  "assets/img/mv-valparaiso-cerca-dia.webp": {
+   "bytes": 27562,
+   "sha1": "ae205516f1"
+  },
+  "assets/img/mv-valparaiso-cerca-noche.webp": {
+   "bytes": 27698,
+   "sha1": "bf5fa9c01b"
+  },
+  "assets/img/mv-valparaiso-cerca-tarde.webp": {
+   "bytes": 28818,
+   "sha1": "f2fbde112d"
+  },
+  "assets/img/mv-valparaiso-fuegos.webp": {
+   "bytes": 169882,
+   "sha1": "f7f3d7c919"
+  },
+  "assets/img/mv-valparaiso-lejos-dia.webp": {
+   "bytes": 66854,
+   "sha1": "6690a58d55"
+  },
+  "assets/img/mv-valparaiso-lejos-noche.webp": {
+   "bytes": 86268,
+   "sha1": "4b3b580277"
+  },
+  "assets/img/mv-valparaiso-lejos-tarde.webp": {
+   "bytes": 53010,
+   "sha1": "845cccd5a9"
+  },
+  "assets/img/mv-valparaiso-medio-dia.webp": {
+   "bytes": 31900,
+   "sha1": "31523316fb"
+  },
+  "assets/img/mv-valparaiso-medio-noche.webp": {
+   "bytes": 33024,
+   "sha1": "5f34e89b45"
+  },
+  "assets/img/mv-valparaiso-medio-tarde.webp": {
+   "bytes": 34140,
+   "sha1": "61295f0624"
+  },
+  "assets/img/mv-valparaiso-piso-dia.webp": {
+   "bytes": 107356,
+   "sha1": "a6122c0a15"
+  },
+  "assets/img/mv-valparaiso-piso-noche.webp": {
+   "bytes": 97452,
+   "sha1": "6d8a2887c6"
+  },
+  "assets/img/mv-valparaiso-piso-tarde.webp": {
+   "bytes": 104086,
+   "sha1": "8a80a2b538"
+  },
+  "assets/img/mv-valparaiso-vista.webp": {
+   "bytes": 199152,
+   "sha1": "0c9fdb528f"
+  },
+  "assets/img/mv-vega-lejos-dia.webp": {
+   "bytes": 81444,
+   "sha1": "8b3a51ea1b"
+  },
+  "assets/img/mv-vega-lejos-noche.webp": {
+   "bytes": 78416,
+   "sha1": "2e029fd875"
+  },
+  "assets/img/mv-vega-lejos-tarde.webp": {
+   "bytes": 81202,
+   "sha1": "1e2727c14b"
+  },
+  "assets/img/mv-vega-medio-dia.webp": {
+   "bytes": 33044,
+   "sha1": "7645490d80"
+  },
+  "assets/img/mv-vega-medio-noche.webp": {
+   "bytes": 41494,
+   "sha1": "0fb63f5db7"
+  },
+  "assets/img/mv-vega-medio-tarde.webp": {
+   "bytes": 36544,
+   "sha1": "c21d9a0dc1"
+  },
+  "assets/img/mv-vega-piso-dia.webp": {
+   "bytes": 113938,
+   "sha1": "4081759a40"
+  },
+  "assets/img/mv-vega-piso-noche.webp": {
+   "bytes": 107294,
+   "sha1": "5e11803e61"
+  },
+  "assets/img/mv-vega-vista.webp": {
+   "bytes": 278410,
+   "sha1": "ff1a22fd08"
+  },
+  "assets/img/mv-vina-lejos-dia.webp": {
+   "bytes": 92034,
+   "sha1": "3ef0351b08"
+  },
+  "assets/img/mv-vina-medio-dia.webp": {
+   "bytes": 43070,
+   "sha1": "de3da16ae6"
+  },
+  "assets/img/mv-vina-piso-dia.webp": {
+   "bytes": 62654,
+   "sha1": "9bf9f385d4"
+  },
+  "assets/img/mv-vina-vista.webp": {
+   "bytes": 228360,
+   "sha1": "00d6cf2ad6"
+  },
+  "assets/img/mvg-abuela.webp": {
+   "bytes": 21422,
+   "sha1": "32d1b9f73a"
+  },
+  "assets/img/mvg-antofa-letrero.webp": {
+   "bytes": 4672,
+   "sha1": "54b96d20e2"
+  },
+  "assets/img/mvg-antofa-mano.webp": {
+   "bytes": 5634,
+   "sha1": "57a894a548"
+  },
+  "assets/img/mvg-antofa-minero.webp": {
+   "bytes": 34530,
+   "sha1": "c9edaf1112"
+  },
+  "assets/img/mvg-antofa-minero2.webp": {
+   "bytes": 34796,
+   "sha1": "64b3292b41"
+  },
+  "assets/img/mvg-antofa-rayador.webp": {
+   "bytes": 38678,
+   "sha1": "e7e5a5c8c4"
+  },
+  "assets/img/mvg-antofa-rayador2.webp": {
+   "bytes": 43404,
+   "sha1": "bcc0584024"
+  },
+  "assets/img/mvg-antofa-rayadorb.webp": {
+   "bytes": 38654,
+   "sha1": "e336252fd5"
+  },
+  "assets/img/mvg-antofa-rayadorb2.webp": {
+   "bytes": 43438,
+   "sha1": "a67b1e89a0"
+  },
+  "assets/img/mvg-antofa-vecina.webp": {
+   "bytes": 41856,
+   "sha1": "646dad6d27"
+  },
+  "assets/img/mvg-antofa-vecina2.webp": {
+   "bytes": 44928,
+   "sha1": "3a0bc958b0"
+  },
+  "assets/img/mvg-antofa-voluntaria.webp": {
+   "bytes": 35086,
+   "sha1": "100b7806a6"
+  },
+  "assets/img/mvg-antofa-voluntaria2.webp": {
+   "bytes": 37634,
+   "sha1": "84f2447fd7"
+  },
+  "assets/img/mvg-aysen-baqueano.webp": {
+   "bytes": 29434,
+   "sha1": "64d1c89141"
+  },
+  "assets/img/mvg-aysen-cartel.webp": {
+   "bytes": 2934,
+   "sha1": "871fdfadfa"
+  },
+  "assets/img/mvg-aysen-escolar.webp": {
+   "bytes": 24218,
+   "sha1": "9286597346"
+  },
+  "assets/img/mvg-aysen-letrero.webp": {
+   "bytes": 544,
+   "sha1": "577ba7ebc4"
+  },
+  "assets/img/mvg-aysen-pescador.webp": {
+   "bytes": 26232,
+   "sha1": "95b8429974"
+  },
+  "assets/img/mvg-aysen-senora.webp": {
+   "bytes": 29670,
+   "sha1": "781a637546"
+  },
+  "assets/img/mvg-caballero.webp": {
+   "bytes": 18118,
+   "sha1": "d2ab83612b"
+  },
+  "assets/img/mvg-camarografo.webp": {
+   "bytes": 18668,
+   "sha1": "e460661864"
+  },
+  "assets/img/mvg-carretillero.webp": {
+   "bytes": 26808,
+   "sha1": "37d1b2eb8f"
+  },
+  "assets/img/mvg-carrito.webp": {
+   "bytes": 36448,
+   "sha1": "9bbee672a2"
+  },
+  "assets/img/mvg-chiloe-abuela.webp": {
+   "bytes": 29156,
+   "sha1": "8f60bdceaa"
+  },
+  "assets/img/mvg-chiloe-artesano.webp": {
+   "bytes": 64456,
+   "sha1": "343cc5f159"
+  },
+  "assets/img/mvg-chiloe-gaviota.webp": {
+   "bytes": 23454,
+   "sha1": "bea235f059"
+  },
+  "assets/img/mvg-chiloe-joven.webp": {
+   "bytes": 26330,
+   "sha1": "b7c01333a4"
+  },
+  "assets/img/mvg-chiloe-pescador.webp": {
+   "bytes": 26630,
+   "sha1": "16415f3726"
+  },
+  "assets/img/mvg-chiloe-tejedora.webp": {
+   "bytes": 71594,
+   "sha1": "118eaacd6b"
+  },
+  "assets/img/mvg-chiloe-turista.webp": {
+   "bytes": 24192,
+   "sha1": "224331692a"
+  },
+  "assets/img/mvg-china.webp": {
+   "bytes": 21062,
+   "sha1": "04a9176bd0"
+  },
+  "assets/img/mvg-circo-payasa-malabar.webp": {
+   "bytes": 15676,
+   "sha1": "734228b32a"
+  },
+  "assets/img/mvg-circo-payaso-globos.webp": {
+   "bytes": 20412,
+   "sha1": "28f3540f5f"
+  },
+  "assets/img/mvg-circo-payaso-monociclo.webp": {
+   "bytes": 20192,
+   "sha1": "909df7c2be"
+  },
+  "assets/img/mvg-circo-payaso.webp": {
+   "bytes": 20432,
+   "sha1": "02940b2440"
+  },
+  "assets/img/mvg-circo-trapecista.webp": {
+   "bytes": 11222,
+   "sha1": "ae257790fa"
+  },
+  "assets/img/mvg-duende-caja.webp": {
+   "bytes": 15850,
+   "sha1": "1520bcff2d"
+  },
+  "assets/img/mvg-duende-saco.webp": {
+   "bytes": 21304,
+   "sha1": "ad36955f87"
+  },
+  "assets/img/mvg-duende-trineo.webp": {
+   "bytes": 21430,
+   "sha1": "1800230c41"
+  },
+  "assets/img/mvg-escolar.webp": {
+   "bytes": 15104,
+   "sha1": "b7a3a0b651"
+  },
+  "assets/img/mvg-fg-caballero.webp": {
+   "bytes": 22190,
+   "sha1": "001f1274f4"
+  },
+  "assets/img/mvg-fg-gatita.webp": {
+   "bytes": 20308,
+   "sha1": "d6499147ba"
+  },
+  "assets/img/mvg-fg-robot.webp": {
+   "bytes": 20978,
+   "sha1": "b2c68f25e6"
+  },
+  "assets/img/mvg-fg-youtuber.webp": {
+   "bytes": 26470,
+   "sha1": "6c78cd0faf"
+  },
+  "assets/img/mvg-futbol-a.webp": {
+   "bytes": 17188,
+   "sha1": "9c75998f1d"
+  },
+  "assets/img/mvg-futbol-b.webp": {
+   "bytes": 19170,
+   "sha1": "724db11974"
+  },
+  "assets/img/mvg-futbol-c.webp": {
+   "bytes": 18348,
+   "sha1": "1940138503"
+  },
+  "assets/img/mvg-guitarrista.webp": {
+   "bytes": 17162,
+   "sha1": "f61a452e3b"
+  },
+  "assets/img/mvg-hincha.webp": {
+   "bytes": 15048,
+   "sha1": "8c2cf8bbed"
+  },
+  "assets/img/mvg-huaso.webp": {
+   "bytes": 16732,
+   "sha1": "3ed04e5ccf"
+  },
+  "assets/img/mvg-mama.webp": {
+   "bytes": 22180,
+   "sha1": "181b3d391c"
+  },
+  "assets/img/mvg-manicero.webp": {
+   "bytes": 17346,
+   "sha1": "fb2fb5fb4b"
+  },
+  "assets/img/mvg-oficinista.webp": {
+   "bytes": 16780,
+   "sha1": "d5e732e727"
+  },
+  "assets/img/mvg-paloma.webp": {
+   "bytes": 15160,
+   "sha1": "56f4c0618c"
+  },
+  "assets/img/mvg-paraguas.webp": {
+   "bytes": 16422,
+   "sha1": "3ab8c10408"
+  },
+  "assets/img/mvg-perro.webp": {
+   "bytes": 22878,
+   "sha1": "2c53a07287"
+  },
+  "assets/img/mvg-productora.webp": {
+   "bytes": 14692,
+   "sha1": "ef561f2a4a"
+  },
+  "assets/img/mvg-ptarenas-agarrada.webp": {
+   "bytes": 55794,
+   "sha1": "c49c73eddc"
+  },
+  "assets/img/mvg-ptarenas-agarrado.webp": {
+   "bytes": 40274,
+   "sha1": "b9ca236312"
+  },
+  "assets/img/mvg-ptarenas-contra.webp": {
+   "bytes": 48476,
+   "sha1": "274d384bb1"
+  },
+  "assets/img/mvg-ptarenas-letras.webp": {
+   "bytes": 11030,
+   "sha1": "13d8c0a8ff"
+  },
+  "assets/img/mvg-ptarenas-oficinista.webp": {
+   "bytes": 31574,
+   "sha1": "fb39baee39"
+  },
+  "assets/img/mvg-ptarenas-parka.webp": {
+   "bytes": 43318,
+   "sha1": "a8e28a6a45"
+  },
+  "assets/img/mvg-ptarenas-pinguino.webp": {
+   "bytes": 22232,
+   "sha1": "e1d7a2dc48"
+  },
+  "assets/img/mvg-ptarenas-senora.webp": {
+   "bytes": 38546,
+   "sha1": "8e93d975a1"
+  },
+  "assets/img/mvg-ptarenas-vuelan.webp": {
+   "bytes": 27840,
+   "sha1": "b1c678ea76"
+  },
+  "assets/img/mvg-ptomontt-estatua.webp": {
+   "bytes": 56064,
+   "sha1": "e766ad4b84"
+  },
+  "assets/img/mvg-ptomontt-pescador.webp": {
+   "bytes": 45352,
+   "sha1": "26106ccdd7"
+  },
+  "assets/img/mvg-ptomontt-poncho.webp": {
+   "bytes": 45202,
+   "sha1": "772a4e8a9b"
+  },
+  "assets/img/mvg-ptomontt-turista.webp": {
+   "bytes": 48220,
+   "sha1": "1fe5467697"
+  },
+  "assets/img/mvg-ptomontt-vendedora.webp": {
+   "bytes": 40558,
+   "sha1": "79e4d9a19e"
+  },
+  "assets/img/mvg-publico.webp": {
+   "bytes": 20390,
+   "sha1": "d8b6779dff"
+  },
+  "assets/img/mvg-pucon-kayakista.webp": {
+   "bytes": 19558,
+   "sha1": "9b72e9bc22"
+  },
+  "assets/img/mvg-pucon-miran.webp": {
+   "bytes": 42542,
+   "sha1": "13da53f708"
+  },
+  "assets/img/mvg-pucon-mirancielo.webp": {
+   "bytes": 49598,
+   "sha1": "049543306d"
+  },
+  "assets/img/mvg-pucon-mochilero.webp": {
+   "bytes": 24926,
+   "sha1": "9f2df7d14b"
+  },
+  "assets/img/mvg-pucon-tio.webp": {
+   "bytes": 21768,
+   "sha1": "4d4143a257"
+  },
+  "assets/img/mvg-pucon-turista.webp": {
+   "bytes": 18600,
+   "sha1": "dd53038ddc"
+  },
+  "assets/img/mvg-rapanui-caballo.webp": {
+   "bytes": 48046,
+   "sha1": "b205c7f6b2"
+  },
+  "assets/img/mvg-rapanui-campeon.webp": {
+   "bytes": 37126,
+   "sha1": "fd9c8a333e"
+  },
+  "assets/img/mvg-rapanui-guarda.webp": {
+   "bytes": 31872,
+   "sha1": "c9abcf59fa"
+  },
+  "assets/img/mvg-rapanui-guarda2.webp": {
+   "bytes": 35950,
+   "sha1": "0380358d87"
+  },
+  "assets/img/mvg-rapanui-haka1.webp": {
+   "bytes": 40448,
+   "sha1": "b2c4404245"
+  },
+  "assets/img/mvg-rapanui-haka1c.webp": {
+   "bytes": 5542,
+   "sha1": "e17d5d7bff"
+  },
+  "assets/img/mvg-rapanui-haka2.webp": {
+   "bytes": 43610,
+   "sha1": "a0e5d85b8a"
+  },
+  "assets/img/mvg-rapanui-haka2c.webp": {
+   "bytes": 5904,
+   "sha1": "63881d9b22"
+  },
+  "assets/img/mvg-rapanui-isla1.webp": {
+   "bytes": 38546,
+   "sha1": "e6f1981f9a"
+  },
+  "assets/img/mvg-rapanui-isla2.webp": {
+   "bytes": 41806,
+   "sha1": "2c005e98fd"
+  },
+  "assets/img/mvg-rapanui-isla3.webp": {
+   "bytes": 41002,
+   "sha1": "5a45a882f3"
+  },
+  "assets/img/mvg-rapanui-musica.webp": {
+   "bytes": 43202,
+   "sha1": "aad799656f"
+  },
+  "assets/img/mvg-rapanui-turista.webp": {
+   "bytes": 36140,
+   "sha1": "d39b8f8953"
+  },
+  "assets/img/mvg-rapanui-turista2.webp": {
+   "bytes": 39258,
+   "sha1": "74c531dbaf"
+  },
+  "assets/img/mvg-reno.webp": {
+   "bytes": 22612,
+   "sha1": "05cd029e53"
+  },
+  "assets/img/mvg-talca-cocinero.webp": {
+   "bytes": 35950,
+   "sha1": "6698fca18a"
+  },
+  "assets/img/mvg-talca-estudiante.webp": {
+   "bytes": 33022,
+   "sha1": "67ea28f511"
+  },
+  "assets/img/mvg-talca-juez.webp": {
+   "bytes": 27962,
+   "sha1": "483b36c716"
+  },
+  "assets/img/mvg-talca-juez2.webp": {
+   "bytes": 32468,
+   "sha1": "15d9c608be"
+  },
+  "assets/img/mvg-talca-lienzo.webp": {
+   "bytes": 4750,
+   "sha1": "02588ec2ee"
+  },
+  "assets/img/mvg-turista.webp": {
+   "bytes": 16944,
+   "sha1": "d4dedc1897"
+  },
+  "assets/img/mvg-valdivia-chofer.webp": {
+   "bytes": 41936,
+   "sha1": "51060d0af4"
+  },
+  "assets/img/mvg-valdivia-colectivo.webp": {
+   "bytes": 19022,
+   "sha1": "bc9890f26b"
+  },
+  "assets/img/mvg-valdivia-lobo.webp": {
+   "bytes": 42998,
+   "sha1": "68ab6cfaab"
+  },
+  "assets/img/mvg-valdivia-lobopez.webp": {
+   "bytes": 41938,
+   "sha1": "b0be22c596"
+  },
+  "assets/img/mvg-valdivia-pescadera.webp": {
+   "bytes": 44594,
+   "sha1": "61c15b1c7f"
+  },
+  "assets/img/mvg-vina-publico.webp": {
+   "bytes": 11720,
+   "sha1": "e04bb1550f"
+  },
+  "assets/img/mvg-volantinero.webp": {
+   "bytes": 12764,
+   "sha1": "f95f6fd61d"
+  },
+  "assets/img/mvp-austral-camioneta.webp": {
+   "bytes": 11792,
+   "sha1": "75d1d1e8d2"
+  },
+  "assets/img/mvp-austral-gaucho.webp": {
+   "bytes": 11128,
+   "sha1": "8a20f03be9"
+  },
+  "assets/img/mvp-austral-huemul.webp": {
+   "bytes": 4192,
+   "sha1": "ac0813da8d"
+  },
+  "assets/img/mvp-austral-lena.webp": {
+   "bytes": 4244,
+   "sha1": "b3a29810b4"
+  },
+  "assets/img/mvp-austral-mata.webp": {
+   "bytes": 4348,
+   "sha1": "95af96c5d5"
+  },
+  "assets/img/mvp-est-balones.webp": {
+   "bytes": 4716,
+   "sha1": "9af377c0eb"
+  },
+  "assets/img/mvp-est-camara.webp": {
+   "bytes": 4664,
+   "sha1": "5508b0d077"
+  },
+  "assets/img/mvp-fg-cajas.webp": {
+   "bytes": 4492,
+   "sha1": "671990e756"
+  },
+  "assets/img/mvp-fg-cosplay.webp": {
+   "bytes": 4504,
+   "sha1": "4d83af4e26"
+  },
+  "assets/img/mvp-fg-parlante.webp": {
+   "bytes": 3992,
+   "sha1": "98ebc2174e"
+  },
+  "assets/img/mvp-fg-peluches.webp": {
+   "bytes": 2314,
+   "sha1": "8f3797b9be"
+  },
+  "assets/img/mvp-fg-totem.webp": {
+   "bytes": 4556,
+   "sha1": "f26c597ebb"
+  },
+  "assets/img/mvp-fonda-barril.webp": {
+   "bytes": 5078,
+   "sha1": "ce3d69525b"
+  },
+  "assets/img/mvp-fonda-fardo.webp": {
+   "bytes": 3522,
+   "sha1": "7376ce951c"
+  },
+  "assets/img/mvp-fonda-macetero.webp": {
+   "bytes": 2536,
+   "sha1": "832d73ef38"
+  },
+  "assets/img/mvp-huevo-aj1.webp": {
+   "bytes": 2216,
+   "sha1": "2e35a4214b"
+  },
+  "assets/img/mvp-huevo-aj2.webp": {
+   "bytes": 2184,
+   "sha1": "9493140d4a"
+  },
+  "assets/img/mvp-huevo-aj3.webp": {
+   "bytes": 2724,
+   "sha1": "94e280c620"
+  },
+  "assets/img/mvp-huevo-estatua1.webp": {
+   "bytes": 7786,
+   "sha1": "f722926694"
+  },
+  "assets/img/mvp-huevo-estatua2.webp": {
+   "bytes": 7652,
+   "sha1": "f91f97394d"
+  },
+  "assets/img/mvp-huevo-estatua3.webp": {
+   "bytes": 9634,
+   "sha1": "5a57f3159c"
+  },
+  "assets/img/mvp-huevo-estatua4.webp": {
+   "bytes": 9360,
+   "sha1": "5e6a0e2066"
+  },
+  "assets/img/mvp-huevo-estatua5.webp": {
+   "bytes": 8406,
+   "sha1": "01fce9c8c6"
+  },
+  "assets/img/mvp-huevo-gav1.webp": {
+   "bytes": 988,
+   "sha1": "6c24f162a3"
+  },
+  "assets/img/mvp-huevo-gav2.webp": {
+   "bytes": 1206,
+   "sha1": "7db21a0b63"
+  },
+  "assets/img/mvp-huevo-gav3.webp": {
+   "bytes": 774,
+   "sha1": "8f812027d9"
+  },
+  "assets/img/mvp-huevo-gav4.webp": {
+   "bytes": 1252,
+   "sha1": "2f027d670a"
+  },
+  "assets/img/mvp-huevo-huemul1.webp": {
+   "bytes": 4706,
+   "sha1": "2212939527"
+  },
+  "assets/img/mvp-huevo-huemul2.webp": {
+   "bytes": 4604,
+   "sha1": "62dd066bf1"
+  },
+  "assets/img/mvp-huevo-huemul3.webp": {
+   "bytes": 4632,
+   "sha1": "b9b2f4315c"
+  },
+  "assets/img/mvp-huevo-huemul4.webp": {
+   "bytes": 4766,
+   "sha1": "32d90229c6"
+  },
+  "assets/img/mvp-huevo-mesa.webp": {
+   "bytes": 14120,
+   "sha1": "afbf2a336f"
+  },
+  "assets/img/mvp-last-bici.webp": {
+   "bytes": 4416,
+   "sha1": "1f1f3ca406"
+  },
+  "assets/img/mvp-last-citroen.webp": {
+   "bytes": 5910,
+   "sha1": "b43eeb9f4e"
+  },
+  "assets/img/mvp-last-guitarra.webp": {
+   "bytes": 3400,
+   "sha1": "5d4bd72a44"
+  },
+  "assets/img/mvp-last-taxi.webp": {
+   "bytes": 7116,
+   "sha1": "c30b518f57"
+  },
+  "assets/img/mvp-maisheet-livetv.webp": {
+   "bytes": 14162,
+   "sha1": "09d08b58cf"
+  },
+  "assets/img/mvp-maisheet-logo.webp": {
+   "bytes": 3594,
+   "sha1": "dbb927a6a4"
+  },
+  "assets/img/mvp-metro-basurero.webp": {
+   "bytes": 2454,
+   "sha1": "ac75b1f15c"
+  },
+  "assets/img/mvp-metro-cabina.webp": {
+   "bytes": 15988,
+   "sha1": "267f07644d"
+  },
+  "assets/img/mvp-metro-coche.webp": {
+   "bytes": 13304,
+   "sha1": "bdaea2928c"
+  },
+  "assets/img/mvp-metro-letrero.webp": {
+   "bytes": 2178,
+   "sha1": "6afdcb14ec"
+  },
+  "assets/img/mvp-micro-arbol.webp": {
+   "bytes": 7406,
+   "sha1": "0cfead48cf"
+  },
+  "assets/img/mvp-micro-bus.webp": {
+   "bytes": 36874,
+   "sha1": "4466ea16f5"
+  },
+  "assets/img/mvp-micro-farol.webp": {
+   "bytes": 3156,
+   "sha1": "4d19586950"
+  },
+  "assets/img/mvp-micro-paradero.webp": {
+   "bytes": 36466,
+   "sha1": "572ed8992e"
+  },
+  "assets/img/mvp-micro-semaforo.webp": {
+   "bytes": 2650,
+   "sha1": "ced55747a6"
+  },
+  "assets/img/mvp-mor-camara.webp": {
+   "bytes": 4742,
+   "sha1": "c56c1042da"
+  },
+  "assets/img/mvp-mor-camara2.webp": {
+   "bytes": 4766,
+   "sha1": "cef81eb324"
+  },
+  "assets/img/mvp-mor-cordon.webp": {
+   "bytes": 1604,
+   "sha1": "13e6cedb00"
+  },
+  "assets/img/mvp-mor-foco.webp": {
+   "bytes": 3450,
+   "sha1": "0632a2bc69"
+  },
+  "assets/img/mvp-mor-silla.webp": {
+   "bytes": 2860,
+   "sha1": "427b9719ca"
+  },
+  "assets/img/mvp-mul-camara.webp": {
+   "bytes": 3854,
+   "sha1": "9a33bd7571"
+  },
+  "assets/img/mvp-mul-grua.webp": {
+   "bytes": 6390,
+   "sha1": "988bfd73ec"
+  },
+  "assets/img/mvp-mul-ovni.webp": {
+   "bytes": 2290,
+   "sha1": "c6b7737ed8"
+  },
+  "assets/img/mvp-nav-carbon.webp": {
+   "bytes": 640,
+   "sha1": "a11bfe1ad0"
+  },
+  "assets/img/mvp-nav-muneco.webp": {
+   "bytes": 3122,
+   "sha1": "e5b8139a62"
+  },
+  "assets/img/mvp-nav-regalo-azul.webp": {
+   "bytes": 1086,
+   "sha1": "88f35f64b4"
+  },
+  "assets/img/mvp-nav-regalo-rojo.webp": {
+   "bytes": 1064,
+   "sha1": "39b987c37c"
+  },
+  "assets/img/mvp-nav-regalo-verde.webp": {
+   "bytes": 1066,
+   "sha1": "af41b09748"
+  },
+  "assets/img/mvp-nav-regalos.webp": {
+   "bytes": 2874,
+   "sha1": "cdb1d19940"
+  },
+  "assets/img/mvp-nav-trineo.webp": {
+   "bytes": 16722,
+   "sha1": "7896171484"
+  },
+  "assets/img/mvp-plaza-ajedrez.webp": {
+   "bytes": 17446,
+   "sha1": "e0cf6694f0"
+  },
+  "assets/img/mvp-plaza-banca.webp": {
+   "bytes": 18188,
+   "sha1": "d3f4089316"
+  },
+  "assets/img/mvp-plaza-flores.webp": {
+   "bytes": 19910,
+   "sha1": "b2aa6d55f5"
+  },
+  "assets/img/mvp-sl-arbusto.webp": {
+   "bytes": 10578,
+   "sha1": "cb5a0b1651"
+  },
+  "assets/img/mvp-sl-banca.webp": {
+   "bytes": 7216,
+   "sha1": "1514f949e1"
+  },
+  "assets/img/mvp-sl-urna.webp": {
+   "bytes": 11072,
+   "sha1": "45614b67cb"
+  },
+  "assets/img/mvp-valpo-ascensor.webp": {
+   "bytes": 6700,
+   "sha1": "b87950a999"
+  },
+  "assets/img/mvp-valpo-banca.webp": {
+   "bytes": 3958,
+   "sha1": "c3f62d6ff8"
+  },
+  "assets/img/mvp-valpo-cajas.webp": {
+   "bytes": 6292,
+   "sha1": "3a1efcac7c"
+  },
+  "assets/img/mvp-valpo-trole.webp": {
+   "bytes": 19084,
+   "sha1": "766f40472e"
+  },
+  "assets/img/mvp-vega-cajon.webp": {
+   "bytes": 4682,
+   "sha1": "70114e588c"
+  },
+  "assets/img/mvp-vega-palta.webp": {
+   "bytes": 916,
+   "sha1": "dfceb029cc"
+  },
+  "assets/img/mvp-vega-platano.webp": {
+   "bytes": 1084,
+   "sha1": "1d50a02e88"
+  },
+  "assets/img/mvp-vega-sacos.webp": {
+   "bytes": 6974,
+   "sha1": "e7bc31b0a8"
+  },
+  "assets/img/mvp-vega-tomate.webp": {
+   "bytes": 632,
+   "sha1": "a195444329"
+  },
+  "assets/img/mvp-vina-flores.webp": {
+   "bytes": 3854,
+   "sha1": "f077a09e3f"
+  },
+  "assets/img/mvp-vina-foco.webp": {
+   "bytes": 2420,
+   "sha1": "2150de6b53"
+  },
+  "assets/img/mvp-vina-gaviota.webp": {
+   "bytes": 3854,
+   "sha1": "5a821de713"
+  },
+  "assets/img/mvp-vina-micro.webp": {
+   "bytes": 1620,
+   "sha1": "b58e388587"
+  },
+  "assets/img/nic-idle.webp": {
+   "bytes": 68938,
+   "sha1": "c9a59d51a1"
+  },
+  "assets/img/oti-completo3.webp": {
+   "bytes": 391388,
+   "sha1": "722fcdfcd3"
+  },
+  "assets/img/oti-idle.webp": {
+   "bytes": 68102,
+   "sha1": "18f6b81bd1"
+  },
+  "assets/img/pab-idle.webp": {
+   "bytes": 64380,
+   "sha1": "6790342f8e"
+  },
+  "assets/img/pas-idle.webp": {
+   "bytes": 63086,
+   "sha1": "193943ed2f"
+  },
+  "assets/img/pcu-idle.webp": {
+   "bytes": 74288,
+   "sha1": "cabe847ebc"
+  },
+  "assets/img/pmc-idle.webp": {
+   "bytes": 82600,
+   "sha1": "b20f7a01ac"
+  },
+  "assets/img/pop-airkick.webp": {
+   "bytes": 44340,
+   "sha1": "480b946cd9"
+  },
+  "assets/img/pop-crouch.webp": {
+   "bytes": 42376,
+   "sha1": "888052f7fa"
+  },
+  "assets/img/pop-cupper.webp": {
+   "bytes": 59824,
+   "sha1": "147401949f"
+  },
+  "assets/img/pop-grab.webp": {
+   "bytes": 72586,
+   "sha1": "9d11e4347f"
+  },
+  "assets/img/pop-hurt.webp": {
+   "bytes": 40764,
+   "sha1": "193090df5c"
+  },
+  "assets/img/pop-idle.webp": {
+   "bytes": 36714,
+   "sha1": "9d170d34dd"
+  },
+  "assets/img/pop-kick.webp": {
+   "bytes": 37032,
+   "sha1": "94d1554ebf"
+  },
+  "assets/img/pop-ko.webp": {
+   "bytes": 47144,
+   "sha1": "7403b31302"
+  },
+  "assets/img/pop-lowpunch.webp": {
+   "bytes": 44252,
+   "sha1": "c84f0841d2"
+  },
+  "assets/img/pop-punch.webp": {
+   "bytes": 40498,
+   "sha1": "4854c9733c"
+  },
+  "assets/img/pop-special.webp": {
+   "bytes": 39704,
+   "sha1": "65ccc66198"
+  },
+  "assets/img/pop-spring.webp": {
+   "bytes": 84576,
+   "sha1": "82beeb4be5"
+  },
+  "assets/img/pop-super.webp": {
+   "bytes": 50910,
+   "sha1": "e64b52ef31"
+  },
+  "assets/img/pop-sweep.webp": {
+   "bytes": 49178,
+   "sha1": "ff138e4e52"
+  },
+  "assets/img/pop-taunt.webp": {
+   "bytes": 37044,
+   "sha1": "dc50ae11ef"
+  },
+  "assets/img/pop-throw.webp": {
+   "bytes": 43818,
+   "sha1": "0f8603dc26"
+  },
+  "assets/img/pop-uppercut.webp": {
+   "bytes": 28030,
+   "sha1": "e9990093f6"
+  },
+  "assets/img/pop-win.webp": {
+   "bytes": 35670,
+   "sha1": "2ce4bd57dd"
+  },
+  "assets/img/portada.jpg": {
+   "bytes": 638643,
+   "sha1": "f7c7d937c9"
+  },
+  "assets/img/portada3-navidad.webp": {
+   "bytes": 94796,
+   "sha1": "1812334235"
+  },
+  "assets/img/portada3.webp": {
+   "bytes": 80592,
+   "sha1": "a53aa89171"
+  },
+  "assets/img/prof-airkick.webp": {
+   "bytes": 56142,
+   "sha1": "13e11c409b"
+  },
+  "assets/img/prof-crouch.webp": {
+   "bytes": 52284,
+   "sha1": "675f8f7e8e"
+  },
+  "assets/img/prof-cupper.webp": {
+   "bytes": 50744,
+   "sha1": "74871cdda6"
+  },
+  "assets/img/prof-hurt.webp": {
+   "bytes": 49844,
+   "sha1": "54f32bfde1"
+  },
+  "assets/img/prof-idle.webp": {
+   "bytes": 46482,
+   "sha1": "c7277e1dbc"
+  },
+  "assets/img/prof-kick.webp": {
+   "bytes": 48576,
+   "sha1": "ce9b206b38"
+  },
+  "assets/img/prof-ko.webp": {
+   "bytes": 56354,
+   "sha1": "bf7dce62af"
+  },
+  "assets/img/prof-lowpunch.webp": {
+   "bytes": 46614,
+   "sha1": "0294a87e78"
+  },
+  "assets/img/prof-punch.webp": {
+   "bytes": 47682,
+   "sha1": "f2614b2902"
+  },
+  "assets/img/prof-special.webp": {
+   "bytes": 39276,
+   "sha1": "37da5ca432"
+  },
+  "assets/img/prof-super2.webp": {
+   "bytes": 86038,
+   "sha1": "657c6a57c0"
+  },
+  "assets/img/prof-sweep.webp": {
+   "bytes": 60890,
+   "sha1": "4646d22c88"
+  },
+  "assets/img/prof-taunt.webp": {
+   "bytes": 40016,
+   "sha1": "8766ca47b8"
+  },
+  "assets/img/prof-throw.webp": {
+   "bytes": 59894,
+   "sha1": "a3442b2a70"
+  },
+  "assets/img/prof-uppercut.webp": {
+   "bytes": 55344,
+   "sha1": "633bc78ea8"
+  },
+  "assets/img/prof-win.webp": {
+   "bytes": 63316,
+   "sha1": "2a45f0361b"
+  },
+  "assets/img/prop-ant.webp": {
+   "bytes": 24522,
+   "sha1": "313b651f11"
+  },
+  "assets/img/prop-chico1.webp": {
+   "bytes": 61128,
+   "sha1": "a7f644ee2d"
+  },
+  "assets/img/prop-chico2.webp": {
+   "bytes": 31150,
+   "sha1": "a3abba82e5"
+  },
+  "assets/img/prop-crown.webp": {
+   "bytes": 27746,
+   "sha1": "a4adf4e4e1"
+  },
+  "assets/img/prop-hen.webp": {
+   "bytes": 52232,
+   "sha1": "ef25239443"
+  },
+  "assets/img/prop-huevito-juego.webp": {
+   "bytes": 73452,
+   "sha1": "2c33bc6345"
+  },
+  "assets/img/prop-huevito.webp": {
+   "bytes": 5870,
+   "sha1": "2333438970"
+  },
+  "assets/img/prop-julio.webp": {
+   "bytes": 41474,
+   "sha1": "e5d7dadbf2"
+  },
+  "assets/img/prop-kid1.webp": {
+   "bytes": 26092,
+   "sha1": "30a8a529bd"
+  },
+  "assets/img/prop-kid2.webp": {
+   "bytes": 28114,
+   "sha1": "5ffd511f05"
+  },
+  "assets/img/prop-kid3.webp": {
+   "bytes": 26482,
+   "sha1": "d3dc46b808"
+  },
+  "assets/img/prop-poop.webp": {
+   "bytes": 17508,
+   "sha1": "fafb4deec8"
+  },
+  "assets/img/prop-stick.webp": {
+   "bytes": 17212,
+   "sha1": "7c97eee1b7"
+  },
+  "assets/img/rat-idle.webp": {
+   "bytes": 63016,
+   "sha1": "5cfc451f57"
+  },
+  "assets/img/ret3-ayuwoki.webp": {
+   "bytes": 60848,
+   "sha1": "92ea16aa43"
+  },
+  "assets/img/ret3-blondon.webp": {
+   "bytes": 94930,
+   "sha1": "557b4ad5b5"
+  },
+  "assets/img/ret3-botota.webp": {
+   "bytes": 74776,
+   "sha1": "f62d004313"
+  },
+  "assets/img/ret3-candy.webp": {
+   "bytes": 73422,
+   "sha1": "3da554d064"
+  },
+  "assets/img/ret3-carter.webp": {
+   "bytes": 63302,
+   "sha1": "1b825adc91"
+  },
+  "assets/img/ret3-christian.webp": {
+   "bytes": 70984,
+   "sha1": "651fa28777"
+  },
+  "assets/img/ret3-dostor.webp": {
+   "bytes": 71562,
+   "sha1": "e8d4961f35"
+  },
+  "assets/img/ret3-flaco.webp": {
+   "bytes": 55832,
+   "sha1": "43c39987ee"
+  },
+  "assets/img/ret3-guru.webp": {
+   "bytes": 57084,
+   "sha1": "27777a02a9"
+  },
+  "assets/img/ret3-hermanos.webp": {
+   "bytes": 63278,
+   "sha1": "0b39bc8d10"
+  },
+  "assets/img/ret3-huaso.webp": {
+   "bytes": 83308,
+   "sha1": "63a898b277"
+  },
+  "assets/img/ret3-kike.webp": {
+   "bytes": 49318,
+   "sha1": "ed34d7e65a"
+  },
+  "assets/img/ret3-leo.webp": {
+   "bytes": 78508,
+   "sha1": "d3beaf84bf"
+  },
+  "assets/img/ret3-otakin.webp": {
+   "bytes": 65134,
+   "sha1": "5ab7578a43"
+  },
+  "assets/img/ret3-paolita.webp": {
+   "bytes": 60400,
+   "sha1": "58b13caee6"
+  },
+  "assets/img/ret3-pascuero.webp": {
+   "bytes": 71298,
+   "sha1": "9c6d1a9ccc"
+  },
+  "assets/img/ret3-pastelito.webp": {
+   "bytes": 61076,
+   "sha1": "80b1bd540d"
+  },
+  "assets/img/ret3-paty.webp": {
+   "bytes": 69600,
+   "sha1": "bced269b45"
+  },
+  "assets/img/ret3-paul.webp": {
+   "bytes": 76506,
+   "sha1": "f8e04ce2d5"
+  },
+  "assets/img/ret3-popin.webp": {
+   "bytes": 58604,
+   "sha1": "393f51381e"
+  },
+  "assets/img/ret3-prof.webp": {
+   "bytes": 58270,
+   "sha1": "b41cf52e91"
+  },
+  "assets/img/ret3-rating.webp": {
+   "bytes": 52294,
+   "sha1": "6cb977afb1"
+  },
+  "assets/img/ret3-rocha.webp": {
+   "bytes": 43020,
+   "sha1": "f82866807d"
+  },
+  "assets/img/ret3-rupertina.webp": {
+   "bytes": 75616,
+   "sha1": "f303c2bfb4"
+  },
+  "assets/img/ret3-ruperto.webp": {
+   "bytes": 56052,
+   "sha1": "67be53c3e9"
+  },
+  "assets/img/ret3-salfate.webp": {
+   "bytes": 79400,
+   "sha1": "36fc700875"
+  },
+  "assets/img/ret3-salomon.webp": {
+   "bytes": 60344,
+   "sha1": "6ec4aab32e"
+  },
+  "assets/img/ret3-slimming.webp": {
+   "bytes": 50458,
+   "sha1": "1f6258dbcb"
+  },
+  "assets/img/ret3-tutu.webp": {
+   "bytes": 83696,
+   "sha1": "e380a8930c"
+  },
+  "assets/img/roc-idle.webp": {
+   "bytes": 56556,
+   "sha1": "95f5311b19"
+  },
+  "assets/img/rpt-idle.webp": {
+   "bytes": 61328,
+   "sha1": "b305f694f5"
+  },
+  "assets/img/rup-airkick.webp": {
+   "bytes": 109946,
+   "sha1": "66e76070a3"
+  },
+  "assets/img/rup-crouch.webp": {
+   "bytes": 93618,
+   "sha1": "b325377d7e"
+  },
+  "assets/img/rup-cupper.webp": {
+   "bytes": 73068,
+   "sha1": "6016678c13"
+  },
+  "assets/img/rup-grab.webp": {
+   "bytes": 92844,
+   "sha1": "908a3cd8d9"
+  },
+  "assets/img/rup-hurt.webp": {
+   "bytes": 87836,
+   "sha1": "db15218d87"
+  },
+  "assets/img/rup-idle.webp": {
+   "bytes": 76650,
+   "sha1": "bdd047ee93"
+  },
+  "assets/img/rup-kick.webp": {
+   "bytes": 73064,
+   "sha1": "410d2b442a"
+  },
+  "assets/img/rup-ko.webp": {
+   "bytes": 167952,
+   "sha1": "7c08acc350"
+  },
+  "assets/img/rup-lowpunch.webp": {
+   "bytes": 113104,
+   "sha1": "43d558dee2"
+  },
+  "assets/img/rup-punch.webp": {
+   "bytes": 81238,
+   "sha1": "e3517ec95a"
+  },
+  "assets/img/rup-special.webp": {
+   "bytes": 105930,
+   "sha1": "f10dd6cd7f"
+  },
+  "assets/img/rup-spin.webp": {
+   "bytes": 79808,
+   "sha1": "666082de10"
+  },
+  "assets/img/rup-stomp.webp": {
+   "bytes": 69614,
+   "sha1": "81655f635f"
+  },
+  "assets/img/rup-super.webp": {
+   "bytes": 126642,
+   "sha1": "c3faafbdaf"
+  },
+  "assets/img/rup-sweep.webp": {
+   "bytes": 110258,
+   "sha1": "23cff7060c"
+  },
+  "assets/img/rup-taunt.webp": {
+   "bytes": 74976,
+   "sha1": "ce0261f129"
+  },
+  "assets/img/rup-throw.webp": {
+   "bytes": 89714,
+   "sha1": "16b29395fa"
+  },
+  "assets/img/rup-uppercut.webp": {
+   "bytes": 74346,
+   "sha1": "4f5fcb8094"
+  },
+  "assets/img/rup-win.webp": {
+   "bytes": 76176,
+   "sha1": "0c8bdf60eb"
+  },
+  "assets/img/sal-airkick.webp": {
+   "bytes": 70950,
+   "sha1": "ff866e2073"
+  },
+  "assets/img/sal-crouch.webp": {
+   "bytes": 63474,
+   "sha1": "26ae2d59b2"
+  },
+  "assets/img/sal-cupper.webp": {
+   "bytes": 60300,
+   "sha1": "ec266abc5b"
+  },
+  "assets/img/sal-grab.webp": {
+   "bytes": 63686,
+   "sha1": "848d0320e5"
+  },
+  "assets/img/sal-hurt.webp": {
+   "bytes": 55422,
+   "sha1": "e6149fcbd3"
+  },
+  "assets/img/sal-idle.webp": {
+   "bytes": 47750,
+   "sha1": "7b033e812e"
+  },
+  "assets/img/sal-ko.webp": {
+   "bytes": 98496,
+   "sha1": "55e91bf3fe"
+  },
+  "assets/img/sal-lowpunch.webp": {
+   "bytes": 73856,
+   "sha1": "039da55358"
+  },
+  "assets/img/sal-palo.webp": {
+   "bytes": 57466,
+   "sha1": "d2234c5240"
+  },
+  "assets/img/sal-punch.webp": {
+   "bytes": 55848,
+   "sha1": "16ce29a86c"
+  },
+  "assets/img/sal-special.webp": {
+   "bytes": 59632,
+   "sha1": "7dac0b43c9"
+  },
+  "assets/img/sal-stomp.webp": {
+   "bytes": 66188,
+   "sha1": "9bcdd18fa3"
+  },
+  "assets/img/sal-super.webp": {
+   "bytes": 57720,
+   "sha1": "ac2ad83571"
+  },
+  "assets/img/sal-sweep.webp": {
+   "bytes": 66288,
+   "sha1": "cf8a6ce87b"
+  },
+  "assets/img/sal-taunt.webp": {
+   "bytes": 47940,
+   "sha1": "50ff6575ef"
+  },
+  "assets/img/sal-throw.webp": {
+   "bytes": 51060,
+   "sha1": "6f4c9b86ca"
+  },
+  "assets/img/sal-uppercut.webp": {
+   "bytes": 43576,
+   "sha1": "c0bf565ef9"
+  },
+  "assets/img/sal-win.webp": {
+   "bytes": 53908,
+   "sha1": "40ec23611d"
+  },
+  "assets/img/sl-paloma.webp": {
+   "bytes": 9364,
+   "sha1": "61b9f43c2e"
+  },
+  "assets/img/slf-idle.webp": {
+   "bytes": 70374,
+   "sha1": "c57c8736c7"
+  },
+  "assets/img/slf-ovni3.webp": {
+   "bytes": 27904,
+   "sha1": "80f3ca73f4"
+  },
+  "assets/img/sup57-iconos.webp": {
+   "bytes": 8282,
+   "sha1": "0bbdc4ce3c"
+  },
+  "assets/img/taxi-0.webp": {
+   "bytes": 50046,
+   "sha1": "faf86e9708"
+  },
+  "assets/img/taxi-1.webp": {
+   "bytes": 60100,
+   "sha1": "98eb36f8d8"
+  },
+  "assets/img/taxi-2.webp": {
+   "bytes": 61986,
+   "sha1": "b5fbb1be21"
+  },
+  "assets/img/taxi-3.webp": {
+   "bytes": 65438,
+   "sha1": "56187c50db"
+  },
+  "assets/img/tazo-anonuevo57.webp": {
+   "bytes": 13244,
+   "sha1": "759f625138"
+  },
+  "assets/img/tazo-aysen.webp": {
+   "bytes": 20880,
+   "sha1": "d828805601"
+  },
+  "assets/img/tazo-eltioia.webp": {
+   "bytes": 19438,
+   "sha1": "b2bff9f8d1"
+  },
+  "assets/img/tazo-navidad57.webp": {
+   "bytes": 19600,
+   "sha1": "cabfa3bef3"
+  },
+  "assets/img/tazo-nochebuena57.webp": {
+   "bytes": 2908,
+   "sha1": "7a13fc85cd"
+  },
+  "assets/img/tazo-taita.webp": {
+   "bytes": 15390,
+   "sha1": "e7cd1aa81a"
+  },
+  "assets/img/tazo-taxi.webp": {
+   "bytes": 13062,
+   "sha1": "804e830c5e"
+  },
+  "assets/img/terr-vaso.webp": {
+   "bytes": 8096,
+   "sha1": "4e4b65c050"
+  },
+  "assets/img/torneo40-copa.webp": {
+   "bytes": 48432,
+   "sha1": "cef362327e"
+  },
+  "assets/img/torre-gondola.webp": {
+   "bytes": 65852,
+   "sha1": "0a1158de84"
+  },
+  "assets/img/tutu-airkick.webp": {
+   "bytes": 101566,
+   "sha1": "84de3416ca"
+  },
+  "assets/img/tutu-crouch.webp": {
+   "bytes": 104118,
+   "sha1": "e78598f52c"
+  },
+  "assets/img/tutu-cupper.webp": {
+   "bytes": 76386,
+   "sha1": "9274939ad9"
+  },
+  "assets/img/tutu-grab.webp": {
+   "bytes": 104992,
+   "sha1": "89361a5faa"
+  },
+  "assets/img/tutu-hurt.webp": {
+   "bytes": 116544,
+   "sha1": "03e100f76c"
+  },
+  "assets/img/tutu-idle.webp": {
+   "bytes": 81950,
+   "sha1": "3fe6389c6b"
+  },
+  "assets/img/tutu-kick.webp": {
+   "bytes": 93634,
+   "sha1": "a045e7f5cf"
+  },
+  "assets/img/tutu-ko.webp": {
+   "bytes": 127396,
+   "sha1": "cccfc78d27"
+  },
+  "assets/img/tutu-lowpunch.webp": {
+   "bytes": 101346,
+   "sha1": "3d1bf22757"
+  },
+  "assets/img/tutu-punch.webp": {
+   "bytes": 105656,
+   "sha1": "ce7126ed25"
+  },
+  "assets/img/tutu-special.webp": {
+   "bytes": 131606,
+   "sha1": "9d7d7a5eb1"
+  },
+  "assets/img/tutu-spin.webp": {
+   "bytes": 100402,
+   "sha1": "d414a4902b"
+  },
+  "assets/img/tutu-super.webp": {
+   "bytes": 101372,
+   "sha1": "9d940211a1"
+  },
+  "assets/img/tutu-sweep.webp": {
+   "bytes": 112930,
+   "sha1": "a95637974f"
+  },
+  "assets/img/tutu-taunt.webp": {
+   "bytes": 89338,
+   "sha1": "509176cddd"
+  },
+  "assets/img/tutu-throw.webp": {
+   "bytes": 105512,
+   "sha1": "aa1067882b"
+  },
+  "assets/img/tutu-uppercut.webp": {
+   "bytes": 68948,
+   "sha1": "3cce1eab5b"
+  },
+  "assets/img/tutu-win.webp": {
+   "bytes": 81336,
+   "sha1": "9f72ebfece"
+  },
+  "assets/img/tv-chair.webp": {
+   "bytes": 90702,
+   "sha1": "f28de1f0f1"
+  },
+  "assets/img/tz3-album.webp": {
+   "bytes": 32376,
+   "sha1": "76ca0ac159"
+  },
+  "assets/img/vina-gaviota.webp": {
+   "bytes": 61086,
+   "sha1": "1e295d34e3"
+  },
+  "assets/img/vina-monitor.webp": {
+   "bytes": 60806,
+   "sha1": "3a0f322314"
+  },
+  "assets/img/vina-spot.webp": {
+   "bytes": 54652,
+   "sha1": "c1f43602c9"
+  },
+  "assets/img/volcan.webp": {
+   "bytes": 67548,
+   "sha1": "45d6de51fe"
+  },
+  "assets/img/volcan2.webp": {
+   "bytes": 75128,
+   "sha1": "cf393d52f8"
+  },
+  "assets/img/wil-idle.webp": {
+   "bytes": 58938,
+   "sha1": "def0046471"
+  },
+  "assets/img/yur-idle.webp": {
+   "bytes": 45008,
+   "sha1": "eaf3c6c755"
+  },
+  "assets/sfx46/combo_10golpes_01.mp3": {
+   "bytes": 5421,
+   "sha1": "be9b14fec9"
+  },
+  "assets/sfx46/combo_3golpes_01.mp3": {
+   "bytes": 5421,
+   "sha1": "e46f469368"
+  },
+  "assets/sfx46/combo_5golpes_01.mp3": {
+   "bytes": 5421,
+   "sha1": "e7c486b909"
+  },
+  "assets/sfx46/defensa_bloqueo_01.mp3": {
+   "bytes": 2925,
+   "sha1": "4ad97c7a74"
+  },
+  "assets/sfx46/defensa_guardiarota_01.mp3": {
+   "bytes": 6669,
+   "sha1": "ef5cd3d382"
+  },
+  "assets/sfx46/efecto_electricidadmagica_01.mp3": {
+   "bytes": 6957,
+   "sha1": "ab7ee18437"
+  },
+  "assets/sfx46/efecto_espadaninja_01.mp3": {
+   "bytes": 11565,
+   "sha1": "ed8b1f8a99"
+  },
+  "assets/sfx46/efecto_llamamagica_01.mp3": {
+   "bytes": 11565,
+   "sha1": "3ac0e48d23"
+  },
+  "assets/sfx46/golpe_cabezazo_01.mp3": {
+   "bytes": 4653,
+   "sha1": "affae9e014"
+  },
+  "assets/sfx46/golpe_cachetada_02.mp3": {
+   "bytes": 4653,
+   "sha1": "df4e3a30be"
+  },
+  "assets/sfx46/golpe_patadafuerte_02.mp3": {
+   "bytes": 3501,
+   "sha1": "9dae9fb90e"
+  },
+  "assets/sfx46/golpe_patadasuave_02.mp3": {
+   "bytes": 2925,
+   "sha1": "dca073e43c"
+  },
+  "assets/sfx46/golpe_punetazofuerte_02.mp3": {
+   "bytes": 3501,
+   "sha1": "052a4f50f5"
+  },
+  "assets/sfx46/golpe_punetazoko_01.mp3": {
+   "bytes": 16173,
+   "sha1": "aab9693dcc"
+  },
+  "assets/sfx46/golpe_punetazosuave_01.mp3": {
+   "bytes": 3213,
+   "sha1": "e34b64e39f"
+  },
+  "assets/sfx46/interfaz_barrapoder_01.mp3": {
+   "bytes": 4941,
+   "sha1": "977db55fd7"
+  },
+  "assets/sfx46/interfaz_barrapoder_02.mp3": {
+   "bytes": 4365,
+   "sha1": "02694fa6e4"
+  },
+  "assets/sfx46/interfaz_barrapoder_03.mp3": {
+   "bytes": 4077,
+   "sha1": "5d079ac3b7"
+  },
+  "assets/sfx46/interfaz_especialactivado_01.mp3": {
+   "bytes": 27693,
+   "sha1": "32d0d7dad7"
+  },
+  "assets/sfx46/interfaz_vidabaja_01.mp3": {
+   "bytes": 8685,
+   "sha1": "cca091aa30"
+  },
+  "assets/sfx46/menu_aceptar_01.mp3": {
+   "bytes": 10989,
+   "sha1": "85d3bf28ec"
+  },
+  "assets/sfx46/menu_cursor_01.mp3": {
+   "bytes": 2349,
+   "sha1": "350c23f59d"
+  },
+  "assets/sfx46/menu_volver_01.mp3": {
+   "bytes": 2061,
+   "sha1": "fad421f506"
+  },
+  "assets/sfx46/movimiento_aterrizaje_01.mp3": {
+   "bytes": 2349,
+   "sha1": "336294aea5"
+  },
+  "assets/sfx46/movimiento_desplazamiento_01.mp3": {
+   "bytes": 4653,
+   "sha1": "9f08de6ed0"
+  },
+  "assets/sfx46/movimiento_patadafallida_01.mp3": {
+   "bytes": 4269,
+   "sha1": "c00e666ad3"
+  },
+  "assets/sfx46/movimiento_punetazofallido_01.mp3": {
+   "bytes": 2925,
+   "sha1": "ab97ec77b7"
+  },
+  "assets/sfx46/movimiento_punetazofallido_02.mp3": {
+   "bytes": 3501,
+   "sha1": "3fda465aa0"
+  },
+  "assets/sfx46/movimiento_salto_01.mp3": {
+   "bytes": 3501,
+   "sha1": "3c8b221c36"
+  },
+  "icons/apple-touch-icon.png": {
+   "bytes": 29561,
+   "sha1": "7740be4fb3"
+  },
+  "icons/icono-192.png": {
+   "bytes": 36782,
+   "sha1": "35203e5b01"
+  },
+  "icons/icono-512-maskable.png": {
+   "bytes": 112515,
+   "sha1": "c7b5a255f2"
+  },
+  "icons/icono-512.png": {
+   "bytes": 163304,
+   "sha1": "d3f9a6b2ba"
+  }
+ }
+}

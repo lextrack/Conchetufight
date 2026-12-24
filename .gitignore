@@ -1,0 +1,32 @@
+/site/jugar/_meta/
+/site/jugar/**/*.webp
+/site/jugar/**/*.png
+/site/jugar/**/*.jpg
+/site/jugar/**/*.jpeg
+/site/jugar/**/*.gif
+/site/jugar/**/*.ico
+/site/jugar/**/*.svg
+/site/jugar/**/*.mp3
+/site/jugar/**/*.ogg
+/site/jugar/**/*.wav
+/site/jugar/**/*.mp4
+/site/jugar/**/*.webm
+/site/jugar/**/*.ttf
+/site/jugar/**/*.woff
+/site/jugar/**/*.woff2
+
+# Descargas a medias y temporales
+*.part
+*.tmp
+
+# Logs y cachés de Python
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

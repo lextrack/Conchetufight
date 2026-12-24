@@ -1,0 +1,139 @@
+{
+ "img": "assets/img/atlas3x-caballo-can.webp",
+ "res": 2.0,
+ "nota": "atlas [x,y,w,h] en px de la imagen; alto/ancho en px del juego (Candy en guardia = 290); off = POSES2[1]: fracci\u00f3n del ancho para dejar el centro del caballo en el x del luchador; el borde de abajo va al piso",
+ "cuadros": {
+  "caballo-solo": {
+   "atlas": [
+    0,
+    0,
+    466,
+    432
+   ],
+   "alto": 216,
+   "ancho": 233,
+   "off": 0.016
+  },
+  "caballo-salto": {
+   "atlas": [
+    468,
+    0,
+    594,
+    725
+   ],
+   "alto": 362,
+   "ancho": 297,
+   "off": -0.052
+  },
+  "caballo-encabrita": {
+   "atlas": [
+    1064,
+    0,
+    642,
+    693
+   ],
+   "alto": 346,
+   "ancho": 321,
+   "off": 0.042
+  },
+  "galope1": {
+   "atlas": [
+    1708,
+    0,
+    636,
+    596
+   ],
+   "alto": 298,
+   "ancho": 318,
+   "off": 0.053
+  },
+  "galope2": {
+   "atlas": [
+    2346,
+    0,
+    799,
+    496
+   ],
+   "alto": 248,
+   "ancho": 400,
+   "off": 0.009
+  },
+  "caballo-choque": {
+   "atlas": [
+    3147,
+    0,
+    722,
+    679
+   ],
+   "alto": 340,
+   "ancho": 361,
+   "off": 0.131
+  },
+  "galope3": {
+   "atlas": [
+    0,
+    727,
+    702,
+    538
+   ],
+   "alto": 269,
+   "ancho": 351,
+   "off": 0.014
+  },
+  "galope4": {
+   "atlas": [
+    704,
+    727,
+    610,
+    588
+   ],
+   "alto": 294,
+   "ancho": 305,
+   "off": 0.08
+  },
+  "caballo-victoria": {
+   "atlas": [
+    1316,
+    727,
+    628,
+    717
+   ],
+   "alto": 358,
+   "ancho": 314,
+   "off": 0.046
+  },
+  "caballo-baja": {
+   "atlas": [
+    1946,
+    727,
+    607,
+    744
+   ],
+   "alto": 372,
+   "ancho": 304,
+   "off": 0.019
+  },
+  "caballo-vase1": {
+   "atlas": [
+    2555,
+    727,
+    708,
+    405
+   ],
+   "alto": 202,
+   "ancho": 354,
+   "off": 0.007
+  },
+  "caballo-vase2": {
+   "atlas": [
+    3265,
+    727,
+    612,
+    453
+   ],
+   "alto": 226,
+   "ancho": 306,
+   "off": 0.069
+  }
+ }
+}
